@@ -1,10 +1,18 @@
 # Research Studio Skills
 
-**Public beta · v0.2.0-beta.1**
+**Public beta · v0.3.0-beta.1 · [MIT](LICENSE)**
 
-**Research Studio helps academic and industry teams keep track of what supports a result, how it was produced and where it can safely be used.** Its 17 portable skills guide an AI assistant through the parts of a project you need, from finding papers to testing code, assessing an investment or making a short research film.
+**Research Studio helps academic and industry teams keep track of what supports a result, how it was produced and where it can safely be used.** Its 24 portable skills guide an AI assistant through the parts of a project you need, from finding papers to testing code, assessing an investment or making a short research film.
 
-[Install](docs/INSTALLATION.md) · [See the skill tree and handoffs](docs/SKILL-TREE.md) · [Explore all 17 skills](docs/SKILLS.md) · [See worked examples](docs/WORKFLOWS.md) · [Read the test results](docs/BENCHMARKS.md)
+[Install](docs/INSTALLATION.md) · [See the skill tree and handoffs](docs/SKILL-TREE.md) · [Explore all 24 skills](docs/SKILLS.md) · [See worked examples](docs/WORKFLOWS.md) · [Read the test results](docs/BENCHMARKS.md)
+
+## In this beta
+
+- [Mathematics and the sciences](docs/SCIENCE.md) cover precalculus through differential equations, physics, astronomy, planetary and interstellar motion, classical engineering, quantum circuits and published genomics summaries. The statistics workflow now covers hierarchical models, survival analysis and Bayesian checks.
+- [Literature and history](skills/humanities-research/SKILL.md) covers close reading, archival sources and competing historical explanations.
+- [Faster article lookup](docs/SEARCH.md) uses a permission-checked OpenCode tool to search selected public HTML pages and return compact article records. It does not call literature APIs. A targeted lookup cannot establish exhaustive coverage.
+
+**Compatibility**. The 24 folders follow the portable Agent Skills structure. OpenCode on Windows was tested with NVIDIA Qwen. Other hosts have different installation and execution rules. Check [which features travel](docs/COMPATIBILITY.md) before enabling automation.
 
 ## Why Research Studio exists
 
@@ -14,7 +22,7 @@ Research Studio gives the assistant a method for answering those questions. It a
 
 The same problem appears later in a project. A statistic loses its units on a slide. A map of author affiliations is mistaken for study locations. A film shows a simulation without explaining what was measured. The skills carry the relevant evidence and limits into each new output so a reviewer can check it.
 
-## Why these 17 skills belong together
+## Why these 24 skills belong together
 
 Each skill owns a different decision or deliverable. Work that shares the same inputs and checks stays together. Steps that benefit from a second look, such as writing code and reviewing it, stay separate. You can use a single workflow or combine several. [Read the grouping rationale](docs/MERGE-METHODOLOGY.md).
 
@@ -27,6 +35,9 @@ Each skill owns a different decision or deliverable. Work that shares the same i
 | A prototype works once but fails in a new environment | Software engineering, code review, IoT engineering and AI/ML engineering | Reproduction steps, regression tests, sensor checks and model evaluation criteria |
 | A business recommendation depends on an optimistic assumption | Market research and decision analysis | Competitor evidence, cost assumptions and the point at which the recommendation changes |
 | A visual or film loses its connection to the underlying observations | Design and visualization, documentary production, and animation and motion graphics | Editable artwork, shot and consent records, timed narration, source labels and review cuts |
+| A correct-looking calculation uses the wrong domain, frame or force model | Mathematical methods, physics modeling, astronomy and classical engineering | Domain restrictions, units, reference epochs, conservation laws and independent calculations |
+| Two measurement methods are confused or observations are counted twice | Quantum computing, bioinformatics and genomics, and advanced statistical inference | Basis conventions, controls, independent samples and model diagnostics |
+| A later reprint appears to corroborate an earlier account | Literature and history | Edition, chronology, source dependence and competing interpretations |
 
 ## Example project · Do urban ponds cool surrounding streets?
 

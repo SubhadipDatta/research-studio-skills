@@ -1,6 +1,6 @@
 # Research Studio skill tree
 
-Start with the outcome you want. Each leaf below is one installed skill. The four branches match [AGENTS.md](../AGENTS.md). They organize the guide only. All 17 folders are siblings inside the installed Research Studio group, so a task can cross branches without loading a whole category.
+Start with the outcome you want. Each leaf below is one installed skill. The five branches match [AGENTS.md](../AGENTS.md). They organize the guide only. All 24 folders are siblings inside the installed Research Studio group, so a task can cross branches without loading a whole category.
 
 ```text
 Research Studio
@@ -22,9 +22,17 @@ Research Studio
 │   ├── design-visualization       Layout, identity, posters and static graphics
 │   ├── documentary-production     Filming, edit, narration and captions
 │   └── animation-motion           2D, 3D, motion graphics and composites
-└── Industry and decisions
-    ├── market-research            Demand, customers and alternatives
-    └── decision-analysis          Costs, risks and decision thresholds
+├── Industry and decisions
+│   ├── market-research            Demand, customers and alternatives
+│   └── decision-analysis          Costs, risks and decision thresholds
+└── Mathematics, science and the humanities
+    ├── mathematical-methods        Functions, proofs, trigonometry and calculus
+    ├── physics-modeling            Mechanics, fields, quanta and relativity
+    ├── astronomy-dynamics          Planetary orbits and interstellar motion
+    ├── classical-engineering       Loads, circuits, fluids and controls
+    ├── quantum-computing           Circuit design and simulator checks
+    ├── bioinformatics-genomics     Published cohort and annotation audits
+    └── humanities-research         Close reading and historical evidence
 ```
 
 ## How the skills connect
@@ -68,6 +76,13 @@ flowchart TD
 | [Animation and motion](../skills/animation-motion/SKILL.md) | Storyboard and render timed graphics, meshes or scenes. | Return timed clips and source labels to the editor. A rendered simulation cannot establish measured behavior. |
 | [Market research](../skills/market-research/SKILL.md) | Check customer needs, market evidence and competing products. | Pass ranges and confidence to decision analysis. |
 | [Decision analysis](../skills/decision-analysis/SKILL.md) | Compare options under different costs and assumptions. | Return pivotal unknowns to market research or planning for a new test. |
+| [Mathematical methods](../skills/mathematical-methods/SKILL.md) | Functions, proofs, trigonometry and calculus. | For physical interpretation pass the checked equations to physics modeling. |
+| [Advanced physics](../skills/physics-modeling/SKILL.md) | Mechanics, fields, quanta and relativity. | For trajectories pass force laws to astronomy. For gates use quantum computing. |
+| [Astronomy and orbital dynamics](../skills/astronomy-dynamics/SKILL.md) | Planetary orbits and interstellar motion. | Pass time-stamped states and model limits to animation. |
+| [Classical engineering](../skills/classical-engineering/SKILL.md) | Loads, circuits, fluids and controls. | Send instruments and data acquisition to IoT engineering. |
+| [Quantum computing](../skills/quantum-computing/SKILL.md) | Circuit design and simulator checks. | Pass measurement uncertainty to data analysis. |
+| [Bioinformatics and genomics](../skills/bioinformatics-genomics/SKILL.md) | Published cohort and annotation audits. | Send summary-level statistical claims to data analysis and scientific review. |
+| [Literature and history](../skills/humanities-research/SKILL.md) | Close reading and historical evidence. | Use research discovery for missing sources and writing for the final essay. |
 
 ## How selection works in practice
 

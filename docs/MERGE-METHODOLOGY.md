@@ -33,3 +33,9 @@ For example, web discovery and academic search share query refinement and access
 ## 0.2.0-beta.1 media decisions
 
 The original 15 workflows remain. Two additional workflows bring the total to 17. Filming, documentary storytelling, interviews, voice-over, sound, captions and editing depend on the same source timecodes and permissions, so one workflow owns the cut. 2D, 3D, motion typography and compositing share a storyboard, frame timing and render checks. They stay separate from editing because an animation can stand alone and needs checks for scales, occlusion and misleading interpolation. Static graphic design extends design-visualization, keeping posters and thumbnails independent of film tools. See [handoffs and examples](MEDIA.md).
+
+## 0.3.0-beta.1 discipline review
+
+[Candidate collections](SOURCES.md#review-of-candidate-collections) supplied ideas for what to evaluate. Selection used the required inputs, unique failure modes, verification method, overlaps with existing workflows, licensing and dependency cost. The outcome was seven new workflows and one expanded statistical guide. See [the decision table](SCIENCE.md).
+
+The HTML collector lives in the existing optional OpenCode integration. It is an execution tool for discovery, so it does not compete with research-discovery for activation. No external collection, API client or MCP server was installed.

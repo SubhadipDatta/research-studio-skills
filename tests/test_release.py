@@ -70,12 +70,15 @@ class Release(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             install.export(Path(d))
             archives = list(Path(d).glob("*.zip"))
-            self.assertEqual(len(archives), 17)
+            self.assertEqual(len(archives), 24)
             for f in archives:
                 with ZipFile(f) as z:
                     self.assertIsNone(z.testzip())
                     self.assertIn(f.stem+"/SKILL.md", z.namelist())
+                    self.assertEqual(z.read(f.stem+"/LICENSE"), (ROOT/"LICENSE").read_bytes())
                     for name in z.namelist():
+                        if name == f.stem+"/LICENSE":
+                            continue
                         self.assertEqual(z.read(name), (ROOT/"skills"/name).read_bytes())
 
 

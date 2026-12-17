@@ -1,6 +1,6 @@
 ---
 name: data-analysis
-description: "Clean, join, model and interpret data. Use for statistics, Excel workbooks, Python, R, MATLAB, graphs, parallel computing, data pipelines, exploratory analysis, experiments, numerical methods, causal estimates, uncertainty and quantitative charts."
+description: "Clean, join, model and interpret data. Use for advanced statistics, Bayesian, multilevel, survival, longitudinal and causal inference, multiplicity, Excel workbooks, Python, R, MATLAB, graphs, parallel computing, data pipelines, exploratory analysis, experiments, numerical methods, causal estimates, uncertainty and quantitative charts."
 ---
 
 # Data analysis and statistics
@@ -16,6 +16,10 @@ Define the target quantity, decision, unit of observation, time window, denomina
 A pooled mean over readings gives busy sensors more weight. Compare per-site means and the pooled result, then choose weights that match the population of interest.
 
 For Excel workbooks, Python, R or MATLAB code, graphs and parallel analysis read [the computational guide](references/computing.md). Preserve editable outputs, reconstruct formulas, compare across runtimes on fixed data and disclose unavailable tools.
+
+## Advanced inference
+
+Read [the advanced statistics guide](references/advanced-statistics.md) for complex designs, diagnostic checks, clustered data, survival, causal inference, Bayesian prediction, resampling and multiplicity. Identify the experimental unit and estimand before recommending a test.
 
 ## Trend analysis
 

@@ -1,6 +1,6 @@
 # Sources and design provenance
 
-This index covers the external references linked throughout the v0.2.0-beta.1 Markdown guides. The original 15 skill sections cite **68 distinct upstream files from 29 GitHub repositories**. Two files inform more than one skill, giving 70 entries. To connect a user request to a source, start with the [skill catalog](SKILLS.md). For the implementation, see [the component guide](ARCHITECTURE.md).
+This index covers the external references linked throughout the v0.3.0-beta.1 Markdown guides. The original 15 skill sections cite **68 distinct upstream files from 29 GitHub repositories**. Two files inform more than one skill, giving 70 entries. To connect a user request to a source, start with the [skill catalog](SKILLS.md). For the implementation, see [the component guide](ARCHITECTURE.md).
 
 - [Research methods and bibliometrics](#research-methods-and-bibliometrics)
 - [Host installation and compatibility](#host-installation-and-compatibility)
@@ -215,3 +215,54 @@ The new workflows and local helpers are original implementations. These referenc
 ## Search integration
 
 The [OpenCode 2.5.1 Parallel provider](https://github.com/anomalyco/opencode/blob/v2.5.1/packages/core/src/plugin/websearch/parallel.ts) explains the external search tool shown in the WRF case. A generic failure cannot identify the provider-side cause. See the [test record](BENCHMARKS.md).
+
+## Review of candidate collections
+
+Evaluated as design references. No external skill text, scripts, templates or bulk installations were imported. Direct links may change. SHA values below identify the specific README or skill file reviewed.
+
+| Source | Useful idea | Decision and limits |
+|---|---|---|
+| [Kalaris Labs catalog](https://github.com/kalarislabs/research-agent-skills), README `f2277a58665a59472992e6f840f371deb9a7140d` | Separate evidence checking from drafting. Compare assumptions and effect estimates. | Examined [statistics](https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/statistical-analysis/SKILL.md) (`c0c96707ba35bc35ee00e6395dae29ecbed62d9d`) and [citation verification](https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/citation-verification/SKILL.md) (`337c8325cdeed7b5449591a656e425abf9330e80`). The latter requires external APIs and was excluded. The catalog describes MIT terms and separate third-party terms. |
+| [GoekeLab genomic skills directory](https://github.com/GoekeLab/awesome-genomic-skills), README `c2d47e1cb3e207e1441fd980c3805bce20b724bc` | Separate workflow guidance, connected tools and benchmarks. | Added summary interpretation and provenance checks. No external server, executable workflow or private data transfer. Each linked project needs its own review. |
+| [Antigravity skills topic](https://github.com/topics/antigravity-skills) | Compare how general collections organize discovery. | Topic membership and stars do not establish peer review, compatibility or license. Use targeted routing tests. |
+| [AgenticSkills directory](https://agenticskills.io/skills) | Compare task descriptions across hosts. | No ranking was treated as scientific validation. Excluded managed research services and overlapping bundles. |
+
+## Mathematical methods
+
+[OpenStax Precalculus](https://openstax.org/details/books/precalculus-2e) for domains and trigonometry, [MIT single-variable calculus](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/) for differentiation and integration and [MIT linear algebra](https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/) for matrix methods.
+
+## Advanced physics
+
+[NIST fundamental constants](https://physics.nist.gov/cuu/Constants/) for units and values, [MIT quantum physics](https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2016/) for state and measurement concepts and [NASA energy balance](https://www.grc.nasa.gov/www/k-12/airplane/thermo1.html) for first-law conventions.
+
+## Astronomy and dynamics
+
+[JPL Horizons manual](https://ssd.jpl.nasa.gov/horizons/manual.html) for frames, times and observer conventions. [Astropy space motion](https://docs.astropy.org/en/stable/coordinates/apply_space_motion.html) for epoch propagation and radial velocity assumptions.
+
+## Classical engineering
+
+[MIT Solid Mechanics](https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/) for equilibrium, loading and material response. [NASA thermodynamics](https://www.grc.nasa.gov/www/k-12/airplane/thermo1.html) for energy accounting. These are educational references. Verify the specific codes applicable to an actual installation.
+
+## Quantum computing
+
+[IBM quantum information course](https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information) for states and measurements. [Qiskit bit ordering](https://quantum.cloud.ibm.com/docs/en/guides/bit-ordering) for interpreting registers. Local examples require no cloud account.
+
+## Bioinformatics and genomics
+
+[EMBL-EBI introductory bioinformatics](https://www.ebi.ac.uk/training/online/courses/introductory-bioinformatics-pathway/) and [functional genomics](https://www.ebi.ac.uk/training/online/courses/functional-genomics-introduction-embl-ebi-resource/) provide the domain context. [NHGRI association studies](https://www.genome.gov/about-genomics/fact-sheets/Genome-Wide-Association-Studies-Fact-Sheet) and [genomic privacy](https://www.genome.gov/about-genomics/policy-issues/Privacy) inform interpretation and handling of published summaries.
+
+## Literature and history
+
+[Library of Congress primary source guide](https://memory.loc.gov/static/programs/teachers/getting-started-with-primary-sources/documents/Analyzing_Primary_Sources.pdf), [American Historical Association standards](https://www.historians.org/resource/statement-on-standards-of-professional-conduct/) and [UW–Madison close reading](https://writing.wisc.edu/handbook/academicwriting/closereading/) inform source criticism, context and interpretation.
+
+## Advanced statistical inference
+
+[NIST statistical methods](https://www.itl.nist.gov/div898/handbook/) for design and diagnostics. [Stan predictive checks](https://mc-stan.org/docs/stan-users-guide/posterior-predictive-checks.html) for model criticism. See the [advanced guide](../skills/data-analysis/references/advanced-statistics.md).
+
+## HTML search and software terms
+
+The optional tool uses the [OpenCode server plugin interface](https://opencode.ai/docs/build/plugins/server) for registration, cancellation and permission checks. Live flood probes checked the publisher pages for [Xiang et al.](https://hess.copernicus.org/articles/29/7217/2025/) and [Zhang et al.](https://hess.copernicus.org/articles/29/5955/2025/). Search sites and models are external services, not distributed dependencies.
+
+See [the MIT text](https://opensource.org/license/mit) and [FFmpeg legal information](https://ffmpeg.org/legal.html). Package records for [PyAV](https://pypi.org/project/av/), [imageio-ffmpeg](https://pypi.org/project/imageio-ffmpeg/), [NumPy](https://pypi.org/project/numpy/), [Pillow](https://pypi.org/project/Pillow/), [ReportLab](https://pypi.org/project/reportlab/), [openpyxl](https://pypi.org/project/openpyxl/), [python-pptx](https://pypi.org/project/python-pptx/), [python-docx](https://pypi.org/project/python-docx/) and [pdfplumber](https://pypi.org/project/pdfplumber/) supplement the [notices](../THIRD-PARTY-NOTICES.md).
+
+Host checks also used [Qwen Code skills](https://qwenlm.github.io/qwen-code-docs/en/users/features/skills/), [Claude Skills](https://support.claude.com/en/articles/12512180-use-skills-in-claude) and [ChatGPT workspace eligibility](https://help.openai.com/en/articles/20001066-skills-in-chatgpt).

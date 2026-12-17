@@ -17,5 +17,12 @@
   "market-research": "Assess competitors and test demand for a sensor product.",
   "decision-analysis": "Compare rental versus purchase and find the break-even point.",
   "ai-ml-engineering": "Plan fine-tuning and validate retrieval on a locked test set.",
-  "research-discovery+literature-review": "Prepare a literature search and a separate systematic review protocol for Indian lake cooling with PRISMA flow counts and study-level appraisal."
+  "research-discovery+literature-review": "Prepare a literature search and a separate systematic review protocol for Indian lake cooling with PRISMA flow counts and study-level appraisal.",
+  "mathematical-methods": "Solve a trigonometric equation and verify the full periodic solution.",
+  "physics-modeling": "Derive the energy balance of a damped oscillator.",
+  "astronomy-dynamics": "Explain stellar proper motion and how to estimate transverse speed.",
+  "classical-engineering": "Check support reactions for a simply supported beam.",
+  "quantum-computing": "Validate a Bell state in two measurement bases.",
+  "bioinformatics-genomics": "Audit a published genomics summary for cohort overlap and donor-level replication.",
+  "humanities-research": "Compare two historical accounts using source criticism and close reading."
 }

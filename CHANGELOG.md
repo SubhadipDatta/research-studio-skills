@@ -1,5 +1,12 @@
 # Change log
 
+## 0.3.0-beta.1 · 2026-12-17
+
+- Added seven discipline workflows and expanded advanced statistical inference. Updated the 24-skill tree, AGENTS.md, catalog and integration tests.
+- Added a bounded public HTML search for OpenCode with DOI and date cross-checks. See [scope and limitations](docs/SEARCH.md).
+- Added Qwen Code installation guidance, the [source review](docs/SOURCES.md#review-of-candidate-collections) and MIT licensing for the project's original content. Included the license in individual skill ZIPs.
+- Recorded [regressions, measured timings and test limits](docs/BENCHMARKS.md).
+
 ## 0.2.0-beta.1 · 2026-12-17
 
 - Prepared the first public beta. Added a [skill tree](docs/SKILL-TREE.md) with responsibilities, boundaries and handoffs. The README now explains why each group exists.

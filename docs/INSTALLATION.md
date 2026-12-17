@@ -2,9 +2,9 @@
 
 ## Choosing a beta download
 
-For the complete installation use the repository source archive or clone main. It includes [AGENTS.md](../AGENTS.md), the optional OpenCode integration, installers, [skill tree](SKILL-TREE.md), media dependencies list, examples and tests. The separate release file `research-studio-skills-v0.2.0-beta.1.zip` contains 17 individual skill ZIPs for clients with per-skill uploads. Extract that outer file once and choose the individual ZIPs you need. It has no global integration or dependency installer. Use the full source for OpenCode.
+For the complete installation use the repository source archive or clone main. It includes [AGENTS.md](../AGENTS.md), the optional OpenCode integration, installers, [skill tree](SKILL-TREE.md), media dependencies list, examples and tests. The separate release file `research-studio-skills-v0.3.0-beta.1.zip` contains 24 individual skill ZIPs for clients with per-skill uploads. Extract that outer file once and choose the individual ZIPs you need. It has no global integration or dependency installer. Use the full source for OpenCode.
 
-Use one discovery location per host. All seventeen skills work as Markdown instructions. Python 3.11+ is only needed for the installer, local helpers and tests. Use a host that already has an authorized model. No API credentials belong in these files.
+Use one discovery location per host. All 24 skills work as Markdown instructions. Python 3.11+ is only needed for the installer, local helpers and tests. Use a host that already has an authorized model. No API credentials belong in these files.
 
 ## 1. Get the release
 
@@ -29,11 +29,11 @@ python tools/install.py check
 
 Default destination on Windows is `%USERPROFILE%\.config\opencode\skills\Research Studio`. On macOS and Linux it is `~/.config/opencode/skills/Research Studio`. The installer respects XDG_CONFIG_HOME. For a custom directory use --parent with the actual skills directory. For **project only** use both commands with `--parent .opencode/skills` from the desired project and an absolute path to the installer. Avoid a duplicate personal installation.
 
-Manual installation works without Python. Create the Research Studio group in the selected skills directory. Copy the seventeen subfolders from [skills](../skills) into it. The group itself must have no SKILL.md. The final path should end with `Research Studio/research-discovery/SKILL.md`. Never copy the repository into the plugins directory.
+Manual installation works without Python. Create the Research Studio group in the selected skills directory. Copy the 24 subfolders from [skills](../skills) into it. The group itself must have no SKILL.md. The final path should end with `Research Studio/research-discovery/SKILL.md`. Never copy the repository into the plugins directory.
 
 ### Automatic skill selection in OpenCode v2
 
-The root [AGENTS.md](../AGENTS.md) maps common requests to all 17 IDs. The identical [integration copy](../integrations/opencode/AGENTS.md) and [small JavaScript helper](../integrations/opencode/research-studio.js) support automatic selection in Plan and Build. The helper runs locally with no network or filesystem operations. Review it as executable code. The portable skills still work without this integration.
+The root [AGENTS.md](../AGENTS.md) maps common requests to all 24 IDs. The identical [integration copy](../integrations/opencode/AGENTS.md) and [small JavaScript helper](../integrations/opencode/research-studio.js) support automatic selection in Plan and Build. The routing hook runs locally. The optional literature_scan tool makes permission-checked requests to public HTML pages when called. Read [the scope and data flow](SEARCH.md) before enabling the integration. If network access is unsuitable, install only the skill folders. Review it as executable code. The portable skills still work without this integration.
 
 For a **fresh global installation** use these additional commands after installing the skills.
 
@@ -46,7 +46,7 @@ The opt-in step adds AGENTS.md and plugins/research-studio.js to the global Open
 
 For **project only** use the project root AGENTS.md and .opencode/plugins/research-studio.js alongside .opencode/skills. Do not install both project and global copies of the hook. Other hosts can use the Markdown skills and their own instructions. The helper is specific to OpenCode v2.
 
-**Upgrade from v0.1.0 or v0.1.1**. Save the current Research Studio folder and any existing managed AGENTS.md and plugins/research-studio.js outside discovered skill roots. Preserve custom content. Check git status, update the checkout on main and use install and check again. If the previous managed guide and helper were unmodified and backed up, move both aside before running routing. Never replace unrelated rules. For rollback, move the new helper and managed group outside discovered paths and restore the original group and guide. Reload the client after changes.
+**Upgrade from v0.1.x or v0.2.0-beta.1**. Save the current Research Studio folder and any existing managed AGENTS.md and plugins/research-studio.js outside discovered skill roots. Preserve custom content. Check git status, update the checkout on main and use install and check again. If the previous managed guide and helper were unmodified and backed up, move both aside before running routing. Never replace unrelated rules. For rollback, move the new helper and managed group outside discovered paths and restore the original group and guide. Reload the client after changes.
 
 Run `opencode reload` if supported, or relaunch the app and start a fresh conversation. Use `opencode debug paths` to confirm the active home. In the tested v2.5.1 runtime the following PowerShell lists IDs only. Desktop bundles may keep opencode-cli.exe inside the application's resources folder. Use its full path with PowerShell's call operator if opencode is absent from PATH.
 
@@ -62,6 +62,7 @@ For each target below copy **individual folders** directly into the listed locat
 
 | Host | Project path | Personal path | Verify |
 |---|---|---|---|
+| [Qwen Code](https://qwenlm.github.io/qwen-code-docs/en/users/features/skills/) | .qwen/skills | ~/.qwen/skills | Open /skills to inspect and try /research-discovery |
 | [Claude Code](https://code.claude.com/docs/en/skills) | .claude/skills | ~/.claude/skills | Start a fresh session, try /research-discovery and a natural request |
 | [Codex CLI, IDE or desktop](https://developers.openai.com/codex/skills/) | .agents/skills | ~/.agents/skills | Reopen workspace, inspect skills and try $research-discovery |
 | [VS Code with Copilot](https://code.visualstudio.com/docs/agents/reference/agent-skills-reference) | .github/skills | Use a supported personal location for your agent | Reload window, inspect agent customizations and check the skill event |
@@ -96,7 +97,7 @@ Create one ZIP per skill using the command below. Use a new output directory on 
 python tools/install.py export --out dist
 ```
 
-In an eligible Claude workspace enable Skills and code execution if permitted. Open **Plugins → Add → Upload plugin**, select one generated ZIP and enable it. In the older interface use **Customize → Skills → + → Create skill → Upload a skill**. Repeat as needed. Start a chat and inspect activation. See [Claude upload and settings](https://support.claude.com/en/articles/12512180-using-skills-in-claude) and [archive structure](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills).
+In an eligible Claude workspace enable Skills and code execution if permitted. Open **Plugins → Add → Upload plugin**, select one generated ZIP and enable it. In the older interface use **Customize → Skills → + → Create skill → Upload a skill**. Repeat as needed. Start a chat and inspect activation. See [Claude upload and settings](https://support.claude.com/en/articles/12512180-use-skills-in-claude) and [archive structure](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills).
 
 ## 5. ChatGPT
 
@@ -129,3 +130,11 @@ For OCR install a local Tesseract binary with appropriate language packs and che
 ## Optional media environment
 
 [Install the local rendering dependencies and run the example](MEDIA.md). For clients that use individual ZIPs, install documentary-production and animation-motion separately and update design-visualization. A text-only client can plan a film or write a shot list. File access, a Python runtime with the optional libraries and an encoder are needed to produce the example MP4. Keep the virtual environment outside all skill roots.
+
+## Verify a portable installation
+
+Install one skill first. With folder-based hosts keep the ID immediately below the documented skills root. For example, use `.qwen/skills/astronomy-dynamics/SKILL.md` in a Qwen Code project. Keep file names and case unchanged. For an upload use one individual archive in a format accepted by the host. Do not upload the full distribution as one skill.
+
+Try “Estimate transverse speed for a star at 10 parsecs with total proper motion 0.1 arcsec/year.” Check for a completed skill load and an answer close to 4.74 km/s. It should distinguish transverse from full space velocity. This verifies one path only. Repeat after changing model, app or OS.
+
+On Windows use PowerShell and a supported local Python. On macOS or Linux use the equivalent shell and Python 3.11+. The JavaScript integration targets OpenCode v2.6.1. The core Markdown does not require Python or Node. [Compatibility and limits](COMPATIBILITY.md) lists the tested combinations. Each exported ZIP carries the MIT license. Preserve [LICENSE](../LICENSE) if redistributing source files.

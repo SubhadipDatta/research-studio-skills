@@ -10,7 +10,7 @@ All commands start at the repository root. Python 3.11+ is required. Helpers use
 
 The [root guide](../AGENTS.md) and its [installation copy](../integrations/opencode/AGENTS.md) must be byte-identical and list every installed ID. The routing command verifies the group before it copies both the guide and [JavaScript hook](../integrations/opencode/research-studio.js) into a global OpenCode profile. It refuses a conflicting file. check-routing only reads and compares. Neither command adjusts permissions.
 
-The hook examines text from the most recent user message, bounded to 12,000 characters, before a Plan or Build response. It recognizes English task patterns, selects up to three matching IDs, and adds a short native tool call recommendation to the outgoing instructions. It suggests IDs only on the initial user step, skipping other agents, unsupported hosts and recognized opt-outs. A separate rule reads the latest user message through tool continuations and filters websearch for recognized literature requests when webfetch is available, unless the user explicitly enables that provider. It does not execute tools, contact providers, retain data, change the message or override a denied skill. The LLM can still select a different skill. The portable fallback is the description and instructions in each skill folder.
+The selection hook examines text from the most recent user message, bounded to 12,000 characters, before a Plan or Build response. It recognizes English task patterns, selects up to three matching IDs, and adds a short native tool call recommendation to the outgoing instructions. It suggests IDs only on the initial user step, skipping other agents, unsupported hosts and recognized opt-outs. A separate rule reads the latest user message through tool continuations and filters websearch for recognized literature requests when webfetch is available, unless the user explicitly enables that provider. It does not execute tools, contact providers, retain data, change the message or override a denied skill. The LLM can still select a different skill. The portable fallback is the description and instructions in each skill folder.
 
 ## Literature tools
 
@@ -124,3 +124,9 @@ The paired flags imply strict screening. Supply `published` in YYYY-MM-DD, match
 ## Local film utilities
 
 [Media commands and input contracts](MEDIA.md) cover render.py and cut.py. Both use a temporary output location. The renderer validates the frame count before copying the MP4 and PNG to new paths. The editor probes local sources with PyAV, invokes FFmpeg with an argument list, checks duration and audio presence, and renames the review directory after success. The [regression tests](../tests/test_media.py) exercise synthetic media. Neither program generates a voice.
+
+## OpenCode literature_scan
+
+The [JavaScript integration](../integrations/opencode/research-studio.js) registers a direct tool through the host tool transform. Its inputs are public keywords, an optional calendar year and a count from one to five. The tool issues webfetch permission checks for robots and listing URLs, then for each observed same-origin article URL. The host must support permission assertions. Registration adds no new package dependency.
+
+The parser uses source-specific heading, citation and date fields, refuses conflicting DOI values or dates, and sorts qualified metadata by date. It returns an in-memory report with sources, parse counts, title matches, failed article checks, accepted metadata, stop reason and elapsed milliseconds. The model sees a short abstract opening when available. No article text database is created. [Search behavior](SEARCH.md) describes the limits. Changes in publisher markup require refreshing the parser tests.

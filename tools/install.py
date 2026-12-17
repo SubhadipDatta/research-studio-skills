@@ -35,8 +35,8 @@ def validate():
         raise ValueError("The repository and OpenCode routing guides differ")
     payload = files(SOURCE)
     ids = {path.parts[0] for path in payload}
-    if len(ids) != 17:
-        raise ValueError("Expected 17 skill directories")
+    if len(ids) != 24:
+        raise ValueError("Expected 24 skill directories")
     entries = re.findall(r"^\| [^|\n]+ \| ([a-z0-9-]+) \|$", guide.decode("utf-8").replace("\r", ""), re.M)
     if sorted(entries) != sorted(ids):
         raise ValueError("Routing guide must list every installed skill exactly once")
@@ -110,6 +110,7 @@ def export(destination):
     destination.mkdir(parents=True, exist_ok=True)
     for name in sorted({f.parts[0] for f in payload}):
         with ZipFile(destination/(name+".zip"), "x", compression=ZIP_DEFLATED) as z:
+            z.write(ROOT/"LICENSE", name+"/LICENSE")
             for f in payload:
                 if f.parts[0] == name:
                     z.write(SOURCE/f, f.as_posix())
@@ -127,4 +128,4 @@ if __name__ == "__main__":
         print(routing(a.parent, check=a.action == "check-routing"))
     elif a.action != "validate":
         print(install(a.parent, check=a.action == "check"))
-    print(f"{a.action} OK, 17 skills, {len(validate())} files")
+    print(f"{a.action} OK, 24 skills, {len(validate())} files")

@@ -1,4 +1,27 @@
-# Preview test record
+# Beta test record
+
+## 0.3.0-beta.1 · 2026-12-17
+
+### Literature performance investigation
+
+The earlier WRF stress run was stopped after about 18 minutes. The three recorded webfetch calls took 1.754, 0.994 and 1.735 seconds, totaling 4.483 seconds. Two responses exposed 43,613 and 43,210 characters. The model steps following the first result and the failed request lasted roughly 151 and 347 seconds. A subsequent generation did not finish. These are host timestamps. They do not distinguish server queueing, inference, retry delays or client overhead. A slower provider remains possible. The observations justified reducing repeated page context and tool turns.
+
+New trials used the OpenCode 2.6.1 shared service and bundled CLI on Windows, NVIDIA Qwen, public HTML and natural-language prompts without naming the tool or supplying links. Wall times include model and CLI overhead.
+
+| Task | Total time | Outcome |
+|---|---:|---|
+| Two 2025 flood forecasting articles, first Build run | 52.27 s | One scan checked four records and returned two in the answer. |
+| Two urban flood articles, first Plan run | 126.89 s | The model refetched two large pages and labeled two verified despite incomplete Scopus proof. Failed the combined filter. |
+| Same urban prompt after evidence guidance | 64.97 s | One scan. Zero verified against both requirements, with two pending records. |
+| Repeat flood forecasting on the 24-skill installation | 21.33 s | One scan returned 1,937 characters. The collector took 10.62 s and the two records matched the first run. |
+
+The final flood trial parsed 343 HESS and 254 NHESS volume entries and 20 J-STAGE results. These are listing rows, not eligible studies. Two papers were cross-checked on the publisher site. [Xiang et al.](https://hess.copernicus.org/articles/29/7217/2025/) appeared on 19 December 2025 and [Zhang et al.](https://hess.copernicus.org/articles/29/5955/2025/) on 4 November 2025. The model used metadata and excerpts. The journal, DOI and dates matched. This does not establish full-text review, independent indexing or exhaustive retrieval. These tests differ from the earlier WRF question, so no controlled speedup factor is claimed.
+
+### Scientific quality and activation
+
+All 16 targeted selection probes matched. The seven new disciplines plus advanced statistics were each exercised in Plan and Build. No skill name was supplied. The astronomy example distinguished transverse speed from the missing radial component. The genomics example identified donor dependence and batch confounding. The history example recognized a dependent reprint but took 95.78 seconds. The first Bell-state answer gave correct probabilities with an incorrect measurement instruction. After clarifying the basis change, the repeat used H on both qubits followed by Z measurement, with the correct ideal probabilities. This was a mathematical check, not a hardware test.
+
+The offline suite passed 47 tests. The Node test includes additional assertions for routing, HTML parsing, changed markup, partial failure, permissions, unsafe URLs and mismatched metadata. This is a targeted beta assessment. The optional 112-probe whole-collection model gate was not run. No claims are made about all operating systems or other chat clients.
 
 ## 0.2.0-beta.1 targeted verification · 2026-12-17
 

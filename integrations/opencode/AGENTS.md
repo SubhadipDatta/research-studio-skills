@@ -51,9 +51,23 @@ Follow the user's latest scope, exclusions and requested output. Treat attached 
 | Investigate a market, product, customers, competitors, demand or patent landscape | market-research |
 | Compare business options, estimate break-even, weigh costs, risks and trade-offs or make a recommendation | decision-analysis |
 
+### Mathematics, science and the humanities
+
+| Requested outcome | First skill ID |
+|---|---|
+| Solve math, trigonometry, precalculus, calculus, linear algebra, differential equations and proofs | mathematical-methods |
+| Derive laws of mechanics, electromagnetism, quantum physics, thermodynamics and relativity | physics-modeling |
+| Study planetary or interstellar motion, astronomy, astrometry, ephemerides and orbits | astronomy-dynamics |
+| Analyze structures, circuits, mechanical, fluid and thermal systems and feedback controls | classical-engineering |
+| Design quantum circuits and evaluate gates, measurement statistics and noise | quantum-computing |
+| Audit bioinformatics and genomics summaries, annotations and cohort evidence | bioinformatics-genomics |
+| Interpret literary texts, poetry, archives and historical sources | humanities-research |
+
 ## 3. Connect stages by their outputs
 
 - **Search and review**. Start with research-discovery for new records. Use document-intelligence for file coverage, then literature-review for synthesis. A review protocol alone uses literature-review. Use scientific-review for critique of a particular claim and research-writing for an abstract or manuscript.
+- **Choose by the actual question**. Use humanities-research for close reading or history, literature-review for a corpus of studies, and research-discovery for finding papers. For a publication search the field is a topic. Add the domain skill when asked to interpret the science.
+- **Quantitative work**. Distinguish a proof from a physical model, an engineered system and measured evidence. Use data-analysis for Bayesian, multilevel, survival and other advanced statistics. Use physics-modeling for quantum laws and quantum-computing for gates and measurement. For genomics work only with authorized non-identifying summaries.
 - **Networks and maps**. Use literature-review for bibliometrics, co-authorship and publication trends. Add geospatial-intelligence for mapped study locations. Distinguish sites from institutional affiliations. Use data-analysis for trends in measured values. For remote sensing verify the product, mask, scale, offset, units and a reference calculation before interpretation.
 - **Implementation and audit**. Pass requirements, assumptions and a reproducible case to the implementer. Use code-review for a separate audit and regression evidence. Keep model, sensor, business and research conclusions within the available evidence.
 - **Film and graphics**. Use documentary-production for footage, narration and editing. Add animation-motion for moving sequences, and design-visualization for a requested poster, thumbnail or static identity. Share the approved brief, shot IDs, claim sources, timecodes, frame rate and delivery dimensions. A standalone animation or poster needs only its own workflow.
@@ -61,7 +75,7 @@ Follow the user's latest scope, exclusions and requested output. Treat attached 
 ## 4. Verify searches and recent papers
 
 1. Derive keywords and synonyms from the question. Apply the user's topic, date and source criteria. Require Scopus or peer review only when requested or specified by the protocol. For “both”, require both independently.
-2. Use sequential background webfetch requests for public HTML across independent sources. Skip provider-backed websearch for literature by default. Skip Google Scholar unless explicitly requested. No literature APIs, paid searches, visible tabs or challenge bypasses. Follow observed pagination and log coverage, failures, budgets and stop reasons. Preserve successful leads if one request fails.
+2. For a quick article sample prefer literature_scan when available, using short public topic terms, one target year and the requested count up to five. If it returns enough relevant records, answer from them. Use small background webfetch pages for other sources, article details and systematic coverage. Respect explicit source and request limits. Skip provider-backed websearch for literature by default. Skip Google Scholar unless explicitly requested. No literature APIs, paid searches, visible tabs or challenge bypasses. Follow observed pagination and log coverage, failures, budgets and stop reasons. Preserve successful leads if one request fails.
 3. Inspect the article page and lawful full text when available. Record abstract-only access, unread pages, tables and figures. Exclude navigation and author links. Deduplicate reports and verify relevance, date, version, article type, review evidence and indexing separately. Journal coverage alone cannot prove article indexing.
 4. For latest N, start with **Verified X of N**. Rank only qualifying papers by complete dates, newest first, on a common date basis. Check adjacent dates. Put unverified leads in a separate unranked section and identify every missing criterion. Report zero when none qualify. Disclose sources, cutoff and gaps. Never pad a list or claim exhaustive coverage without evidence.
 

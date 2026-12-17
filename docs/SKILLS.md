@@ -1,6 +1,6 @@
 # Skill catalog
 
-Choose a skill by the outcome you need. The [skill tree](SKILL-TREE.md) maps all four groups, their boundaries and the information they pass between stages. Open the skill name for its instructions or the last column for its design references. The [root guide](../AGENTS.md) describes selection and handoffs. The [component guide](ARCHITECTURE.md) shows which steps run local code.
+Choose a skill by the outcome you need. The [skill tree](SKILL-TREE.md) maps all five groups, their boundaries and the information they pass between stages. Open the skill name for its instructions or the last column for its design references. The [root guide](../AGENTS.md) describes selection and handoffs. The [component guide](ARCHITECTURE.md) shows which steps run local code.
 
 | Skill | Example request | Expected result | References |
 |---|---|---|---|
@@ -21,6 +21,13 @@ Choose a skill by the outcome you need. The [skill tree](SKILL-TREE.md) maps all
 | [AI and ML engineering](../skills/ai-ml-engineering/SKILL.md) | Plan fine-tuning and validate retrieval on a locked test set. | Run manifest and deployment gates | [6 sources](SOURCES.md#ai-and-ml-engineering) |
 | [Documentary production](../skills/documentary-production/SKILL.md) | Edit field footage with a voice-over and subtitles. | Treatment, shot log, review cut and captions | [Method sources](SOURCES.md#documentary-production) |
 | [Animation and motion graphics](../skills/animation-motion/SKILL.md) | Animate a measured series or a rotating 3D surface. | Storyboard, motion and stills | [Method sources](SOURCES.md#animation-and-motion-graphics) |
+| [Mathematical methods](../skills/mathematical-methods/SKILL.md) | Derive the critical points of a trigonometric function on a closed interval. | Derivation, domain and independent check | [Method sources](SOURCES.md#mathematical-methods) |
+| [Advanced physics](../skills/physics-modeling/SKILL.md) | Derive the energy balance for a damped oscillator. | Governing laws, assumptions and validation | [Method sources](SOURCES.md#advanced-physics) |
+| [Astronomy and orbital dynamics](../skills/astronomy-dynamics/SKILL.md) | Compare a planetary orbit with a star’s measured proper motion. | Frame, epoch, propagated state and uncertainty | [Method sources](SOURCES.md#astronomy-and-dynamics) |
+| [Classical engineering](../skills/classical-engineering/SKILL.md) | Check support reactions for a simply supported beam. | Model, load cases and balance checks | [Method sources](SOURCES.md#classical-engineering) |
+| [Quantum computing](../skills/quantum-computing/SKILL.md) | Check a Bell state in two measurement bases. | Circuit, ideal probabilities and measured uncertainty | [Method sources](SOURCES.md#quantum-computing) |
+| [Bioinformatics and genomics](../skills/bioinformatics-genomics/SKILL.md) | Audit the interpretation of a published genomic association summary. | Provenance, consistency checks and limits on interpretation | [Method sources](SOURCES.md#bioinformatics-and-genomics) |
+| [Literature and history](../skills/humanities-research/SKILL.md) | Compare two accounts of a historical event and analyze their language. | Source register, close reading and alternative interpretation | [Method sources](SOURCES.md#literature-and-history) |
 
 ## Selection boundaries
 
