@@ -1,24 +1,24 @@
 # Skill catalog
 
-The [root AGENTS.md](../AGENTS.md) spells out selection and handoffs. The example requests double as routing probes. Follow a title for its full workflow and handoffs.
+Choose a skill by the outcome you need. Open the skill name for its instructions or the last column for its design references. The [root guide](../AGENTS.md) describes selection and handoffs. The [component guide](ARCHITECTURE.md) shows which steps run local code.
 
-| Skill | Example request | Expected result |
-|---|---|---|
-| [Research planning and methodology](../skills/research-planning/SKILL.md) | Design a six-month pilot comparing shaded and exposed sites. | Protocol and milestones |
-| [Research discovery](../skills/research-discovery/SKILL.md) | Find peer-reviewed pond cooling studies from 2020–2025 and check Scopus status. | Search log and evidence ledger |
-| [Document intelligence](../skills/document-intelligence/SKILL.md) | Reconcile Table 2 against the scan and text. | Manifest and coverage audit |
-| [Literature review](../skills/literature-review/SKILL.md) | Synthesize included studies and reconcile the PRISMA flow. | Evidence matrix and synthesis |
-| [Scientific review and argument](../skills/scientific-review/SKILL.md) | Does this paper support a causal claim? | Ranked objections and repairs |
-| [Data analysis and statistics](../skills/data-analysis/SKILL.md) | Compare paired site readings and quantify uncertainty. | Reproducible estimates |
-| [Software engineering](../skills/software-engineering/SKILL.md) | Debug a failing API upgrade using several sources and document the fix. | Working change with tests and docs |
-| [Code review and testing](../skills/code-review/SKILL.md) | Audit a patch for regressions and propose a failing test. | Findings and test evidence |
-| [Design and visualization](../skills/design-visualization/SKILL.md) | Design an accessible dashboard for missing readings. | Design, caption and QA |
-| [Geospatial intelligence](../skills/geospatial-intelligence/SKILL.md) | Filter polygons, mask clouds, estimate LST and prepare a web map. | Layers and operation log |
-| [IoT and embedded engineering](../skills/iot-engineering/SKILL.md) | Simulate sensor outages and duplicate MQTT deliveries. | Telemetry contract and fault tests |
-| [Research writing](../skills/research-writing/SKILL.md) | Draft a grant proposal from these findings. | Draft and compliance checks |
-| [Market and product research](../skills/market-research/SKILL.md) | Assess competitors and test demand for a sensor product. | Opportunity and validation plan |
-| [Decision analysis](../skills/decision-analysis/SKILL.md) | Compare rental versus purchase and find the break-even point. | Memo and threshold analysis |
-| [AI and ML engineering](../skills/ai-ml-engineering/SKILL.md) | Plan fine-tuning and validate retrieval on a locked test set. | Run manifest and deployment gates |
+| Skill | Example request | Expected result | References |
+|---|---|---|---|
+| [Research planning and methodology](../skills/research-planning/SKILL.md) | Design a six-month pilot comparing shaded and exposed sites. | Protocol and milestones | [7 sources](SOURCES.md#research-planning-and-methodology) |
+| [Research discovery](../skills/research-discovery/SKILL.md) | Find peer-reviewed pond cooling studies from 2020–2025 and check Scopus status. | Search log and evidence ledger | [4 sources](SOURCES.md#research-discovery) |
+| [Document intelligence](../skills/document-intelligence/SKILL.md) | Reconcile Table 2 against the scan and text. | Manifest and coverage audit | [2 sources](SOURCES.md#document-intelligence) |
+| [Literature review](../skills/literature-review/SKILL.md) | Synthesize included studies and reconcile the PRISMA flow. | Evidence matrix and synthesis | [3 sources](SOURCES.md#literature-review) |
+| [Scientific review and argument](../skills/scientific-review/SKILL.md) | Does this paper support a causal claim? | Ranked objections and repairs | [5 sources](SOURCES.md#scientific-review-and-argument) |
+| [Data analysis and statistics](../skills/data-analysis/SKILL.md) | Compare paired site readings and quantify uncertainty. | Reproducible estimates | [4 sources](SOURCES.md#data-analysis-and-statistics) |
+| [Software engineering](../skills/software-engineering/SKILL.md) | Debug a failing API upgrade using several sources and document the fix. | Working change with tests and docs | [5 sources](SOURCES.md#software-engineering) |
+| [Code review and testing](../skills/code-review/SKILL.md) | Audit a patch for regressions and propose a failing test. | Findings and test evidence | [5 sources](SOURCES.md#code-review-and-testing) |
+| [Design and visualization](../skills/design-visualization/SKILL.md) | Design an accessible dashboard for missing readings. | Design, caption and QA | [5 sources](SOURCES.md#design-and-visualization) |
+| [Geospatial intelligence](../skills/geospatial-intelligence/SKILL.md) | Filter polygons, mask clouds, estimate LST and prepare a web map. | Layers and operation log | [7 sources](SOURCES.md#geospatial-intelligence) |
+| [IoT and embedded engineering](../skills/iot-engineering/SKILL.md) | Simulate sensor outages and duplicate MQTT deliveries. | Telemetry contract and fault tests | [5 sources](SOURCES.md#iot-and-embedded-engineering) |
+| [Research writing](../skills/research-writing/SKILL.md) | Draft a grant proposal from these findings. | Draft and compliance checks | [3 sources](SOURCES.md#research-writing) |
+| [Market and product research](../skills/market-research/SKILL.md) | Assess competitors and test demand for a sensor product. | Opportunity and validation plan | [5 sources](SOURCES.md#market-and-product-research) |
+| [Decision analysis](../skills/decision-analysis/SKILL.md) | Compare rental versus purchase and find the break-even point. | Memo and threshold analysis | [4 sources](SOURCES.md#decision-analysis) |
+| [AI and ML engineering](../skills/ai-ml-engineering/SKILL.md) | Plan fine-tuning and validate retrieval on a locked test set. | Run manifest and deployment gates | [6 sources](SOURCES.md#ai-and-ml-engineering) |
 
 ## Selection boundaries
 

@@ -1,5 +1,13 @@
 # Sources and design provenance
 
+This index covers the external references linked throughout the v0.1.1 Markdown guides. The 15 skill sections cite **68 distinct upstream files from 29 GitHub repositories**. Two files inform more than one skill, giving 70 entries. To connect a user request to a source, start with the [skill catalog](SKILLS.md). For the implementation, see [the component guide](ARCHITECTURE.md).
+
+- [Research methods and bibliometrics](#research-methods-and-bibliometrics)
+- [Host installation and compatibility](#host-installation-and-compatibility)
+- [Document tools and debugging](#document-tools-and-debugging)
+- [Live search examples](#live-search-examples)
+- [Technical standards](#standards-and-technical-references) and [OpenCode integration](#opencode-v2-integration)
+
 These are design references examined during selection. Each link identifies the upstream repository owner, project and file. The hexadecimal value identifies the Git file blob reviewed, not a commit or a license grant. Links to branches can move. The workflows here were written independently. No external skill is downloaded at runtime.
 
 Discovery directories included [AwesomeSkill](https://awesomeskill.ai/), [MD Skills](https://www.mdskills.ai/), [Agentic Skills](https://agenticskills.io/), [SkillsLLM](https://skillsllm.com/), [MCP Servers](https://mcpservers.org/agent-skills) and [skills.sh](https://skills.sh/). Directory rank was not evidence of reliability. The sources below reflect the selected design inputs, not an endorsement of every capability or installation command.
@@ -166,3 +174,26 @@ For the 0.1.1 selection hook, consult the [server plugin lifecycle and context h
 - For document voice and creative direction see [Google's audience guidance](https://developers.google.com/tech-writing/one/audience), [technical tone](https://developers.google.com/style/tone), [Penn State's presentation method](https://writing.engr.psu.edu/assertion_evidence_EA.html) and [Nature's figure panel guide](https://research-figure-guide.nature.com/figures/building-and-exporting-figure-panels/). These provide alternatives to compare against a user's brief.
 - For editable design exchange see [Canva PowerPoint import](https://www.canva.com/en_gb/help/powerpoint-import/) and [draw.io formats](https://www.drawio.com/doc/faq/save-file-formats).
 - For concurrency and integration see [MCP architecture](https://modelcontextprotocol.io/docs/learn/architecture), [Python pools](https://docs.python.org/3/library/concurrent.futures.html), [R clusters](https://stat.ethz.ch/R-manual/R-devel/library/parallel/html/clusterApply.html) and [MATLAB parfor](https://www.mathworks.com/help/parallel-computing/parfor.html).
+
+## Research methods and bibliometrics
+
+- **Selection and reporting.** Use the [PRISMA 2020 flow templates](https://www.prisma-statement.org/prisma-2020-flow-diagram) for the relevant review type. The [PRISMA extension for scoping reviews](https://www.prisma-statement.org/scoping) covers scoping review reporting. See the [worked flow](WORKFLOWS.md#prisma-flow-reconciliation) for how to reconcile reports and studies.
+- **Science mapping.** The [VOSviewer manual](https://www.vosviewer.com/documentation/Manual_VOSviewer_1.6.20.pdf) and [Biblioshiny](https://www.bibliometrix.org/biblioshiny/) provide background on network and publication analyses. Research Studio uses its own [counting and rendering methods](../skills/literature-review/references/bibliometrics.md). Neither external application is required to run the bundled scripts.
+
+## Host installation and compatibility
+
+Use the [installation manual](INSTALLATION.md) for package-specific steps and [compatibility](COMPATIBILITY.md) for what was tested.
+
+- **OpenCode** uses the [skill discovery rules](https://opencode.ai/docs/skills/) and the [server plugin lifecycle](https://opencode.ai/docs/build/plugins/server).
+- **Claude** has separate instructions for [Claude Code](https://code.claude.com/docs/en/skills), [archive structure](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills) and [enabling or uploading skills](https://support.claude.com/en/articles/12512180-using-skills-in-claude).
+- **OpenAI** documents [Codex skill directories](https://developers.openai.com/codex/skills/) and [ChatGPT workspace availability and upload](https://help.openai.com/en/articles/20001066-skills-in-chatgpt).
+- **Other clients** have their own discovery and trust settings. See [VS Code](https://code.visualstudio.com/docs/agents/reference/agent-skills-reference), [Gemini CLI](https://geminicli.com/docs/cli/skills/), [Antigravity](https://antigravity.google/docs/skills/) and [Cursor](https://cursor.com/docs/context/skills).
+
+## Document tools and debugging
+
+- **Document intake** uses [pdfplumber](https://github.com/jsvine/pdfplumber), [python-docx](https://github.com/python-openxml/python-docx), [openpyxl](https://openpyxl.readthedocs.io/en/stable/), [python-pptx](https://python-pptx.readthedocs.io/en/latest/) and [Pillow](https://github.com/python-pillow/Pillow) by format. [Tesseract](https://github.com/tesseract-ocr/tesseract) is a separate optional OCR executable. [ReportLab](https://www.reportlab.com/opensource/) creates the synthetic PDF test fixture. Check [dependencies](../requirements-documents.txt) and [third-party notices](../THIRD-PARTY-NOTICES.md).
+- **Debugging** starts with a [minimal reproducible example](https://stackoverflow.com/help/minimal-reproducible-example). Check [upstream issues](https://docs.github.com/en/search-github/searching-on-github/searching-issues-and-pull-requests) against local evidence using [Python pdb](https://docs.python.org/3/library/pdb.html), [Chrome DevTools](https://developer.chrome.com/docs/devtools/javascript/) or [Git bisect](https://git-scm.com/docs/git-bisect/). See the [workflow](../skills/software-engineering/references/debugging.md).
+
+## Live search examples
+
+The [historical benchmark](BENCHMARKS.md) discusses a [2026 East Kolkata Wetlands paper](https://www.mdpi.com/2073-4441/18/6/672) and a [2021 Kolkata wetland study](https://doi.org/10.1016/j.crsust.2021.100066). These were retrieval examples. They do not establish comprehensive coverage or substitute for a project's own evidence ledger. The JSON examples in the repository are synthetic.

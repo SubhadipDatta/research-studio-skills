@@ -4,7 +4,13 @@
 
 Fifteen portable skills for academic and corporate R&D. Start from a research question, follow the evidence through analysis and review, and produce a document, decision or implementation. The skills also work individually.
 
-[AGENTS.md](AGENTS.md) · [Installation manual](docs/INSTALLATION.md) · [All 15 skills](docs/SKILLS.md) · [Examples](docs/WORKFLOWS.md) · [Test results](docs/BENCHMARKS.md)
+[Components and how they work](docs/ARCHITECTURE.md) · [Source index](docs/SOURCES.md) · [AGENTS.md](AGENTS.md) · [Installation manual](docs/INSTALLATION.md) · [All 15 skills](docs/SKILLS.md) · [Examples](docs/WORKFLOWS.md) · [Test results](docs/BENCHMARKS.md)
+
+## How a request becomes a result
+
+OpenCode uses your request and the skill descriptions to select a workflow. The optional routing helper suggests matching IDs. **Plan** outlines the method and checks. **Build** uses permitted tools to carry them out. Verify activation in the skill tool history.
+
+For a literature review, discovery finds reports, document intake records what could be read, and review reconciles PRISMA counts. Bibliometric analysis can then map collaborations and trends in a curated corpus. [Follow the flow diagram and see the seven Python helpers](docs/ARCHITECTURE.md), or [look up a skill and its design sources](docs/SKILLS.md).
 
 ## Start in OpenCode
 
