@@ -2,7 +2,7 @@
 
 ## Offline gate
 
-Use Python 3.11+ with [optional document packages](../requirements-documents.txt) installed in a local environment for full coverage. From the repository root run
+Use Python 3.11+ with [optional document packages](../requirements-documents.txt) and [media dependencies](../requirements-media.txt) installed in a local environment for full coverage. From the repository root run
 
 ```sh
 python tools/install.py validate
@@ -13,7 +13,7 @@ Review skipped tests, not only exit status. Tests use temporary synthetic files 
 
 Use [the code manual](CODE.md) to check helper outputs and R graph creation. Validate installed files with python tools/install.py check. The skill-creator quick validator can provide an additional independent header check when available.
 
-The Python suite also exercises opt-in Scholar URLs, query encoding, full-text requirements, reordered pages, journal versus article indexing, integration installation and release-gate rejection. Install Node.js to run the [hook checks](../tests/router.mjs). The routing tests do not need an npm install.
+A documentation regression compares the four groups in the [skill tree](SKILL-TREE.md) against the order of the guide and checks for a matching catalog entry for each skill. The Python suite also exercises opt-in Scholar URLs, query encoding, full-text requirements, reordered pages, journal versus article indexing, integration installation and release-gate rejection. Install Node.js to run the [hook checks](../tests/router.mjs). The routing tests do not need an npm install.
 
 ## Optional live routing gate
 
@@ -24,9 +24,9 @@ python tests/opencode_smoke.py --model nvidia/qwen/qwen4-35b-a3b --agent both --
 python tests/release_gate.py routing.local.jsonl
 ```
 
-Pass --cli with the actual bundled executable if it is absent from PATH. Use --case research-discovery to isolate a case or --agent plan or --agent build to force one mode. The default runs both modes on [16 positive requests](../tests/prompts.json) and two negative controls in an ignored runs directory. Use --repeat 2 for two complete rounds or --workers 2 for up to two concurrent requests if the provider permits. Use --workspace only for a dedicated synthetic project. The older --agent alternate option is for diagnostics only. Keep that directory free of project data. Each probe requests a short plan without actions. Results contain tool names, status, time and retrieved IDs. A miss, provider error or 100-second timeout gives a nonzero exit. Positive cases require a completed native skill call before other tools, a model answer and exactly the expected set of skill IDs, each once. The two-skill request permits either order of completion. Only skill and read events are acceptable. The greeting and opt-out must answer without tool calls.
+Pass --cli with the actual bundled executable if it is absent from PATH. Use --case research-discovery to isolate a case or --agent plan or --agent build to force one mode. The default runs both modes on [19 positive requests](../tests/prompts.json) and two negative controls in an ignored runs directory. Use --repeat 2 for two complete rounds or --workers 2 for up to two concurrent requests if the provider permits. Use --workspace only for a dedicated synthetic project. The older --agent alternate option is for diagnostics only. Keep that directory free of project data. Each probe requests a short plan without actions. Results contain tool names, status, time and retrieved IDs. A miss, provider error or 100-second timeout gives a nonzero exit. Positive cases require a completed native skill call before other tools, a model answer and exactly the expected set of skill IDs, each once. The two-skill request permits either order of completion. Only skill and read events are acceptable. The greeting and opt-out must answer without tool calls.
 
-The [release gate](../tests/release_gate.py) requires every combination of prompt, trial and mode exactly once. Two full trials mean 72 checks. The result file is newly created, never appended. Release validation rejects misses, failures, stale fingerprints, missing cases, mixed model IDs and added retries. The fingerprint covers the source skill tree, root and integration guides, helper, routing prompts and runner. Separately verify the deployed payload with check-routing and confirm the plugin and all 15 definitions appear in the active service. A clean rerun after a fix must be a new complete suite. Preserve prior failures in the test record. Passing a finite suite cannot guarantee automatic use on unfamiliar requests.
+The [release gate](../tests/release_gate.py) requires every combination of prompt, trial and mode exactly once. Two full trials mean 84 checks. The result file is newly created, never appended. Release validation rejects misses, failures, stale fingerprints, missing cases, mixed model IDs and added retries. The fingerprint covers the source skill tree, root and integration guides, helper, routing prompts and runner. Separately verify the deployed payload with check-routing and confirm the plugin and all 17 definitions appear in the active service. A clean rerun after a fix must be a new complete suite. Preserve prior failures in the test record. Passing a finite suite cannot guarantee automatic use on unfamiliar requests.
 
 For a critical workflow inspect the actual answer, not just the skill event. Repeat the same prompt where activation is inconsistent.
 
@@ -36,4 +36,10 @@ Ask for a direct 2026 study of East Kolkata Wetlands cooling with a cap of three
 
 ## Release checks
 
-Review staged paths, credentials, absolute local paths, binaries, unexpected dependency files and git diff --check. Verify installation hashes and active service IDs after reload. Allow time for indexing. Keep previews private and push only the tested main branch. Compare the local and remote commit hashes. Do not publish test logs or project material.
+Review staged paths, credentials, absolute local paths, binaries, unexpected dependency files and git diff --check. Verify installation hashes and active service IDs after reload. Allow time for indexing. Keep test projects and logs private. Review the published history and push only the tested main branch with authorization. Compare the local and remote commit hashes. Do not publish test logs or project material.
+
+## Media and search regressions
+
+Run `node tests/router.mjs` and the Python suite. Confirm both animation modes change over time, synthetic audio survives the cut and captions are timed and escaped. Reject an unsafe path, a missing sound track, out-of-range trim, excessive narration and existing destinations. Inspect [the eight-second example](MEDIA.md) manually. Use a fresh project and the installed profile to test a documentary, an animation, a joint task and a poster in both modes.
+
+For a bounded search test ask for five recent WRF papers meeting both Scopus indexing and peer review. Inspect completed skill calls and tools on later steps. Record partial results and challenge pages. Ensure author links, navigation and year-only snippets cannot become verified articles. A successful routing test establishes no scientific recall score. Use narrow queries and small result pages when supported. Record the last page and unfinished checks before a large search. If a host is slow, resume from that log in smaller batches and keep every remaining page marked incomplete.

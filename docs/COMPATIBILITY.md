@@ -2,7 +2,7 @@
 
 See the [installation manual](INSTALLATION.md) for commands and current host references.
 
-| Environment | Evidence for this preview |
+| Environment | Evidence for this beta |
 |---|---|
 | Windows OpenCode Desktop bundled CLI and shared service | Deployed, catalog checked, optional routing hook and Qwen Plan and Build probes. Desktop window interactions were not automated. |
 | Claude Code, Codex, Gemini CLI, VS Code Copilot, Antigravity and Cursor | Folder layouts documented. No live client tests. |

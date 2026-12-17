@@ -36,4 +36,23 @@ for (const agent of ["build","plan"]) {
   assert.deepEqual(test.messages,event.messages)
   assert.deepEqual(test.tools,event.tools)
 }
+const wrf = {role:"user",content:[{type:"text",text:"Find 5 recent WRF papers, Scopus indexed and peer reviewed"}]}
+for (const messages of [[wrf],[wrf,{role:"tool",content:user.content}]]) {
+  const e={agent:"build",messages,system:[],tools:{skill:{description:"research-discovery"},websearch:{},webfetch:{}}}
+  hook(e)
+  assert.ok(e.tools.webfetch && !e.tools.websearch)
+}
+for (const text of ["Use Parallel Web Search to find WRF articles", "Find recent WRF articles"]) {
+  const tools={websearch:{}}
+  if (text.startsWith("Use")) tools.webfetch={}
+  hook({agent:"plan",messages:[{role:"user",content:[{type:"text",text}]}],system:[],tools})
+  assert.ok(tools.websearch)
+}
+const neutral = {agent:"plan",messages:[user,{role:"tool",content:wrf.content}],system:[],
+  tools:{skill:{description:"data-analysis"},websearch:{},webfetch:{}}}
+hook(neutral)
+assert.ok(neutral.tools.websearch)
+assert.deepEqual(route("Design a conference poster and a thumbnail"),["design-visualization"])
+assert.deepEqual(route("Edit raw footage with subtitles"),["documentary-production"])
+assert.deepEqual(route("Use keyframes to create motion graphics"),["animation-motion"])
 console.log("Routing checks passed")

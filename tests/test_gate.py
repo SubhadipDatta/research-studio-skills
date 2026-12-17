@@ -19,12 +19,30 @@ class ReleaseGate(unittest.TestCase):
                     rows.append(dict(expected=name, trial=i, agent=agent, revision=revision,
                                      skills=skills, events=[["skill", "completed"]]*len(skills),
                                      status="answered", matched=True, seconds=1, model="nvidia/qwen/test"))
-        self.assertEqual(validate(rows)["checks"], 72)
+        self.assertEqual(validate(rows)["checks"], 4*(len(smoke.PROMPTS)+len(smoke.CONTROLS)))
         for bad in [rows[:-1], rows+rows[:1], [dict(rows[0], matched=False)]+rows[1:],
                     [dict(rows[0], revision="stale")]+rows[1:],
                     [dict(rows[0], skills=[])]+rows[1:]]:
             with self.assertRaises(ValueError):
                 validate(bad)
+
+    def test_published_tree_matches_guide_and_catalog(self):
+        import re
+        tree = (install.ROOT/"docs"/"SKILL-TREE.md").read_text(encoding="utf-8")
+        guide = (install.ROOT/"AGENTS.md").read_text(encoding="utf-8")
+        ids = re.findall(r"^\| [^|\n]+ \| ([a-z0-9-]+) \|$", guide, re.M)
+        self.assertEqual(len(ids), 17)
+        self.assertEqual(re.findall(r"[├└]── ([a-z][a-z-]+) +", tree), ids)
+        for doc in (tree, (install.ROOT/"docs"/"SKILLS.md").read_text(encoding="utf-8")):
+            self.assertEqual(sorted(re.findall(r"skills/([a-z-]+)/SKILL.md", doc)), sorted(ids))
+
+    def test_guide_has_unique_complete_routes(self):
+        guide = (install.ROOT/"AGENTS.md").read_bytes()
+        for changed in (guide + b"\n| Duplicate | animation-motion |\n",
+                        guide.replace(b"| research-discovery |", b"| unknown-workflow |")):
+            with patch.object(Path, "read_bytes", return_value=changed):
+                with self.assertRaisesRegex(ValueError, "exactly once"):
+                    install.validate()
 
     def test_routing_install_is_opt_in_and_preserves_existing_files(self):
         with tempfile.TemporaryDirectory() as d, patch.object(Path, "home", return_value=Path(d)):

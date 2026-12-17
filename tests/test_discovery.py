@@ -48,6 +48,33 @@ class SearchPolicy(unittest.TestCase):
         q.update(stop="exhausted", pages=[dict(cursor="a", ids=[])])
         self.assertIn("unverified", screen.coverage({"queries": [q]})[0]["problems"])
 
+    def test_wrf_requires_separate_article_proofs(self):
+        from datetime import date
+        hits = json.loads((ROOT/"examples/discovery/latest.json").read_text(encoding="utf-8"))
+        rows = [screen.decide(h, None, "both", strict=True) for h in hits]
+        ranking = screen.latest(rows, 5, date(2026,12,17), "both")
+        self.assertEqual([h["title"][-1] for h in ranking["newest_candidates"]], list("CBA"))
+        self.assertEqual(rows[3]["unresolved"], ["peer", "scopus"])
+        self.assertEqual(rows[4]["unresolved"], ["scopus"])
+
+    def test_latest_with_partial_evidence(self):
+        from datetime import date
+        item = dict(match="direct", relevant=True, year=2026, access="abstract",
+                    source_locator="fixture", retracted=False, retraction_proof="notice index",
+                    scopus=True, scopus_scope="article", scopus_year=2026, scopus_proof="record",
+                    peer=True, peer_scope="article", peer_proof="review report", date_proof="publisher")
+        records = [dict(item, title=str(i), published=stamp) for i, stamp in enumerate(
+            ["2026-01-27", "2026-05-09", "2026-11-30", "2026", "2026-12-18", "2026-02-30"])]
+        records.extend([dict(records[2], **change) for change in
+                        (dict(peer_scope="journal"), dict(scopus=None), dict(date_proof=""))])
+        rows = [screen.decide(hit, None, "both", strict=True) for hit in records]
+        result = screen.latest(rows, 5, date(2026,12,17), "both")
+        self.assertEqual([h["title"] for h in result["newest_candidates"]], ["2","1","0"])
+        self.assertEqual([r["decision"] for r in rows[3:]], ["pending","exclude"]+["pending"]*4)
+        self.assertEqual(len(screen.latest(rows, 1, date(2026,12,17), "both")["newest_candidates"]),1)
+        with self.assertRaises(ValueError):
+            screen.latest(rows, 0, date(2026,12,17), "both")
+
     def test_strict_screen(self):
         hit = dict(title="Synthetic pond", match="direct", relevant=True, year=2024, access="abstract",
                    source_locator="fixture A", retracted=False, retraction_proof="notice index",

@@ -1,0 +1,8 @@
+# Graphic design for research communication
+
+Identify the viewer, intended action, viewing distance, brand, required copy, format, dimensions, distribution rights and accessibility constraints. Inspect supplied artwork, style guides, fonts and prior campaign material. For an open brief compare two distinct compositions before choosing.
+
+- **Posters and evidence graphics.** Establish the reading path from question to graphic to conclusion. Set the grid and hierarchy at target dimensions. Replace vague prominence with explicit numbers, units, uncertainty and evidence locators. Use a reduced-size proof and a physical-size crop to test hierarchy and detail.
+- **Identity systems.** Specify typography roles, spacing, colors with contrast pairs, icon geometry, minimum mark size, monochrome use and usage exclusions. Preserve existing brand requirements. Deliver editable vector originals, font and asset credits, and tested exports.
+- **Film graphics.** Establish title cards, lower thirds, diagram style, captions and thumbnail as one system. Check accuracy of names, roles and dates. Test on bright and dark shots, small phone screens and the cropped platform preview. Keep captions and subject faces clear. Never use a thumbnail that misrepresents the evidence.
+- **Handoff.** Name layers, isolate foreground and background, mark pivot points and specify intended transitions. Keep vectors, alpha and editable text where supported. Hand timing to animation-motion and shot placement to documentary-production. For print verify bleed, resolution and the printer's requested color profile. For screens inspect at actual display size. Credit licensed elements and preserve accessible text equivalents.

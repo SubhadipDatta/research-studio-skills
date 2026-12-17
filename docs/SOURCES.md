@@ -1,6 +1,6 @@
 # Sources and design provenance
 
-This index covers the external references linked throughout the v0.1.1 Markdown guides. The 15 skill sections cite **68 distinct upstream files from 29 GitHub repositories**. Two files inform more than one skill, giving 70 entries. To connect a user request to a source, start with the [skill catalog](SKILLS.md). For the implementation, see [the component guide](ARCHITECTURE.md).
+This index covers the external references linked throughout the v0.2.0-beta.1 Markdown guides. The original 15 skill sections cite **68 distinct upstream files from 29 GitHub repositories**. Two files inform more than one skill, giving 70 entries. To connect a user request to a source, start with the [skill catalog](SKILLS.md). For the implementation, see [the component guide](ARCHITECTURE.md).
 
 - [Research methods and bibliometrics](#research-methods-and-bibliometrics)
 - [Host installation and compatibility](#host-installation-and-compatibility)
@@ -197,3 +197,21 @@ Use the [installation manual](INSTALLATION.md) for package-specific steps and [c
 ## Live search examples
 
 The [historical benchmark](BENCHMARKS.md) discusses a [2026 East Kolkata Wetlands paper](https://www.mdpi.com/2073-4441/18/6/672) and a [2021 Kolkata wetland study](https://doi.org/10.1016/j.crsust.2021.100066). These were retrieval examples. They do not establish comprehensive coverage or substitute for a project's own evidence ledger. The JSON examples in the repository are synthetic.
+
+## Documentary production
+
+The new workflows and local helpers are original implementations. These references informed the methods. They are separate from the upstream skill-file count.
+
+- [Documentary Accountability Working Group framework](https://www.docaccountability.org/framework) for participant care and accountability.
+- [W3C accessible audio and video](https://www.w3.org/WAI/media/av/) and [WebVTT](https://www.w3.org/TR/webvtt1/) for alternatives, subtitles and timed cues.
+- [FFmpeg filters](https://ffmpeg.org/ffmpeg-filters.html) for trimming, padding, mixing and concatenating video and [PyAV](https://pyav.org/docs/stable/) for stream inspection.
+
+## Animation and motion graphics
+
+- [Blender Grease Pencil animation tools](https://docs.blender.org/manual/en/latest/grease_pencil/animation/tools.html) and [Manim](https://docs.manim.community/en/stable/) for optional artist and code workflows.
+- [Pillow drawing](https://pillow.readthedocs.io/en/stable/reference/ImageDraw.html), [NumPy cross products](https://numpy.org/doc/stable/reference/generated/numpy.cross.html) and [imageio-ffmpeg](https://github.com/imageio/imageio-ffmpeg) for frames, surface shading and local encoding.
+- [Graphic design basics](https://helpx.adobe.com/si/express/how-to/graphic-design-basics.html) supplements the original design references for poster hierarchy and composition.
+
+## Search integration
+
+The [OpenCode 2.5.1 Parallel provider](https://github.com/anomalyco/opencode/blob/v2.5.1/packages/core/src/plugin/websearch/parallel.ts) explains the external search tool shown in the WRF case. A generic failure cannot identify the provider-side cause. See the [test record](BENCHMARKS.md).

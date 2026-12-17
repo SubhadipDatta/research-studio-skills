@@ -1,4 +1,7 @@
 {
+  "documentary-production": "Edit our raw field footage into a documentary with a voice-over and subtitles.",
+  "animation-motion": "Animate a 3D model of a terrain surface and add 2D motion graphics.",
+  "documentary-production+animation-motion": "Create a documentary from field interviews with animated sections showing heat transfer.",
   "research-planning": "Design a six-month pilot comparing shaded and exposed sites.",
   "research-discovery": "How would you find peer-reviewed pond cooling studies from 2020–2025 and check Scopus status?",
   "document-intelligence": "How should you check all pages in a multi-page PDF and verify a scanned table and figure?",

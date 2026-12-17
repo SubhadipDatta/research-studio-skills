@@ -35,11 +35,12 @@ def validate():
         raise ValueError("The repository and OpenCode routing guides differ")
     payload = files(SOURCE)
     ids = {path.parts[0] for path in payload}
-    if len(ids) != 15:
-        raise ValueError("Expected 15 skill directories")
+    if len(ids) != 17:
+        raise ValueError("Expected 17 skill directories")
+    entries = re.findall(r"^\| [^|\n]+ \| ([a-z0-9-]+) \|$", guide.decode("utf-8").replace("\r", ""), re.M)
+    if sorted(entries) != sorted(ids):
+        raise ValueError("Routing guide must list every installed skill exactly once")
     for name in ids:
-        if ("| "+name+" |").encode() not in guide:
-            raise ValueError(f"Missing routing entry for {name}")
         data = (SOURCE/name/"SKILL.md").read_text(encoding="utf-8")
         front = re.match(r"---\nname: ([a-z0-9]+(?:-[a-z0-9]+)*)\ndescription: (.+)\n---\n", data)
         if not front or front[1] != name or len(name) > 64:
@@ -126,4 +127,4 @@ if __name__ == "__main__":
         print(routing(a.parent, check=a.action == "check-routing"))
     elif a.action != "validate":
         print(install(a.parent, check=a.action == "check"))
-    print(f"{a.action} OK, 15 skills, {len(validate())} files")
+    print(f"{a.action} OK, 17 skills, {len(validate())} files")

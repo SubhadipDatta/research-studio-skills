@@ -1,5 +1,14 @@
 # Change log
 
+## 0.2.0-beta.1 · 2026-12-17
+
+- Prepared the first public beta. Added a [skill tree](docs/SKILL-TREE.md) with responsibilities, boundaries and handoffs. The README now explains why each group exists.
+
+- Added documentary production, voice-over editing, 2D and 3D animation and motion graphics. Extended graphic design with poster, identity and thumbnail guidance.
+- Added local media helpers, an eight-second example, validation tests and [documentation](docs/MEDIA.md). The collection now has 17 skills.
+- Reorganized AGENTS.md by outcome, mode, handoff, evidence and delivery. Installation checks now reject duplicate and unknown routing rows.
+- Updated OpenCode routing for combined workflows, partial search failures, sequential HTML retrieval and stricter checks for recent, indexed, peer-reviewed papers. See [measured limits](docs/BENCHMARKS.md).
+
 ## 0.1.1 · 2026-12-17
 
 - Added offline bibliometric analysis, collaboration and keyword networks, publication trends, fractional credit, study site exports and a worked PRISMA flow.

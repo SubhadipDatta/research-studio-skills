@@ -1,16 +1,47 @@
 # Research Studio Skills
 
-**Private preview · v0.1.1**
+**Public beta · v0.2.0-beta.1**
 
-Fifteen portable skills for academic and corporate R&D. Start from a research question, follow the evidence through analysis and review, and produce a document, decision or implementation. The skills also work individually.
+**Research Studio helps academic and industry teams keep track of what supports a result, how it was produced and where it can safely be used.** Its 17 portable skills guide an AI assistant through the parts of a project you need, from finding papers to testing code, assessing an investment or making a short research film.
 
-[Components and how they work](docs/ARCHITECTURE.md) · [Source index](docs/SOURCES.md) · [AGENTS.md](AGENTS.md) · [Installation manual](docs/INSTALLATION.md) · [All 15 skills](docs/SKILLS.md) · [Examples](docs/WORKFLOWS.md) · [Test results](docs/BENCHMARKS.md)
+[Install](docs/INSTALLATION.md) · [See the skill tree and handoffs](docs/SKILL-TREE.md) · [Explore all 17 skills](docs/SKILLS.md) · [See worked examples](docs/WORKFLOWS.md) · [Read the test results](docs/BENCHMARKS.md)
 
-## How a request becomes a result
+## Why Research Studio exists
 
-OpenCode uses your request and the skill descriptions to select a workflow. The optional routing helper suggests matching IDs. **Plan** outlines the method and checks. **Build** uses permitted tools to carry them out. Verify activation in the skill tool history.
+Consider a request for the five newest peer-reviewed WRF papers indexed in Scopus. A search can return dozens of links, including author pages, duplicate versions and journals that mention indexing. Which five papers actually qualify? Which sources failed? Could a colleague repeat the search next month and identify what changed?
 
-For a literature review, discovery finds reports, document intake records what could be read, and review reconciles PRISMA counts. Bibliometric analysis can then map collaborations and trends in a curated corpus. [Follow the flow diagram and see the seven Python helpers](docs/ARCHITECTURE.md), or [look up a skill and its design sources](docs/SKILLS.md).
+Research Studio gives the assistant a method for answering those questions. It asks for a record of the searches, a decision for each paper and separate evidence for each requirement. If only three papers qualify, the reader should see **three verified papers and the reasons the others are pending**. [Try that case with synthetic records](docs/CODE.md#date-ranking-for-recent-publications).
+
+The same problem appears later in a project. A statistic loses its units on a slide. A map of author affiliations is mistaken for study locations. A film shows a simulation without explaining what was measured. The skills carry the relevant evidence and limits into each new output so a reviewer can check it.
+
+## Why these 17 skills belong together
+
+Each skill owns a different decision or deliverable. Work that shares the same inputs and checks stays together. Steps that benefit from a second look, such as writing code and reviewing it, stay separate. You can use a single workflow or combine several. [Read the grouping rationale](docs/MERGE-METHODOLOGY.md).
+
+| Where work can go wrong | Skills to use | What you can check or reuse |
+|---|---|---|
+| A broad question leads to an inconsistent search | Research planning and research discovery | A defined question, inclusion criteria, dated search log and update history |
+| An unread table or duplicate paper changes the conclusion | Document intelligence and literature review | Page and table coverage, screening decisions, PRISMA counts and a curated evidence set |
+| A plausible conclusion goes beyond the evidence | Scientific review and research writing | Counterevidence, limits on causal claims and a draft with source locations |
+| A map or estimate hides missing data, units or scale | Data analysis and geospatial intelligence | Explicit transformations, uncertainty, spatial filters and checks on remote sensing products |
+| A prototype works once but fails in a new environment | Software engineering, code review, IoT engineering and AI/ML engineering | Reproduction steps, regression tests, sensor checks and model evaluation criteria |
+| A business recommendation depends on an optimistic assumption | Market research and decision analysis | Competitor evidence, cost assumptions and the point at which the recommendation changes |
+| A visual or film loses its connection to the underlying observations | Design and visualization, documentary production, and animation and motion graphics | Editable artwork, shot and consent records, timed narration, source labels and review cuts |
+
+## Example project · Do urban ponds cool surrounding streets?
+
+1. **Define the comparison.** Decide whether the question concerns satellite-derived surface temperature or air temperature measured at street level. Plan separate analyses for each.
+2. **Find and inspect the evidence.** Search independent sources, record blocked pages, remove duplicates and mark papers where only the abstract was available. Link extracted values to the original page, figure or table.
+3. **Analyze and challenge the result.** Map the actual study sites. Check weather, season, vegetation and distance from water as alternative explanations. Report conflicts and uncertainty in the review.
+4. **Communicate the finding.** Turn the checked evidence into a planning brief, poster or narrated film. Link each factual statement to a source. Mark missing observations in the animation and distinguish field footage from reconstruction.
+
+[Follow the review example](docs/WORKFLOWS.md) · [Make an eight-second synthetic film](docs/MEDIA.md) · [See the components and nine local Python helpers](docs/ARCHITECTURE.md)
+
+## How it works
+
+Describe the outcome in everyday language. OpenCode uses the skill descriptions and [AGENTS.md](AGENTS.md) to select a workflow. The optional integration suggests relevant skills. **Plan** outlines the method and checks. **Build** uses permitted tools and verifies the result. A completed skill call shows which instructions the assistant actually loaded.
+
+The skills guide the model. They cannot guarantee a complete search, grant database access or replace expert review. [See the evidence behind each workflow](docs/SOURCES.md) and [the measured limitations](docs/BENCHMARKS.md).
 
 ## Start in OpenCode
 
@@ -34,16 +65,6 @@ For automatic selection in both Plan and Build review [the root routing rules](A
 
 You can ask in natural language. The model may miss a skill, so inspect the skill event or request its ID directly on critical tasks.
 
-## Coverage
-
-| Work | Capabilities |
-|---|---|
-| Research and review | Protocols, literature discovery, search updates, duplicate review, page and visual checks, critical appraisal, systematic reviews, scientific writing |
-| Data and geography | Excel, statistics, Python, R, MATLAB, graphs, GIS filters, remote sensing, spatial SQL, GeoAI and maps |
-| Communication | DOCX, PPTX, Canva handoffs, editable draw.io diagrams, technical documentation, accessible charts and web design |
-| Engineering | Full-stack development, multi-source debugging, code review, parallel computing, MCP tools, IoT and AI training through deployment |
-| Decisions | Product and market research, risk, uncertainty, sensitivity analysis and investment choices |
-
 ## Bibliometrics and trends
 
 Run [the bibliometric workflow](skills/literature-review/references/bibliometrics.md) on screened records to map keyword co-occurrence, co-authors, institutions, cross-country collaboration, co-citations, bibliographic coupling and study locations. Count full and fractional contributions and inspect year-by-year trends. See [the worked PRISMA example](docs/WORKFLOWS.md) and [code manual](docs/CODE.md).
@@ -57,7 +78,9 @@ The package supplies instructions, optional Python utilities and synthetic test 
 - [Installation, update, rollback and removal](docs/INSTALLATION.md) and [platform compatibility](docs/COMPATIBILITY.md)
 - [Architecture and handoffs](docs/ARCHITECTURE.md), [catalog](docs/SKILLS.md) and [worked workflows](docs/WORKFLOWS.md)
 - [Code manual and file formats](docs/CODE.md), [test procedures](docs/TESTING.md) and [benchmark results](docs/BENCHMARKS.md)
-- [How 19 responsibilities became 15 skills](docs/MERGE-METHODOLOGY.md), [source credits](docs/SOURCES.md) and [third-party notices](THIRD-PARTY-NOTICES.md)
+- [How the workflows were grouped](docs/MERGE-METHODOLOGY.md), [source credits](docs/SOURCES.md) and [third-party notices](THIRD-PARTY-NOTICES.md)
 - [Release history](CHANGELOG.md) and [maintenance](CONTRIBUTING.md)
 
-This repository is private. Keep unpublished material, raw model traces, project data and credentials outside Git.
+## Beta feedback and terms
+
+To report a problem, include your host and version, Plan or Build mode, a small synthetic example, the expected skill and the observed result. Remove personal paths, credentials, private research and raw model traces before posting. See [contribution guidance](CONTRIBUTING.md) and [usage and third-party notices](THIRD-PARTY-NOTICES.md).

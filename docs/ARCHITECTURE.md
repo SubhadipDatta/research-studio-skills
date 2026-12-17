@@ -1,8 +1,8 @@
 # Components and how they work
 
-Research Studio Skills v0.1.1 combines [15 task workflows](SKILLS.md) with seven local Python helpers in four of the workflows. OpenCode supplies the model, conversation, permissions and available tools. You can start with a question. You do not need to name a skill or provide a starting URL.
+Research Studio Skills v0.2.0-beta.1 combines [17 task workflows](SKILLS.md) with nine local Python helpers in six of the workflows. OpenCode supplies the model, conversation, permissions and available tools. You can start with a question. You do not need to name a skill or provide a starting URL.
 
-[See all 15 skills and their sources](SKILLS.md) · [Follow an example](WORKFLOWS.md) · [Read the code manual](CODE.md) · [Check test results](BENCHMARKS.md)
+[Browse the skill tree](SKILL-TREE.md) · [See all 17 skills and their sources](SKILLS.md) · [Follow an example](WORKFLOWS.md) · [Read the code manual](CODE.md) · [Check test results](BENCHMARKS.md)
 
 ## What happens after you ask
 
@@ -37,7 +37,7 @@ flowchart TD
 
 Look for a completed **skill** tool call with the intended ID in OpenCode. A recommendation alone does not prove activation. If it was missed, ask explicitly, for example `Use research-discovery to plan this search.` If the host denies access, report the missing step and stay within the permission boundary.
 
-The [global guide](../integrations/opencode/AGENTS.md) mirrors the root file. The installer checks that the two copies match. The optional hook recognizes English task patterns in the first 12,000 characters of the latest user text in Plan and Build. The hook skips recognized opt-outs, explicit skill mentions and other agents. It leaves stored messages, permissions and provider settings unchanged. Other clients use their own selection mechanisms. See [installation and rollback](INSTALLATION.md).
+The [global guide](../integrations/opencode/AGENTS.md) mirrors the root file. The installer checks that the two copies match and that each installed ID appears exactly once in the routing tables. The guide establishes mode and permissions, chooses the workflow by outcome, defines handoffs, verifies current literature and checks the deliverable. The optional hook recognizes English task patterns in the first 12,000 characters of the latest user text in Plan and Build. Skill suggestions skip recognized opt-outs, explicit skill mentions and other agents. During recognized literature searches, including an explicit @research-discovery request, the integration also requests sequential HTML retrieval and removes websearch from the outgoing tool list when webfetch is available. A request to use Parallel Web Search explicitly keeps it available. Verify actual tool events, since host behavior can vary. It leaves stored messages, permissions and provider settings unchanged. Other clients use their own selection mechanisms. See [installation and rollback](INSTALLATION.md).
 
 ## Follow a research question through the system
 
@@ -67,6 +67,8 @@ Use [PRISMA reporting](WORKFLOWS.md#prisma-flow-reconciliation) to account for h
 | Literature review | [bibliometrics.py](../skills/literature-review/scripts/bibliometrics.py) | Counts contributions, publication trends, collaboration and citation links. Exports tables and site points. | Curate names, years, references and study locations before analysis. |
 | Literature review | [visuals.py](../skills/literature-review/scripts/visuals.py) | The analyzer calls this renderer for network, publication and location previews. | The network layout is schematic. Inspect full edge lists and GIS layers for detail. |
 | Geospatial intelligence | [pixels.py](../skills/geospatial-intelligence/scripts/pixels.py) | Checks quality bits and scaling for sampled Landsat 8/9 Collection 2 Level-2 pixels. | Confirm product metadata and validate the wider spatial analysis. |
+| Documentary production | [cut.py](../skills/documentary-production/scripts/cut.py) | Assembles local clips, a WAV narration, timeline and optional WebVTT captions. | Consent, claims, caption timing, privacy and the complete mix. |
+| Animation and motion graphics | [render.py](../skills/animation-motion/scripts/render.py) | Renders a chart reveal or rotating grid to MP4 and PNG. | Units, labels, visual meaning and temporal accuracy. |
 
 ### What connects the stages?
 
@@ -83,3 +85,7 @@ For literature discovery the default is permitted public HTML search and retriev
 - **A purchase decision** uses [market-research](../skills/market-research/SKILL.md) to establish alternatives and [decision-analysis](../skills/decision-analysis/SKILL.md) to compare cost, constraints and uncertainty.
 
 [Browse every skill and its sources](SKILLS.md) · [Read the design history](MERGE-METHODOLOGY.md) · [Open the central reference index](SOURCES.md)
+
+## Film and animation handoff
+
+Use [the media walkthrough](MEDIA.md) for commands. The graphic design brief sets the identity, contrast and layout. Pass numbered shots and approved claims to the animator. Return timed clips, stills and the data source to the editor. Keep a transcript and optional narration track alongside the project. The local helpers operate on explicit files and never infer consent or publish results.

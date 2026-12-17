@@ -1,5 +1,6 @@
 """Flag local screening decisions and incomplete pagination without network requests."""
 import argparse
+from datetime import date
 import json
 import re
 from pathlib import Path
@@ -69,12 +70,57 @@ def decide(hit, years, require, strict=False, full_text=False):
     if require == "either":
         if True not in flags:
             (pending if None in flags else fail).append(require)
+    elif require == "both":
+        for label, status in (("peer", peer), ("scopus", scopus)):
+            if status is False:
+                fail.append(label)
+            elif status is None:
+                pending.append(label)
     elif False in flags:
         fail.append(require)
     elif None in flags:
         pending.append(require)
     return {"decision": "exclude" if fail else "pending" if pending else "candidate",
             "failed": fail, "unresolved": pending, "hit": hit}
+
+
+def latest(rows, limit, cutoff, require):
+    """Rank pre-deduplicated strict decisions on a common publication date basis."""
+    if limit < 1:
+        raise ValueError("Positive limit required")
+    ranked = []
+    for row in rows:
+        if row["decision"] != "candidate":
+            continue
+        hit = row["hit"]
+        reasons = []
+        raw = hit.get("published")
+        try:
+            when = date.fromisoformat(raw)
+            if raw != when.isoformat() or str(when.year) != str(hit.get("year")):
+                raise ValueError
+        except (TypeError, ValueError):
+            reasons.append("published")
+        else:
+            if when > cutoff:
+                row["failed"].append("after_cutoff")
+                row["decision"] = "exclude"
+                continue
+        if not isinstance(hit.get("date_proof"), str) or not hit["date_proof"].strip():
+            reasons.append("date_proof")
+        if require in ("both", "peer") and hit.get("peer_scope") != "article":
+            reasons.append("peer_scope")
+        if require == "either" and hit.get("peer_scope") != "article":
+            if decide(hit, None, "scopus", strict=True)["decision"] != "candidate":
+                reasons.append("article_index_or_review")
+        if reasons:
+            row["unresolved"].extend(reasons)
+            row["decision"] = "pending"
+        else:
+            ranked.append(hit)
+    ranked.sort(key=lambda h: h["published"], reverse=True)
+    return dict(as_of=cutoff.isoformat(), requested=limit, eligible=len(ranked),
+                newest_candidates=ranked[:limit])
 
 
 def coverage(log):
@@ -113,11 +159,19 @@ if __name__ == "__main__":
     p.add_argument("--log", type=Path)
     p.add_argument("--strict", action="store_true")
     p.add_argument("--full-text", action="store_true")
+    p.add_argument("--latest", type=int, help="Rank deduplicated reports with complete dates, implies strict")
+    p.add_argument("--as-of", type=date.fromisoformat, help="Inclusive date for --latest")
     p.add_argument("--output", required=True, type=Path)
     a = p.parse_args()
+    if (a.latest is None) != (a.as_of is None):
+        p.error("Use --latest and --as-of together")
+    if a.latest is not None:
+        a.strict = True
     hits = json.loads(a.hits.read_text(encoding="utf-8-sig"))
     years = parse_years(a.years)
     result = {"screening": [decide(h, years, a.require, a.strict, a.full_text) for h in hits]}
+    if a.latest is not None:
+        result["ranking"] = latest(result["screening"], a.latest, a.as_of, a.require)
     if a.log:
         result["coverage"] = coverage(json.loads(a.log.read_text(encoding="utf-8-sig")))
     with a.output.open("x", encoding="utf-8") as out:

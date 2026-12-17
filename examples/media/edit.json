@@ -1,0 +1,27 @@
+{
+  "clips": [
+    {
+      "file": "chart.mp4",
+      "start": 0,
+      "end": 4.96
+    },
+    {
+      "file": "surface.mp4",
+      "start": 0,
+      "end": 3.04
+    }
+  ],
+  "silent": true,
+  "captions": [
+    {
+      "start": 0,
+      "end": 4.8,
+      "text": "Synthetic measurements. A gap marks a missing observation."
+    },
+    {
+      "start": 5,
+      "end": 7.9,
+      "text": "The rotating mesh shows relative height."
+    }
+  ]
+}

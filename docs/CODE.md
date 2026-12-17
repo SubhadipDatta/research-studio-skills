@@ -10,7 +10,7 @@ All commands start at the repository root. Python 3.11+ is required. Helpers use
 
 The [root guide](../AGENTS.md) and its [installation copy](../integrations/opencode/AGENTS.md) must be byte-identical and list every installed ID. The routing command verifies the group before it copies both the guide and [JavaScript hook](../integrations/opencode/research-studio.js) into a global OpenCode profile. It refuses a conflicting file. check-routing only reads and compares. Neither command adjusts permissions.
 
-The hook examines text from the most recent user message, bounded to 12,000 characters, before a Plan or Build response. It recognizes English task patterns, selects up to three matching IDs, and adds a short native tool call recommendation to the outgoing instructions. It skips other agents, later tool results, unsupported hosts and recognized opt-outs. It does not execute tools, contact providers, retain data, change the message or override a denied skill. The LLM can still select a different skill. The portable fallback is the description and instructions in each skill folder.
+The hook examines text from the most recent user message, bounded to 12,000 characters, before a Plan or Build response. It recognizes English task patterns, selects up to three matching IDs, and adds a short native tool call recommendation to the outgoing instructions. It suggests IDs only on the initial user step, skipping other agents, unsupported hosts and recognized opt-outs. A separate rule reads the latest user message through tool continuations and filters websearch for recognized literature requests when webfetch is available, unless the user explicitly enables that provider. It does not execute tools, contact providers, retain data, change the message or override a denied skill. The LLM can still select a different skill. The portable fallback is the description and instructions in each skill folder.
 
 ## Literature tools
 
@@ -108,3 +108,19 @@ python skills/geospatial-intelligence/scripts/pixels.py runs/pixels.csv
 - [MATLAB example](../examples/check_values.m) shows the same missing-value policy. Run only in an authorized installation.
 - [Mock handler](../examples/mock_tool.py) demonstrates allowlisted inputs and untrusted output. It implements no MCP transport or authentication.
 - [Office and parallel tests](../tests/test_formats.py) show synthetic workbook, slide, chart and process-pool round trips. [Offline tests](../tests/test_release.py) exercise failure modes. [Routing probes](../tests/opencode_smoke.py) contact the explicitly selected configured provider. Read [testing](TESTING.md) before running them.
+
+## Date ranking for recent publications
+
+For an already deduplicated hit list on one publication date basis, run
+
+```sh
+python skills/research-discovery/scripts/screen.py examples/discovery/latest.json --require both --latest 5 --as-of 2026-12-17 --output runs/ranked.json
+```
+
+[The five synthetic WRF records](../examples/discovery/latest.json) should yield C, B and A in descending order. D and E stay pending. D has journal coverage only and E has no indexing confirmation. Replace the example path with the project hit list to run the check on real observations.
+
+The paired flags imply strict screening. Supply `published` in YYYY-MM-DD, matching `year`, and a `date_proof` locator. Required peer review needs `peer_scope` equal to `article` and a proof locator. Scopus needs the existing article scope, year and proof. Missing dates or evidence remain pending, dates after the cutoff are excluded. The ranking returns at most N candidates sorted newest first. Equal dates retain input order. Check boundary ties. The helper cannot authenticate the evidence, merge duplicates or establish completeness. Inspect each source before reporting any candidate as verified.
+
+## Local film utilities
+
+[Media commands and input contracts](MEDIA.md) cover render.py and cut.py. Both use a temporary output location. The renderer validates the frame count before copying the MP4 and PNG to new paths. The editor probes local sources with PyAV, invokes FFmpeg with an argument list, checks duration and audio presence, and renames the review directory after success. The [regression tests](../tests/test_media.py) exercise synthetic media. Neither program generates a voice.

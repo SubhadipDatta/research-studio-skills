@@ -11,6 +11,14 @@ Translate the user's question into concepts before searching. Derive queries you
 
 For literature discovery load [the search protocol](references/search.md). Start from the research question and build multiple independent searches. Always separate executed queries, unsearched sources and provisional leads. Use [screen.py](scripts/screen.py) to check local records against strict filters and [search-log.json](assets/search-log.json) to record pagination and coverage.
 
+## Recover from failed searches and verify recent reports
+
+For public HTML use webfetch on accessible journal and repository search pages. Avoid provider-backed websearch, including Parallel, in this workflow. Search sequentially. Keep successful leads when one tool call fails and log the query and page. Do not diagnose a rate limit or CAPTCHA without evidence. Try an independent source or a narrower concept once. Never repeat a blocked request.
+
+For the latest N papers expand acronyms and use topic-specific terminology. Returned links include navigation, authors and references. Count only article-level records. Open and inspect the actual paper or its publisher page. Check title, DOI, date, version and relevance. Deduplicate reports and sort by the requested date basis and cutoff. Hold incomplete dates out of exact rankings. Verify peer review and Scopus article indexing separately. A journal name, DOI or search snippet cannot prove either. If fewer than N qualify, show the verified subset and pending candidates separately. Say newest verified among the searched sources and disclose coverage gaps.
+
+**Final answer for latest N**. Start with "Verified X of N" and name the searched sources and cutoff. When X is zero, state that no report met all verification requirements. Keep provisional leads in a separate unranked pending section with missing proof per record. Never head it "most recent papers". For eligible records check each adjacent pair of ISO dates newest first. Report ties and avoid a global recency claim. If execution is authorized, deduplicate first and run screen.py with --latest N --as-of YYYY-MM-DD and the requested --require setting. Supply published (YYYY-MM-DD), matching year, date_proof and article-level peer_scope when required. Evidence strings must point to inspected records.
+
 ## Execute the search
 
 - Start with two independent routes appropriate to the discipline. For example pair a journal search with a university repository or public subject catalog. Use general Google Search when available for broader discovery. If native search is cancelled, try a permitted public search page through a background fetch. A user does not need to supply starting URLs.

@@ -1,5 +1,29 @@
 # Preview test record
 
+## 0.2.0-beta.1 targeted verification · 2026-12-17
+
+### Local checks and rendering
+
+The offline suite passed 40 tests, including the JavaScript routing checks. Validation checked all 17 skill IDs and 40 managed files. The root and OpenCode guides must match byte for byte and every installed ID must occur exactly once in the routing tables. Invalid guide rows, invalid edits, missing audio, excessive voice-over length, overlapping captions and attempts to reuse preview destinations were exercised.
+
+The [example](MEDIA.md) uses synthetic values. Chart and mesh exports each decoded to 150 frames. A 4.96-second chart and 3.04-second surface cut with a local synthetic voice yielded 200 video frames at 25 fps, non-silent 48 kHz audio and three timed captions. The installed preview, timeline and VTT matched the test environment by SHA-256. The silent example also exported successfully. The review verified streams, sample imagery and timing. Human assessment of speech, real field footage, privacy redaction, a full Blender project and broadcast mastering remain untested.
+
+### OpenCode selection
+
+The Windows tests used the bundled CLI and NVIDIA Qwen (nvidia/qwen/qwen4-35b-a3b) with synthetic prompts. No private footage was sent. These are targeted checks of native skill calls in Plan and Build. They do not replace the 84-check whole-collection suite or validate other hosts.
+
+- The initial isolated run matched 7/8. Build skipped the dashboard skill once. Both joint requests loaded documentary-production and animation-motion.
+- OpenCode updated from 2.5.1 to 2.6.1 during testing. The installed 16-probe round matched 13/16 within 100 seconds. Both animation-only calls and the joint Plan case timed out. All three passed separate sequential retries. The original failures are retained. Both dashboard and poster prompts, both discovery prompts, greetings and tool opt-outs passed in that installed round.
+- A fresh sequential check matched 10/10 for documentary, animation, joint production, article discovery and an original poster brief across Plan and Build. The poster prompt requested a conference poster, thumbnail and visual identity for field observations. Each case required the intended skill set before other tools. After reorganizing AGENTS.md the same 10 probes passed again, with median elapsed time of 5.20 seconds including CLI overhead. No model is guaranteed to select correctly every time.
+
+### WRF search failure and recovery
+
+The reported search had one generic Parallel Web Search failure alongside successful requests. Its cause was not exposed. A list of links included author pages and navigation, which cannot serve as verified reports. A staged replay still called websearch despite the Markdown instructions. The optional OpenCode hook now filters that tool from recognized literature requests when webfetch is available, including on continuation steps. No global tool permission was changed.
+
+The first installed four-request replay opened two MDPI searches and two article links using webfetch. Qwen disclosed unverified Scopus status but presented five provisional results and misordered January and May. This prompted a stricter answer format and [date-ranking helper](CODE.md#date-ranking-for-recent-publications). A synthetic five-record Qwen follow-up placed the three eligible papers in November, May, January order, with two unranked leads. Its explanation for the journal-only lead understated the number of missing criteria. The local screening helper now records each missing criterion separately, with a regression for [these five records](../examples/discovery/latest.json). The offline regression also rejects a future date and holds incomplete dates, invalid dates and incomplete proofs pending.
+
+A single-page failure test on the updated guide logged a failed AMS request and correctly reported zero of five verified, with no substitute citations. A separate multi-source run reached MDPI, failed to fetch Scilit and continued to another MDPI request. It used webfetch and preserved earlier leads. The run took over 13 minutes, with long pauses after large result pages. External response time and page access remain unresolved limits. These tests evaluate failure handling. They do not establish recall or supply a verified five-paper WRF bibliography.
+
 ## 0.1.1 quick verification
 
 The final local suite passed 32 tests. Four synthetic reports produced six network SVGs, an annual chart and a study-site grid. Checks covered fractional institution counts, cross-country contributions, two unmapped reports, missing years versus explicit zeros and duplicate rejection. The HTML queue excluded Scholar by default. The seven-record strict screening exercise produced one candidate, two pending and four exclusions. Visual layout and coverage of live literature still need further assessment.

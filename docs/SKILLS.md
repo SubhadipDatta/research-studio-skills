@@ -1,6 +1,6 @@
 # Skill catalog
 
-Choose a skill by the outcome you need. Open the skill name for its instructions or the last column for its design references. The [root guide](../AGENTS.md) describes selection and handoffs. The [component guide](ARCHITECTURE.md) shows which steps run local code.
+Choose a skill by the outcome you need. The [skill tree](SKILL-TREE.md) maps all four groups, their boundaries and the information they pass between stages. Open the skill name for its instructions or the last column for its design references. The [root guide](../AGENTS.md) describes selection and handoffs. The [component guide](ARCHITECTURE.md) shows which steps run local code.
 
 | Skill | Example request | Expected result | References |
 |---|---|---|---|
@@ -19,7 +19,11 @@ Choose a skill by the outcome you need. Open the skill name for its instructions
 | [Market and product research](../skills/market-research/SKILL.md) | Assess competitors and test demand for a sensor product. | Opportunity and validation plan | [5 sources](SOURCES.md#market-and-product-research) |
 | [Decision analysis](../skills/decision-analysis/SKILL.md) | Compare rental versus purchase and find the break-even point. | Memo and threshold analysis | [4 sources](SOURCES.md#decision-analysis) |
 | [AI and ML engineering](../skills/ai-ml-engineering/SKILL.md) | Plan fine-tuning and validate retrieval on a locked test set. | Run manifest and deployment gates | [6 sources](SOURCES.md#ai-and-ml-engineering) |
+| [Documentary production](../skills/documentary-production/SKILL.md) | Edit field footage with a voice-over and subtitles. | Treatment, shot log, review cut and captions | [Method sources](SOURCES.md#documentary-production) |
+| [Animation and motion graphics](../skills/animation-motion/SKILL.md) | Animate a measured series or a rotating 3D surface. | Storyboard, motion and stills | [Method sources](SOURCES.md#animation-and-motion-graphics) |
 
 ## Selection boundaries
 
 Discovery collects sources. Literature review synthesizes a body of evidence. Scientific review evaluates reasoning. Code review checks implementation. Research writing uses the resulting claims. Switch stages when the evidence is ready, and keep unanswered checks visible. See [worked examples](WORKFLOWS.md).
+
+Use design-visualization for static graphic design. Documentary-production owns footage and voice-over. Animation-motion owns timed graphics. Use both for a film with animated sequences. [See the example](MEDIA.md).

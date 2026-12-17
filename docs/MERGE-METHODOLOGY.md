@@ -29,3 +29,7 @@ The design started with 19 proposed responsibilities. Four pairs shared inputs, 
 5. Test natural requests, overlapping tasks, failures and counterexamples. Split a skill later if the same description repeatedly attracts incompatible requests. Merge further only when the evidence and verification criteria also match.
 
 For example, web discovery and academic search share query refinement and access logging. Study synthesis remains separate because multiple papers can describe one sample. Likewise, remote sensing and map production share spatial provenance, while claims about the effect of cooling require an independent scientific check.
+
+## 0.2.0-beta.1 media decisions
+
+The original 15 workflows remain. Two additional workflows bring the total to 17. Filming, documentary storytelling, interviews, voice-over, sound, captions and editing depend on the same source timecodes and permissions, so one workflow owns the cut. 2D, 3D, motion typography and compositing share a storyboard, frame timing and render checks. They stay separate from editing because an animation can stand alone and needs checks for scales, occlusion and misleading interpolation. Static graphic design extends design-visualization, keeping posters and thumbnails independent of film tools. See [handoffs and examples](MEDIA.md).

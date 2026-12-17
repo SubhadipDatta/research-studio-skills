@@ -70,7 +70,7 @@ class Release(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             install.export(Path(d))
             archives = list(Path(d).glob("*.zip"))
-            self.assertEqual(len(archives), 15)
+            self.assertEqual(len(archives), 17)
             for f in archives:
                 with ZipFile(f) as z:
                     self.assertIsNone(z.testzip())

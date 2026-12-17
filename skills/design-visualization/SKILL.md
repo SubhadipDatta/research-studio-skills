@@ -1,6 +1,6 @@
 ---
 name: design-visualization
-description: "Design or assess web interfaces, dashboards, prototypes, UX flows, responsive layouts, figures, graphical abstracts, PowerPoint PPTX slides, Canva, draw.io diagrams, graphs and accessible visual communication."
+description: "Use for graphic design, posters, branding, thumbnails, title cards and visual identity. Design or assess web interfaces, dashboards, prototypes, UX flows, responsive layouts, figures, graphical abstracts, PowerPoint PPTX slides, Canva, draw.io diagrams, graphs and accessible visual communication."
 ---
 
 # Design and visualization
@@ -25,6 +25,8 @@ Define what the viewer must understand or do, their device, accessibility needs 
 Deliver the design or artifact, key decisions, interaction states, data provenance, accessible description and QA results.
 
 For slide decks, Canva, draw.io or graph design, use [the visual authoring guide](references/authoring.md) to inspect, analyze, edit, export and verify the result.
+
+For posters, identities, thumbnails and film graphics use [the graphic design guide](references/graphic-design.md). For timed graphics load animation-motion. For editing footage and recording voice-over use documentary-production.
 
 ## Working with other skills
 

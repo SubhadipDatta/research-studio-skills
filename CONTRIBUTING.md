@@ -1,4 +1,6 @@
-# Maintaining the private preview
+# Maintaining the public beta
+
+Use a minimal synthetic example for public issues and pull requests. Include the host version, operating system, mode, expected behavior and observed result. Remove credentials, session identifiers, raw logs and private media. Never post sensitive security reports in a public issue.
 
 Keep the repository as the source of truth. Edit skill sources here and deploy a checked copy after tests. Do not develop inside a live skills directory.
 

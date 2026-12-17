@@ -4,6 +4,10 @@
 
 Write one line each for population or place, exposure, comparison, outcomes, designs, allowable evidence types, time, languages and exclusions. Separate eligibility criteria from useful keywords. Avoid requiring every eligibility concept in every query. Resolve rolling dates from the search day. A date window can apply to publication, data collection or an event. Record which one.
 
+## When results are noisy or a provider fails
+
+A returned page can include references, author links, similar records and navigation. Count only distinct eligible reports. Record each failed request individually. Never treat one failed query as a failed database or silently discard the others. For a request like "five latest WRF papers", expand WRF to Weather Research and Forecasting and try both terms in relevant journal or repository HTML searches. Exclude unrelated expansions and papers that only cite the model. Follow observed article links, compare dated online publication records on the same basis, and separate accepted manuscripts from published versions. If two eligibility criteria are required, an unknown on either leaves the paper pending. Report verified and pending sets separately and specify where and when recency was checked. Never promise the globally newest five from incomplete coverage.
+
 ## Build a query matrix
 
 Use one row per query family and record its purpose. Translate syntax for each source. Split long Boolean expressions for engines with limited support. Pilot recall on known eligible papers when available. Keep a holdout set for checking missed studies. Never search only the titles used to validate the method.
