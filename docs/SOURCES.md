@@ -1,0 +1,164 @@
+# Sources and design provenance
+
+These are design references examined during selection. Each link identifies the upstream repository owner, project and file. The hexadecimal value identifies the Git file blob reviewed, not a commit or a license grant. Links to branches can move. The workflows here were written independently. No external skill is downloaded at runtime.
+
+Discovery directories included [AwesomeSkill](https://awesomeskill.ai/), [MD Skills](https://www.mdskills.ai/), [Agentic Skills](https://agenticskills.io/), [SkillsLLM](https://skillsllm.com/), [MCP Servers](https://mcpservers.org/agent-skills) and [skills.sh](https://skills.sh/). Directory rank was not evidence of reliability. The sources below reflect the selected design inputs, not an endorsement of every capability or installation command.
+
+## Research planning and methodology
+
+Join work breakdown with sampling, ethics, qualitative methods and open-science checks.
+
+- [addyosmani/agent-skills/skills/planning-and-task-breakdown](https://github.com/addyosmani/agent-skills/blob/main/skills/planning-and-task-breakdown/SKILL.md) · `a30ecd63ffb7009dc9b4187918fc8838c5697354`
+- [AlterLab-IEU/AlterLab-Academic-Skills/skills/research-tools/alterlab-qualitative-methods](https://github.com/AlterLab-IEU/AlterLab-Academic-Skills/blob/main/skills/research-tools/alterlab-qualitative-methods/SKILL.md) · `a88f379c30816dfc356a36ba89708f35afb1bb31`
+- [AlterLab-IEU/AlterLab-Academic-Skills/skills/research-tools/alterlab-survey-design](https://github.com/AlterLab-IEU/AlterLab-Academic-Skills/blob/main/skills/research-tools/alterlab-survey-design/SKILL.md) · `ebe0d6610e4a6ba4ca37bc676ba79c37f9533616`
+- [AlterLab-IEU/AlterLab-Academic-Skills/skills/research-tools/alterlab-research-ethics](https://github.com/AlterLab-IEU/AlterLab-Academic-Skills/blob/main/skills/research-tools/alterlab-research-ethics/SKILL.md) · `a657779d9d75e7617c7ae71a815043fb6394e307`
+- [AlterLab-IEU/AlterLab-Academic-Skills/skills/research-tools/alterlab-open-science](https://github.com/AlterLab-IEU/AlterLab-Academic-Skills/blob/main/skills/research-tools/alterlab-open-science/SKILL.md) · `f11f6760a4337f0b578e84637fa1f648c424b41e`
+- [AlterLab-IEU/AlterLab-Academic-Skills/skills/research-tools/alterlab-mixed-methods](https://github.com/AlterLab-IEU/AlterLab-Academic-Skills/blob/main/skills/research-tools/alterlab-mixed-methods/SKILL.md) · `5144afde02e516ad94f448fe001b884c83af9ff0`
+- [microsoft/cat-agent-skills/submissions/education-for-cowork/research-project-brief](https://github.com/microsoft/cat-agent-skills/blob/main/submissions/education-for-cowork/research-project-brief/SKILL.md) · `ada651dbcc3b69876fcb391946418eb9442b34c9`
+
+## Research discovery
+
+Use author and publisher discovery, full-text checks and controlled pagination. Replace API-specific flows with host tools and a local ledger.
+
+- [KalarisLabs/research-agent-skills/skills/fulltext-acquisition](https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/fulltext-acquisition/SKILL.md) · `6c50d0ac2e2e2d2cc34530b7764f765ce64265ae`
+- [smallnest/crawl4ai-skill](https://github.com/smallnest/crawl4ai-skill/blob/master/SKILL.md) · `a0d42e780203506ebbf3469391527bdb50e2ad27`
+- [dsebastien/ai-skill-scholar/skills/scholar-search](https://github.com/dsebastien/ai-skill-scholar/blob/main/skills/scholar-search/SKILL.md) · `e78f7c98f1bac2487ca296bea9a5c029fb8fd691`
+- [microsoft/ResearchStudio/ResearchStudio-Idea/skills/paper_search](https://github.com/microsoft/ResearchStudio/blob/main/ResearchStudio-Idea/skills/paper_search/SKILL.md) · `28c266673e64be022965e08b60b9aff6c6f8e08a`
+
+## Document intelligence
+
+Separate extraction from evidence coverage and require visual inspection.
+
+- [AlterLab-IEU/AlterLab-Academic-Skills/skills/document-tools/alterlab-pdf-explore](https://github.com/AlterLab-IEU/AlterLab-Academic-Skills/blob/main/skills/document-tools/alterlab-pdf-explore/SKILL.md) · `7ed6a9b9a2cb484737f3a679775980013ec3b2d5`
+- [AlterLab-IEU/AlterLab-Academic-Skills/skills/research-tools/alterlab-pdf-extract](https://github.com/AlterLab-IEU/AlterLab-Academic-Skills/blob/main/skills/research-tools/alterlab-pdf-extract/SKILL.md) · `68688b72ecf961f38a83ca82daf1d5e0a0a01673`
+
+## Literature review
+
+Keep study identity, screening, reporting and appraisal distinct.
+
+- [biocheming/literature-research/skills/systematic-screening](https://github.com/biocheming/literature-research/blob/main/skills/systematic-screening/SKILL.md) · `e282c47465954df3c18cedf47b786ff4b8a39d94`
+- [KalarisLabs/research-agent-skills/skills/systematic-review-prisma](https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/systematic-review-prisma/SKILL.md) · `d13a0c915d85aeb1cc0d54b0edcc539fb7550bc8`
+- [k-dense-ai/scientific-agent-skills/skills/literature-review](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/literature-review/SKILL.md) · `5178dce6419cee412155e7b9dd523d5b2ef703f5`
+
+## Scientific review and argument
+
+Tie objections to claims, evidence and specific reopening tests.
+
+- [aicodedecode/awesome-muse-skills/skills/scientific-argumentation](https://github.com/aicodedecode/awesome-muse-skills/blob/main/skills/scientific-argumentation/SKILL.md) · `01e02c84bc7ec68b15abe7c34b547308cb90d0e8`
+- [ShaishavMaisuria/research-paper-lifecycle-skills/skills/verify-claims](https://github.com/ShaishavMaisuria/research-paper-lifecycle-skills/blob/main/skills/verify-claims/SKILL.md) · `3de9e5702d15f0317b4e63cbde29a4340bea1388`
+- [aicodedecode/awesome-muse-skills/skills/statistical-review-checklist](https://github.com/aicodedecode/awesome-muse-skills/blob/main/skills/statistical-review-checklist/SKILL.md) · `23d8d8020cbf27044a889d39547476a4b308b5f1`
+- [neuromechanist/research-skills/plugins/grant/skills/grant-review](https://github.com/neuromechanist/research-skills/blob/main/plugins/grant/skills/grant-review/SKILL.md) · `c20f00c4f88536c30276ba34d859076c61574c38`
+- [AlterLab-IEU/AlterLab-Academic-Skills/skills/writing-tools/alterlab-peer-review](https://github.com/AlterLab-IEU/AlterLab-Academic-Skills/blob/main/skills/writing-tools/alterlab-peer-review/SKILL.md) · `577087fad9de94ccc929c4b4f512391204b0eba7`
+
+## Data analysis and statistics
+
+Combine experiment and cohort reasoning with units and uncertainty.
+
+- [phuryn/pm-skills/pm-data-analytics/skills/ab-test-analysis](https://github.com/phuryn/pm-skills/blob/main/pm-data-analytics/skills/ab-test-analysis/SKILL.md) · `58c239714c0e20e19167fcde3d4cd3a608578754`
+- [phuryn/pm-skills/pm-data-analytics/skills/cohort-analysis](https://github.com/phuryn/pm-skills/blob/main/pm-data-analytics/skills/cohort-analysis/SKILL.md) · `e2d7b0e9fb83e04d7ff584747efedd4d0701d6fd`
+- [K-Dense-AI/scientific-agent-skills/skills/uncertainty-and-units](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/uncertainty-and-units/SKILL.md) · `28bcc333961e29f41681a7b7afdd01f402d54646`
+- [magnus919/agent-skills/data-scientist](https://github.com/magnus919/agent-skills/blob/main/data-scientist/SKILL.md) · `95103f81db27c77119847fa2dd450c86aca479ab`
+
+## Software engineering
+
+Connect implementation to API contracts, performance, telemetry and production checks.
+
+- [addyosmani/agent-skills/skills/api-and-interface-design](https://github.com/addyosmani/agent-skills/blob/main/skills/api-and-interface-design/SKILL.md) · `ce58d72ed0ee6568400f36564c94becfaeede717`
+- [addyosmani/agent-skills/skills/spec-driven-development](https://github.com/addyosmani/agent-skills/blob/main/skills/spec-driven-development/SKILL.md) · `b96b9f757adcff8c71ab9da3bce638791763a8fa`
+- [addyosmani/agent-skills/skills/observability-and-instrumentation](https://github.com/addyosmani/agent-skills/blob/main/skills/observability-and-instrumentation/SKILL.md) · `7cfd593d226bf66bdd557a2f248e6f95780d618e`
+- [vercel-labs/agent-skills/skills/react-best-practices](https://github.com/vercel-labs/agent-skills/blob/main/skills/react-best-practices/SKILL.md) · `f5a51b96071cb285913badc2376c2aa56d9124a7`
+- [Meghshyams/production-readiness/skills/production-readiness](https://github.com/Meghshyams/Production-Readiness/blob/main/skills/production-readiness/SKILL.md) · `241d5f85ac2a3f460199bc831e140a59220a184d`
+
+## Code review and testing
+
+Keep independent audits for both production and scientific software.
+
+- [aicodedecode/awesome-muse-skills/skills/reviewing-code-for-science](https://github.com/aicodedecode/awesome-muse-skills/blob/main/skills/reviewing-code-for-science/SKILL.md) · `45402c67f31c811ecb06363bc50a2c353470d1d8`
+- [addyosmani/agent-skills/skills/code-review-and-quality](https://github.com/addyosmani/agent-skills/blob/main/skills/code-review-and-quality/SKILL.md) · `24607e441094e345150cdf714bc86c11f928d987`
+- [posit-dev/skills/posit-dev/review-testing](https://github.com/posit-dev/skills/blob/main/posit-dev/review-testing/SKILL.md) · `f21e21ab6dbdb056cd60660705648583d6b077c1`
+- [posit-dev/skills/posit-dev/critical-code-reviewer](https://github.com/posit-dev/skills/blob/main/posit-dev/critical-code-reviewer/SKILL.md) · `0bad586500f2866be6f2f38c2a7cce50bdbbf02a`
+- [ShaishavMaisuria/research-paper-lifecycle-skills/skills/test-research-code](https://github.com/ShaishavMaisuria/research-paper-lifecycle-skills/blob/main/skills/test-research-code/SKILL.md) · `a0816d66915a3e3a38d9423a091c4775fc9952ee`
+
+## Design and visualization
+
+Combine layout, responsive web performance and accessibility with chart integrity.
+
+- [posit-dev/skills/posit-dev/describe-design](https://github.com/posit-dev/skills/blob/main/posit-dev/describe-design/SKILL.md) · `903ba1c66b28fa84122f8a95c71fa5e676234d98`
+- [posit-dev/skills/shiny/shiny-bslib](https://github.com/posit-dev/skills/blob/main/shiny/shiny-bslib/SKILL.md) · `7d63226eaa347846baaa17b6812c981168bfe5b1`
+- [vercel-labs/agent-skills/skills/web-design-guidelines](https://github.com/vercel-labs/agent-skills/blob/main/skills/web-design-guidelines/SKILL.md) · `6e67f6e080d104973fe89a7903464c74d980edca`
+- [addyosmani/web-quality-skills/skills/accessibility](https://github.com/addyosmani/web-quality-skills/blob/main/skills/accessibility/SKILL.md) · `22a244430f890fe44cbd7a50590d5cbf8528c77b`
+- [addyosmani/web-quality-skills/skills/core-web-vitals](https://github.com/addyosmani/web-quality-skills/blob/main/skills/core-web-vitals/SKILL.md) · `60343a52d1832f89eb0ebf6722f4d150fe806777`
+
+## Geospatial intelligence
+
+Link GIS preparation and sensing to spatial queries, cartography and tiles.
+
+- [MapLibre/maplibre-agent-skills/skills/maplibre-cartography](https://github.com/maplibre/maplibre-agent-skills/blob/main/skills/maplibre-cartography/SKILL.md) · `be19b79bd50ec601f20547e5057d384f3954b9af`
+- [TerraLabAI/geoai-skills/skills/remote-sensing](https://github.com/TerraLabAI/geoai-skills/blob/main/skills/remote-sensing/SKILL.md) · `a2d1c7036f6335f55bb2aa85f9234fcba343b7fc`
+- [TerraLabAI/geoai-skills/skills/spatial-analysis](https://github.com/TerraLabAI/geoai-skills/blob/main/skills/spatial-analysis/SKILL.md) · `33a451951e0add711578863cc7432d0369823089`
+- [TerraLabAI/geoai-skills/skills/spatial-sql](https://github.com/TerraLabAI/geoai-skills/blob/main/skills/spatial-sql/SKILL.md) · `5a0f1b14d0d8b637f3370a4c3a69b14c2d9839c1`
+- [MapLibre/maplibre-agent-skills/skills/maplibre-pmtiles-patterns](https://github.com/maplibre/maplibre-agent-skills/blob/main/skills/maplibre-pmtiles-patterns/SKILL.md) · `032ba19311d2cbbffd6ad67c383fdf97168d41d9`
+- [terralabai/geoai-skills/skills/gis-data](https://github.com/TerraLabAI/geoai-skills/blob/main/skills/gis-data/SKILL.md) · `e4054ec390fd007e043872a72057bb213ba2ca57`
+- [terralabai/geoai-skills/skills/qgis](https://github.com/TerraLabAI/geoai-skills/blob/main/skills/qgis/SKILL.md) · `0fce9426d60a0690ea3e33aa29412cefd3008d6b`
+
+## IoT and embedded engineering
+
+Join firmware, sensor and network testing in a fault-oriented workflow.
+
+- [magnus919/agent-skills/esp32-development](https://github.com/magnus919/agent-skills/blob/main/esp32-development/SKILL.md) · `618d9d82dab0a79b2ec1dc317e53cf9455fc846f`
+- [r-iki/embedded-systems-kit/skills/embedded-firmware-drivers](https://github.com/r-iki/embedded-systems-kit/blob/main/skills/embedded-firmware-drivers/SKILL.md) · `9531eea9d64aa6d7b8d4463eb37fea7bebd2c7ef`
+- [mejbaurbahar/software-tester-skills/skills/iot-embedded-testing](https://github.com/mejbaurbahar/software-tester-skills/blob/main/skills/iot-embedded-testing/SKILL.md) · `a6d4e879e23ab0bf0ccec6e9f1e2e746cb0feda2`
+- [Getty/skills/smart-home/smart-home-esphome-mqtt](https://github.com/Getty/skills/blob/main/smart-home/smart-home-esphome-mqtt/SKILL.md) · `6095e09da53e4c20b06f03483293711e4788757c`
+- [testland/qa/plugins/qa-realtime-protocols/skills/mqtt-tests](https://github.com/testland/qa/blob/main/plugins/qa-realtime-protocols/skills/mqtt-tests/SKILL.md) · `0307b5568bfb26cd38fef56013d62b6e998c5b92`
+
+## Research writing
+
+Link scientific argument, submission hygiene and work plans.
+
+- [aicodedecode/awesome-muse-skills/skills/scientific-argumentation](https://github.com/aicodedecode/awesome-muse-skills/blob/main/skills/scientific-argumentation/SKILL.md) · `01e02c84bc7ec68b15abe7c34b547308cb90d0e8`
+- [ShaishavMaisuria/research-paper-lifecycle-skills/skills/anonymize-paper](https://github.com/ShaishavMaisuria/research-paper-lifecycle-skills/blob/main/skills/anonymize-paper/SKILL.md) · `c3f0d276b4bbbd4d0dc9828a805ef56f4e8d6d79`
+- [peterbamuhigire/proposal-skills/skills/pipeline/08-work-plan](https://github.com/peterbamuhigire/proposal-skills/blob/main/skills/pipeline/08-work-plan/SKILL.md) · `aaa5f2ac590c8716735cab449f7ef942932ebe0c`
+
+## Market and product research
+
+Join sizing and competitor research with behavior-based validation.
+
+- [phuryn/pm-skills/pm-market-research/skills/market-sizing](https://github.com/phuryn/pm-skills/blob/main/pm-market-research/skills/market-sizing/SKILL.md) · `58cc6c2de00e10cbdc94d976448812a7c6a79feb`
+- [phuryn/pm-skills/pm-product-discovery/skills/interview-script](https://github.com/phuryn/pm-skills/blob/main/pm-product-discovery/skills/interview-script/SKILL.md) · `7ec574e0d107507cb6c1926d2620e2ac822c00b6`
+- [phuryn/pm-skills/pm-product-discovery/skills/prioritize-assumptions](https://github.com/phuryn/pm-skills/blob/main/pm-product-discovery/skills/prioritize-assumptions/SKILL.md) · `bf7ed8a8ba9522cba14a7d5d0080fcfb69282e6b`
+- [phuryn/pm-skills/pm-product-discovery/skills/opportunity-solution-tree](https://github.com/phuryn/pm-skills/blob/main/pm-product-discovery/skills/opportunity-solution-tree/SKILL.md) · `d62668118be00de5626e08488673ec22e7f83491`
+- [deanpeters/Product-Manager-Skills/skills/competitive-research-snapshot](https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/competitive-research-snapshot/SKILL.md) · `80b082f69919143a29ed8440c156bf162fea9ebe`
+
+## Decision analysis
+
+Require downside cases, decision thresholds and review triggers.
+
+- [phuryn/pm-skills/pm-product-discovery/skills/prioritize-assumptions](https://github.com/phuryn/pm-skills/blob/main/pm-product-discovery/skills/prioritize-assumptions/SKILL.md) · `bf7ed8a8ba9522cba14a7d5d0080fcfb69282e6b`
+- [phuryn/pm-skills/pm-execution/skills/pre-mortem](https://github.com/phuryn/pm-skills/blob/main/pm-execution/skills/pre-mortem/SKILL.md) · `3fc7007114980219fd024b4f7267af795361fdef`
+- [deanpeters/Product-Manager-Skills/skills/roadmap-planning](https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/roadmap-planning/SKILL.md) · `c3d1579481f7858adeafac76e5d2182cb306c7ea`
+- [stephenrogan/leadership-skills/skills/decision-memo](https://github.com/stephenrogan/leadership-skills/blob/main/skills/decision-memo/SKILL.md) · `51e4956a66ce8d8ed167f5a5c05837a687059f31`
+
+## AI and ML engineering
+
+Cover classical baselines, deep learning, model training and controlled serving together.
+
+- [magnus919/agent-skills/ml-engineering](https://github.com/magnus919/agent-skills/blob/main/ml-engineering/SKILL.md) · `5143adb7507d89f37a32615c655ae38e33b0c6c6`
+- [affaan-m/ECC/.agents/skills/mle-workflow](https://github.com/affaan-m/ECC/blob/main/.agents/skills/mle-workflow/SKILL.md) · `c91e626f54d60acd2a588f6e513686c5f1710f11`
+- [K-Dense-AI/scientific-agent-skills/skills/scikit-learn](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/scikit-learn/SKILL.md) · `9e26cff8bd282c523b645719c817c1415e0ddb3f`
+- [K-Dense-AI/scientific-agent-skills/skills/pytorch-lightning](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/pytorch-lightning/SKILL.md) · `c34088a4cf9d09210ee10cc4cf101bc11ae2252a`
+- [K-Dense-AI/scientific-agent-skills/skills/transformers](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/transformers/SKILL.md) · `96348190164b67fbe2f565d48f2bb5942deb587a`
+- [NVIDIA/skills/skills/tao-finetune-huggingface-model](https://github.com/NVIDIA/skills/blob/main/skills/tao-finetune-huggingface-model/SKILL.md) · `67e944eaf79173d0b6c0f6a3c5427b7f4238bde3`
+
+## Standards and technical references
+
+- The package follows the [Agent Skills specification](https://agentskills.io/specification) and OpenCode's [skill discovery](https://opencode.ai/docs/skills/), [agent modes](https://opencode.ai/docs/agents/) and [instruction loading](https://opencode.ai/docs/rules/).
+- The review checklists draw on [PRISMA 2020](https://www.prisma-statement.org/prisma-2020) and the [Cochrane Handbook](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current). Select the relevant disciplinary extension for actual studies.
+- The pixel example follows [USGS scaling](https://www.usgs.gov/faqs/how-do-i-use-a-scale-factor-landsat-level-2-science-products) and [QA bits](https://www.usgs.gov/landsat-missions/landsat-collection-2-quality-assessment-bands). See [GeoJSON](https://www.rfc-editor.org/rfc/rfc7946) for export.
+- See [WCAG 2.2](https://www.w3.org/TR/WCAG22/) for accessibility and [scikit-learn pitfalls](https://scikit-learn.org/stable/common_pitfalls.html) for leakage tests.
+- The [debugging guide](../skills/software-engineering/references/debugging.md) links to Git, Python, Chrome DevTools, GitHub and Stack Overflow. See [compatibility](COMPATIBILITY.md) for host documentation.
+
+## Additional workflows
+
+- For document voice and creative direction see [Google's audience guidance](https://developers.google.com/tech-writing/one/audience), [technical tone](https://developers.google.com/style/tone), [Penn State's presentation method](https://writing.engr.psu.edu/assertion_evidence_EA.html) and [Nature's figure panel guide](https://research-figure-guide.nature.com/figures/building-and-exporting-figure-panels/). These provide alternatives to compare against a user's brief.
+- For editable design exchange see [Canva PowerPoint import](https://www.canva.com/en_gb/help/powerpoint-import/) and [draw.io formats](https://www.drawio.com/doc/faq/save-file-formats).
+- For concurrency and integration see [MCP architecture](https://modelcontextprotocol.io/docs/learn/architecture), [Python pools](https://docs.python.org/3/library/concurrent.futures.html), [R clusters](https://stat.ethz.ch/R-manual/R-devel/library/parallel/html/clusterApply.html) and [MATLAB parfor](https://www.mathworks.com/help/parallel-computing/parfor.html).

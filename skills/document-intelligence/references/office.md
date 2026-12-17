@@ -1,0 +1,11 @@
+# Office intake and authoring
+
+Use the host's native document tools where available. Otherwise work on local copies with appropriate libraries. Never run embedded macros, remote data connections or spreadsheet links. Preserve unsupported objects and keep an original. For legacy .doc, .ppt or .xls request an authorized local conversion, preserve the source and check fidelity.
+
+| Format | Read and analyze | Write and check |
+|---|---|---|
+| Word DOCX | Inventory sections, styles, paragraphs, tables, headings, captions, notes, revisions and images. Match cited values and footnotes to their evidence. Distinguish field codes and displayed results. | With Word tools or python-docx use named styles, section breaks, table header rows, caption numbering, alt text and accessible reading order. Reopen and compare object counts and content. Render for pagination and check fields, references and overflow. |
+| PowerPoint PPTX | Inventory slide IDs, hidden slides, layouts, masters, text frames, grouped shapes, chart series, tables, notes and source links. Inspect images and reading order. Compare the speaker narrative with the evidence. | With PowerPoint or python-pptx preserve layout and theme, use editable text and charts and add source notes. Verify title, chart range, notes, visibility and slide count on reopen. Render each slide and inspect at presentation size. |
+| Excel XLSX | With Excel or openpyxl compare formulas and cached values from separate read-only passes. Inventory hidden sheets, named ranges, tables, dates, formats, merged cells, filters, charts, pivot sources and external dependencies. Check duplicates, blanks, stale values and errors. | Use typed inputs, distinct calculation ranges, labeled outputs, explicit units, validation and usable print settings. Protect existing formulas and formats. Treat untrusted formula-like text as literal text. Recalculate in a compatible engine, compare key outputs to an independent computation and verify charts and hidden rows. |
+
+The inventory helper covers a subset of these objects. It cannot certify completeness, interpret pictures or recalculate workbooks. Describe any unhandled chart, macro, note, animation, comment or formula explicitly. Never assume a lossless round-trip for feature-rich source files. Protect sensitive content during conversion.

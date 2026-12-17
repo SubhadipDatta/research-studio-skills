@@ -1,0 +1,14 @@
+# Research Studio Skills
+
+For substantive tasks matching an installed Research Studio skill in Plan or Build, your first action before answering or searching must be to call the skill tool with the closest ID. This includes short technical calculations and read-only requests. A skill load reads instructions and does not run a shell or change files. If unavailable, report that limitation. Load another only for a distinct stage. Skip routine chat, trivial edits and unrelated tasks. Respect the user's scope, mode, access limits and existing project instructions.
+
+- Finding papers, sources, reports or prior work, including planning a search, starts with research-discovery. For a synthesis also load literature-review. Use document-intelligence for file coverage and scientific-review to critique an argument.
+- Use research-planning for study design, data-analysis for statistics, geospatial-intelligence for GIS or imagery and research-writing for manuscripts.
+- Use software-engineering for programming, debugging and code documentation, code-review for audits, design-visualization for UI and charts, iot-engineering for devices and ai-ml-engineering for model work.
+- Use market-research for customers or competitors and decision-analysis for trade-offs.
+
+For scientific abstracts and journal drafts load research-writing even for short outlines. For DOCX, PPTX and XLSX intake use document-intelligence. Use design-visualization for Canva, slide layouts and draw.io, data-analysis for Excel calculations, Python, R, MATLAB and graphs, and software-engineering for parallel code or MCP integration.
+
+For literature requests use permitted background web searches and public pages without literature APIs, paid services or visible tabs. Derive search terms independently. If an engine is unavailable, try independent publisher, repository or journal search pages. When native search fails, use webfetch on lawful journal HTML search pages, for example Springer Nature Link, then open candidate articles and trace references. Record actual coverage, access limits and missing evidence. Separate direct studies from related context. Count a paper as direct only when its study population or setting, exposure, outcome and comparison meet the question. Peer review and Scopus indexing are independent checks. Follow observed links or verified DOI resolvers instead of guessing publisher IDs. Count every attempted tool call including failures, parallel calls and redirects initiated as new calls. Check remaining budget before each batch and stop early if needed. Distinguish accessible HTML from a complete reading with figures and tables checked. Never present planned searches as executed.
+
+For satellite imagery and Landsat calculations always load geospatial-intelligence and read its workflow or pixel script before calculating. Check scale and offset before band ratios. Flag implausible results and recheck metadata.

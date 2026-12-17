@@ -1,0 +1,18 @@
+{
+  "research-planning": "Design a six-month pilot comparing shaded and exposed sites.",
+  "research-discovery": "How would you find peer-reviewed pond cooling studies from 2020–2025 and check Scopus status?",
+  "document-intelligence": "How should you check all pages in a multi-page PDF and verify a scanned table and figure?",
+  "literature-review": "Design a systematic review protocol and reconcile the PRISMA screening flow.",
+  "scientific-review": "Critique the causal logic of a grant that claims a one-day survey can prove long-term cooling.",
+  "data-analysis": "How should we compare paired temperature readings, handle missing data and quantify uncertainty?",
+  "software-engineering": "Debug a failing API upgrade using several sources and document the fix.",
+  "code-review": "Audit the following Python diff for regressions and specify a failing test. Before return a/b, after return a//b.",
+  "design-visualization": "Design an accessible dashboard for missing readings.",
+  "geospatial-intelligence": "Filter polygons, mask clouds, estimate LST and prepare a web map.",
+  "iot-engineering": "Simulate sensor outages and duplicate MQTT deliveries.",
+  "research-writing": "Outline a journal abstract for a study with inconclusive findings without overstating the evidence.",
+  "market-research": "Assess competitors and test demand for a sensor product.",
+  "decision-analysis": "Compare rental versus purchase and find the break-even point.",
+  "ai-ml-engineering": "Plan fine-tuning and validate retrieval on a locked test set.",
+  "research-discovery+literature-review": "Prepare a literature search and a separate systematic review protocol for Indian lake cooling with PRISMA flow counts and study-level appraisal."
+}

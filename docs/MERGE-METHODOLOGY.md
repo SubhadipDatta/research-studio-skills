@@ -1,0 +1,31 @@
+# Design history and merging decisions
+
+The design started with 19 proposed responsibilities. Four pairs shared inputs, artifacts and acceptance tests. Combining each pair reduced the number of competing triggers to 15. This is a design consolidation, not a count of imported upstream files.
+
+| Earlier responsibilities | Current owner | Reason |
+|---|---|---|
+| Project planning + methodology | research-planning | The method determines milestones, approvals and sample needs. |
+| Literature and web search | research-discovery | Search and page coverage share a ledger. |
+| Document intake | document-intelligence | Source locators stay separate from analysis. |
+| Literature synthesis | literature-review | Requires study-level eligibility and overlap checks. |
+| Scientific critique | scientific-review | A claim can be reviewed independently of a corpus. |
+| Quantitative analysis | data-analysis | Owns estimands, diagnostics and uncertainty. |
+| Software engineering + web development | software-engineering | Share contracts, implementation and delivery tests. |
+| Code review | code-review | Keeps audit independent of implementation. |
+| Design and communication | design-visualization | Visual decisions and accessibility share QA. |
+| Spatial analysis + cartography | geospatial-intelligence | A map inherits its data preparation, CRS, imagery QA and uncertainty. |
+| Embedded systems | iot-engineering | Hardware and telemetry need distinct fault tests. |
+| Writing | research-writing | Turns supported claims into audience-specific outputs. |
+| Market intelligence + product discovery | market-research | Customer evidence and competitor data test the same opportunities. |
+| Decisions | decision-analysis | Values and thresholds belong to the decision maker. |
+| AI and ML | ai-ml-engineering | Deployment and training require separate leakage and drift gates. |
+
+## How a source became a workflow
+
+1. Identify its trigger, input, concrete test, output, dependencies and access assumptions. Record the upstream file in [Sources](SOURCES.md).
+2. Group capabilities by the artifact a user needs. Keep different validity checks separate even when they use similar vocabulary.
+3. Write new portable instructions. Remove provider-specific commands, hidden credentials, unnecessary dependencies and assumptions about paid access.
+4. Put specialized procedures and executable checks beside the owner. Keep a human-readable fallback. Link adjacent work by ID without forcing all skills into context.
+5. Test natural requests, overlapping tasks, failures and counterexamples. Split a skill later if the same description repeatedly attracts incompatible requests. Merge further only when the evidence and verification criteria also match.
+
+For example, web discovery and academic search share query refinement and access logging. Study synthesis remains separate because multiple papers can describe one sample. Likewise, remote sensing and map production share spatial provenance, while claims about the effect of cooling require an independent scientific check.

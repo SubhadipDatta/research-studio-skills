@@ -1,0 +1,9 @@
+<mxfile host="app.diagrams.net"><diagram id="evidence" name="Evidence review">
+<mxGraphModel grid="1" page="1" pageWidth="800" pageHeight="400"><root>
+<mxCell id="0"/><mxCell id="1" parent="0"/>
+<mxCell id="2" value="Find reports" style="rounded=1;whiteSpace=wrap;fillColor=#e2f1f4;strokeColor=#176879;fontColor=#10324a;fontSize=15;" vertex="1" parent="1"><mxGeometry x="50" y="145" width="180" height="65" as="geometry"/></mxCell>
+<mxCell id="3" value="Check sources" style="rounded=1;whiteSpace=wrap;fillColor=#e2f1f4;strokeColor=#176879;fontColor=#10324a;fontSize=15;" vertex="1" parent="1"><mxGeometry x="290" y="145" width="180" height="65" as="geometry"/></mxCell>
+<mxCell id="4" value="Synthesize studies" style="rounded=1;whiteSpace=wrap;fillColor=#e2f1f4;strokeColor=#176879;fontColor=#10324a;fontSize=15;" vertex="1" parent="1"><mxGeometry x="530" y="145" width="180" height="65" as="geometry"/></mxCell>
+<mxCell id="5" edge="1" source="2" target="3" parent="1" style="endArrow=block;strokeColor=#176879;"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="6" edge="1" source="3" target="4" parent="1" style="endArrow=block;strokeColor=#176879;"><mxGeometry relative="1" as="geometry"/></mxCell>
+</root></mxGraphModel></diagram></mxfile>

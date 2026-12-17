@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+dist/
+.env*
+.DS_Store
+Thumbs.db
+.opencode/
+*.local.*
+/runs/

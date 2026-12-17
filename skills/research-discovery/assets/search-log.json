@@ -1,0 +1,20 @@
+{
+  "question": "",
+  "date_basis": "publication",
+  "eligibility": {},
+  "queries": [
+    {
+      "id": "Q1",
+      "engine": "",
+      "executed_at": null,
+      "query": "",
+      "filters": {},
+      "pages": [],
+      "stop": "not-run",
+      "resume": null
+    }
+  ],
+  "known_studies": [],
+  "screening": [],
+  "limitations": []
+}
