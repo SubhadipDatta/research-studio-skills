@@ -1,6 +1,7 @@
 ---
 name: decision-analysis
 description: "Compare alternatives and recommend a choice under constraints. Use for prioritization, business cases, cost-benefit, forecasts, risk registers, sensitivity, trade-offs or go/no-go decisions."
+license: MIT
 ---
 
 # Decision analysis
@@ -14,6 +15,12 @@ Frame the decision owner, deadline, irreversible consequences, constraints and o
 5. State the preferred option and strongest case against it, conditions that reverse the choice, next reversible step and review date. For fragile rankings provide a conditional recommendation.
 
 Return a short decision memo, trade-off table and reproducible calculations. For example, compare a sensor purchase with renting by solving for months where fixed cost plus running cost equals rent, then check downtime sensitivity.
+
+## Ethics and attribution
+
+Identify who bears costs and risks, who can challenge the decision and whether a less harmful alternative is feasible. For material rights risks, use the ethics-human-rights workflow if available. Otherwise hold the affected step until safeguards are resolved and continue safe work.
+
+[MIT license for original material](LICENSE) · [References and reuse terms](references/credits.md)
 
 ## Working with other skills
 

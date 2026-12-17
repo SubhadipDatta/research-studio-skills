@@ -1,6 +1,7 @@
 ---
 name: design-visualization
 description: "Use for graphic design, posters, branding, thumbnails, title cards and visual identity. Design or assess web interfaces, dashboards, prototypes, UX flows, responsive layouts, figures, graphical abstracts, PowerPoint PPTX slides, Canva, draw.io diagrams, graphs and accessible visual communication."
+license: MIT
 ---
 
 # Design and visualization
@@ -27,6 +28,12 @@ Deliver the design or artifact, key decisions, interaction states, data provenan
 For slide decks, Canva, draw.io or graph design, use [the visual authoring guide](references/authoring.md) to inspect, analyze, edit, export and verify the result.
 
 For posters, identities, thumbnails and film graphics use [the graphic design guide](references/graphic-design.md). For timed graphics load animation-motion. For editing footage and recording voice-over use documentary-production.
+
+## Ethics and attribution
+
+Check accessible alternatives, misleading scales, image rights and whether depicted people agreed to the intended use. For material rights risks, use the ethics-human-rights workflow if available. Otherwise hold the affected step until safeguards are resolved and continue safe work.
+
+[MIT license for original material](LICENSE) · [References and reuse terms](references/credits.md)
 
 ## Working with other skills
 

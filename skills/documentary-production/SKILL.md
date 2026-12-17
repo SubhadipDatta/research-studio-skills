@@ -1,6 +1,7 @@
 ---
 name: documentary-production
 description: "Make, plan or review research documentaries, field films, video essays, interviews and short videos. Use for raw footage, cinematography, shot lists, video editing, voice-over, sound mixing, captions, subtitles and delivery."
+license: MIT
 ---
 
 # Documentary production
@@ -22,6 +23,12 @@ Prefer an authorized project Python environment. If Python is missing from PATH,
 - Record or accept an authorized narration track. Check pronunciations, units, breaths, pace and measurement uncertainty. Never impersonate a real person. Use only authorized voices, disclose synthetic narration, and prefer local tools. Listen to speech in context and check against the transcript.
 - For a local straight-cut preview use [cut.py](scripts/cut.py) and [the edit manifest](assets/edit.json). The guide explains its supported formats and limits. Inspect the manifest, narration and permissions before running. For multi-camera sync, color management, reframing, compositing or layered sound use a capable editor.
 - Review the complete cut, verify credits, captions and scientific labels, and log any unreviewed sections. Return the edit list, preview or master as requested, transcript and captions, unresolved evidence or rights issues, and reproducible export notes. Do not publish or upload the film without authorization.
+
+## Ethics and attribution
+
+Check release scope for faces, voices and bystanders. Review indirect identifiers, withdrawal requests and distribution rights. For material rights risks, use the ethics-human-rights workflow if available. Otherwise hold the affected step until safeguards are resolved and continue safe work.
+
+[MIT license for original material](LICENSE) · [References and reuse terms](references/credits.md)
 
 ## Working with other skills
 

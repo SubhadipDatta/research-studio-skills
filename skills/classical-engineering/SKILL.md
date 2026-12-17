@@ -1,6 +1,7 @@
 ---
 name: classical-engineering
 description: "Analyze civil, structural, mechanical, electrical, thermal, fluid and control engineering, statics, beam reactions, heat transfer, circuit transients, stress, dynamics and simulation validation."
+license: MIT
 ---
 
 # Classical engineering
@@ -22,6 +23,12 @@ Establish the system boundary, function, operating envelope, units, geometry, ma
 For a downward point load P at distance a from the left end of a simply supported span L, neglect self-weight. For 0 ≤ a ≤ L, the right reaction is Pa/L and the left is P(1 − a/L). At midspan both equal P/2. Recheck moments about each support. This calculation alone says nothing about the section's strength.
 
 Report a diagram, assumptions, equations, residuals, sensitivities and missing design evidence. For real installations verify governing codes, jurisdiction and current material specifications. Do not present a conceptual calculation as a certified design. Use iot-engineering for firmware and instrumentation, physics-modeling for constitutive laws and code-review for implementation defects.
+
+## Ethics and attribution
+
+Identify exposed people, failure consequences and required professional review before real-world safety decisions. For material rights risks, use the ethics-human-rights workflow if available. Otherwise hold the affected step until safeguards are resolved and continue safe work.
+
+[MIT license for original material](LICENSE) · [References and reuse terms](references/credits.md)
 
 ## Working with other skills
 

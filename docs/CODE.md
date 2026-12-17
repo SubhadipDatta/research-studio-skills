@@ -6,6 +6,10 @@ All commands start at the repository root. Python 3.11+ is required. Helpers use
 
 [tools/install.py](../tools/install.py) exposes validate, install, check, routing, check-routing and export. The validation routine checks the exact preview count, header convention, directory name, file extensions and symlinks. It is a project-specific check. The install routine stages a copy, verifies SHA-256 digests and renames it into a fresh group. On different contents it stops before replacing anything. Check compares the installed payload. Export creates one ZIP per skill under --out, with the named folder at the top. Existing ZIPs are refused. See [installation](INSTALLATION.md) for targets.
 
+## Attribution tools
+
+Run `python tools/credits.py` after editing the catalog, source index or register. This rewrites only references/credits.md in the cataloged skills. Each input row identifies the associated skill IDs, topic, use, upstream owner and source, content blob, license evidence, date and caution. The source headings provide annotated method references. The generator performs no network calls, license discovery or legal review. Review the diff. The [test suite](../tests/test_attribution.py) compares the generated pages with the checked-in copies and verifies source coverage. The installer requires the MIT field, a byte-identical LICENSE and local credit links. Validation also regenerates credits in memory and rejects stale records before installation or export. The exporter includes exactly one copy of each file.
+
 ## Optional OpenCode routing integration
 
 The [root guide](../AGENTS.md) and its [installation copy](../integrations/opencode/AGENTS.md) must be byte-identical and list every installed ID. The routing command verifies the group before it copies both the guide and [JavaScript hook](../integrations/opencode/research-studio.js) into a global OpenCode profile. It refuses a conflicting file. check-routing only reads and compares. Neither command adjusts permissions.

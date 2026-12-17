@@ -1,6 +1,7 @@
 ---
 name: quantum-computing
 description: "Design, simulate and review quantum circuits, qubits, entanglement, measurement, quantum information, gates, noise and quantum error correction. Use for Qiskit and simulator validation."
+license: MIT
 ---
 
 # Quantum computing
@@ -21,6 +22,12 @@ State the computational question, classical baseline, qubit count and ordering, 
 Start with |00⟩. Apply a Hadamard to the control and a controlled X to its partner. The ideal state is (|00⟩ + |11⟩)/√2. In Z, 00 and 11 each have probability 1/2. The corresponding incoherent mixture has the same Z statistics. Measuring both in X gives perfect correlation for the ideal state and none for the mixture. Use exactly one X-basis readout method. Either measure X directly on each original qubit or apply H to each and measure Z. Do not apply H and then measure X. For direct X readout use ++, +−, −+, −− with ideal probabilities 1/2, 0, 0, 1/2. For H then Z use 00, 01, 10, 11 in the corresponding order. Check both bases and a phase-flipped negative control before interpreting correlations.
 
 Return the mathematical prediction, circuit, sampling design, outcome comparison and limitations. Use physics-modeling for Hamiltonian assumptions, mathematical-methods for linear algebra, data-analysis for uncertainty and code-review for simulator tests.
+
+## Ethics and attribution
+
+Check permission before sending private inputs to hardware services. Disclose resource limits and unsupported advantage claims. For material rights risks, use the ethics-human-rights workflow if available. Otherwise hold the affected step until safeguards are resolved and continue safe work.
+
+[MIT license for original material](LICENSE) · [References and reuse terms](references/credits.md)
 
 ## Working with other skills
 

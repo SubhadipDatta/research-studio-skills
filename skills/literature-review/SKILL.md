@@ -1,6 +1,7 @@
 ---
 name: literature-review
 description: "Screen and synthesize studies for systematic, scoping, rapid, narrative, umbrella, qualitative, bibliometric, living or meta-analytic reviews. Use for bibliometrics, publication trends, co-author, keyword and institution networks, collaboration maps, PRISMA flow, risk of bias, evidence maps and gaps."
+license: MIT
 ---
 
 # Literature review
@@ -26,6 +27,12 @@ For publication trends, contributions, keyword co-occurrence, author, institutio
 4. Check contradictory studies, small-study effects, selective reporting, missing evidence and dependence on high-risk studies. Separate absent evidence, imprecise results and credible null effects.
 
 Return protocol, search and screening logs, reconciled flow, evidence table, appraisal, synthesis by outcome, confidence rationale and prioritized answerable gaps. Link every conclusion to study IDs.
+
+## Ethics and attribution
+
+Preserve inconvenient findings, record screening conflicts and check rights before reproducing published tables or figures. For material rights risks, use the ethics-human-rights workflow if available. Otherwise hold the affected step until safeguards are resolved and continue safe work.
+
+[MIT license for original material](LICENSE) · [References and reuse terms](references/credits.md)
 
 ## Working with other skills
 

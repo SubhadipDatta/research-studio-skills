@@ -1,6 +1,6 @@
 # Compatibility and limits
 
-**Portability applies to the Markdown instructions.** Each of the 24 folders uses a matching lowercase ID and SKILL.md with a concise name and description. Optional references and scripts use relative paths. The host decides whether it can discover a folder, execute code, visit a website or install a plugin. The [manual](INSTALLATION.md) describes these as separate steps.
+**Portability applies to the Markdown instructions.** Each of the 25 folders uses a matching lowercase ID and SKILL.md with a concise name, description and MIT license field. Optional references and scripts use relative paths. Each package also contains LICENSE and references/credits.md. Keep both even when a host ignores optional metadata. The host decides whether it can discover a folder, execute code, visit a website or install a plugin. The [manual](INSTALLATION.md) describes these as separate steps.
 
 | Host | What to install | Evidence for this beta |
 |---|---|---|

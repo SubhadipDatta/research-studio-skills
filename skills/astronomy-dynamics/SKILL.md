@@ -1,6 +1,7 @@
 ---
 name: astronomy-dynamics
 description: "Analyze astronomy, astrophysics, orbits, celestial mechanics, planetary motion, interstellar motion, stellar kinematics, proper motion, ephemerides, redshift and observational uncertainty."
+license: MIT
 ---
 
 # Astronomy and orbital dynamics
@@ -19,6 +20,12 @@ Record source and object ID, epoch, observer, time scale, reference frame, origi
 ## Deliver
 
 In Plan give the frame and data checklist, model and validation plan. In Build return an epoch-stamped state table or plot, model assumptions, uncertainties and independent comparison. Never label an idealized orbit as a measured ephemeris. For animations pass scale, projection, frame rate and time compression to animation-motion. Use data-analysis for error propagation and physics-modeling for derivations.
+
+## Ethics and attribution
+
+Respect observing rights, embargoes, community interests in sites and image credits. Avoid overstating uncertain hazard predictions. For material rights risks, use the ethics-human-rights workflow if available. Otherwise hold the affected step until safeguards are resolved and continue safe work.
+
+[MIT license for original material](LICENSE) · [References and reuse terms](references/credits.md)
 
 ## Working with other skills
 

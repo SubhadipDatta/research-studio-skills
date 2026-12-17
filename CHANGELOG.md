@@ -1,5 +1,12 @@
 # Change log
 
+## 0.4.0-beta.1 · 2026-12-17
+
+- Added ethics-human-rights as the 25th workflow, with proportionate checks in each existing skill, risk-based handoffs in both routing guides and new OpenCode rules for review and topic-only requests.
+- Included local MIT notices, a license field and individual source credits in every folder and ZIP. Documented AI assistance, 70 reviewed upstream files, mixed terms, exclusions, changes of use and the mandatory attribution review.
+- Added a credits generator and installer checks for altered or stale notices. Removed duplicate license insertion at export. Tested invalid packages and verified every exported file.
+- Corrected guidance about collections, adaptations and noncommercial permissions after a live answer overstated ShareAlike. Updated the manual, skill tree, catalog, workflow examples, compatibility notes, maintainer checks and [test record](docs/BENCHMARKS.md).
+
 ## 0.3.0-beta.1 · 2026-12-17
 
 - Added seven discipline workflows and expanded advanced statistical inference. Updated the 24-skill tree, AGENTS.md, catalog and integration tests.

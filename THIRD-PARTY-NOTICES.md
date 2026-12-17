@@ -24,3 +24,9 @@ The core Markdown and native HTML scanner have no external package imports. The 
 | FFmpeg and codecs | Build-dependent LGPL or GPL terms. Use an open-source build without nonfree components. Review the binary and codec notices separately. |
 
 Consult the [package and license references](docs/SOURCES.md#html-search-and-software-terms). The project does not redistribute executables. Host applications, models and search websites are external to the distribution. Linking a paper, collection or manual does not relicense it. Do not assume that every entry in a third-party directory is open source.
+
+## Reference-only sources and individual packages
+
+See the [rights review](docs/ATTRIBUTION.md) and [file-level evidence](docs/source-register.csv). The cited competitive research snapshot and roadmap planning sources from [Product Manager Skills](https://github.com/deanpeters/Product-Manager-Skills/blob/main/LICENSE) are CC BY-NC-SA 4.0. Their files are excluded. Use of those references does not extend the project MIT grant to them. Distinguish adaptations from independent works in a collection. Review the [license text](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.en) for the separate noncommercial and ShareAlike conditions.
+
+Each installed workflow and exported ZIP includes the original project LICENSE and a references/credits.md file. File-specific declarations and upstream notices may differ from project summaries. K-Dense, NVIDIA, MapLibre and Kalaris warrant component-level review. Check current rights before any new incorporation. No external publication, method reference or license link implies endorsement or automatic reuse rights.

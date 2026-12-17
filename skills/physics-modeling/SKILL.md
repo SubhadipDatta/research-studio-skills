@@ -1,6 +1,7 @@
 ---
 name: physics-modeling
 description: "Formulate, derive and validate physical models in mechanics, waves, electromagnetism, thermodynamics, statistical physics, quantum mechanics, relativity and continuum dynamics."
+license: MIT
 ---
 
 # Advanced physics
@@ -24,6 +25,12 @@ Audit dimensions term by term. Record constant sources and precision. Distinguis
 For m x'' + c x' + k x = 0 with positive m, k and nonnegative c, multiply by x'. The mechanical energy E = (m x'² + k x²)/2 obeys dE/dt = −c x'². Persistent energy growth indicates a sign, forcing or numerical problem. The c = 0 limit checks conservation.
 
 Deliver the governing equations, boundary conditions, solution, residual or error budget and a statement of where the model fails. Pass engineering design constraints to classical-engineering and inferred parameters to data-analysis.
+
+## Ethics and attribution
+
+Distinguish a teaching calculation from a validated safety limit. Record consequences of extrapolating the model. For material rights risks, use the ethics-human-rights workflow if available. Otherwise hold the affected step until safeguards are resolved and continue safe work.
+
+[MIT license for original material](LICENSE) · [References and reuse terms](references/credits.md)
 
 ## Working with other skills
 

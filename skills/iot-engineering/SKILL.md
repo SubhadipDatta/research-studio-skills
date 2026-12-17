@@ -1,6 +1,7 @@
 ---
 name: iot-engineering
 description: "Design, simulate, program or debug electronics, sensors, PCB interfaces, embedded firmware, IoT telemetry, ESP32, MQTT, calibration and power budgets."
+license: MIT
 ---
 
 # IoT and embedded engineering
@@ -13,6 +14,12 @@ Establish board revision, sensor and bus specifications, operating range, power 
 4. Compare against a reference over the operating range. Separate offset, drift, hysteresis and repeatability. Preserve raw and calibrated values. Test loss, delayed packets, corrupted input, duplicates, disconnected probes, brownouts and interrupted updates. Use signed firmware and rollback when supported.
 
 Return wiring assumptions, firmware or pseudocode, telemetry contract, fault matrix, calibration evidence, power estimate and explicit separation of simulated and bench results.
+
+## Ethics and attribution
+
+Check bystander capture, surveillance risks, local consent, physical safety and a way to disable collection. For material rights risks, use the ethics-human-rights workflow if available. Otherwise hold the affected step until safeguards are resolved and continue safe work.
+
+[MIT license for original material](LICENSE) · [References and reuse terms](references/credits.md)
 
 ## Working with other skills
 

@@ -1,8 +1,14 @@
 # Components and how they work
 
-Research Studio Skills v0.3.0-beta.1 combines [24 task workflows](SKILLS.md) with nine local Python helpers in six of the workflows. OpenCode supplies the model, conversation, permissions and available tools. You can start with a question. You do not need to name a skill or provide a starting URL.
+Research Studio Skills v0.4.0-beta.1 combines [25 task workflows](SKILLS.md) with nine local Python helpers in six of the workflows. OpenCode supplies the model, conversation, permissions and available tools. You can start with a question. You do not need to name a skill or provide a starting URL.
 
-[Browse the skill tree](SKILL-TREE.md) · [See all 24 skills and their sources](SKILLS.md) · [Follow an example](WORKFLOWS.md) · [Read the code manual](CODE.md) · [Check test results](BENCHMARKS.md)
+[Browse the skill tree](SKILL-TREE.md) · [See all 25 skills and their sources](SKILLS.md) · [Follow an example](WORKFLOWS.md) · [Read the code manual](CODE.md) · [Check test results](BENCHMARKS.md)
+
+## Ethics at each handoff
+
+The [ethics workflow](../skills/ethics-human-rights/SKILL.md) belongs to the research branch and can support every branch. Routine tasks use a short check in the active workflow. A concrete issue such as publishing identifiable data warrants a separate review before that action. The hook suggests up to three matching IDs at once. A keyword match can miss implicit risks. It cannot enforce a decision or override the host. Carry forward allowed uses, pending evidence, residual risks, a reviewer and the condition for the next check.
+
+The [catalog](SKILLS.md), [source index](SOURCES.md) and [source register](source-register.csv) feed the [credits generator](../tools/credits.py). Installed skills read their own local notices without downloading an external skill. See [release controls](ATTRIBUTION.md).
 
 ## What happens after you ask
 
@@ -94,4 +100,4 @@ Use [the media walkthrough](MEDIA.md) for commands. The graphic design brief set
 
 ## Portable guidance and native execution
 
-Five groups organize the [24 skill folders](SKILL-TREE.md). Discipline guidance defines methods, controls and handoffs. The nine Python helpers perform local transformations. The OpenCode integration separately registers a [bounded HTML search tool](SEARCH.md) when the host supports permission checks and tool transforms. The model invokes it like other tools. The hook itself makes no requests. Other clients use approved tools of their own. Neither the catalog nor installing a model provides automatic access to the user's machine or an index subscription.
+Five groups organize the [25 skill folders](SKILL-TREE.md). Discipline guidance defines methods, controls and handoffs. The nine Python helpers perform local transformations. The OpenCode integration separately registers a [bounded HTML search tool](SEARCH.md) when the host supports permission checks and tool transforms. The model invokes it like other tools. The hook itself makes no requests. Other clients use approved tools of their own. Neither the catalog nor installing a model provides automatic access to the user's machine or an index subscription.

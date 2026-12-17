@@ -1,6 +1,7 @@
 ---
 name: software-engineering
 description: "Implement, debug, refactor or deploy code, software libraries, APIs, databases and full-stack web apps. Use for architecture, frontend and backend programming, multi-source debugging, parallel computing, concurrency, MCP servers and clients, code documentation, API references, CI, observability and migrations."
+license: MIT
 ---
 
 # Software engineering
@@ -20,6 +21,12 @@ Return changed behavior and paths, commands with observed outcomes, remaining ri
 For bugs, version-specific failures and documentation requests use [the debugging and documentation guide](references/debugging.md). Search across independent sources for unfamiliar or contested behavior, verify version applicability and test the proposed remedy locally. Update affected examples and interface docs when behavior changes.
 
 For parallel code and Model Context Protocol integrations follow [the concurrency and MCP guide](references/integrations.md). Keep a serial oracle for parallel work. Use advertised tool schemas and mock unavailable services.
+
+## Ethics and attribution
+
+Check data permissions, accessible defaults, dependency licenses, retention, telemetry and safe rollback before deployment. For material rights risks, use the ethics-human-rights workflow if available. Otherwise hold the affected step until safeguards are resolved and continue safe work.
+
+[MIT license for original material](LICENSE) · [References and reuse terms](references/credits.md)
 
 ## Working with other skills
 

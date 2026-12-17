@@ -1,6 +1,7 @@
 ---
 name: ai-ml-engineering
 description: "Build, train, evaluate, fine-tune or deploy ML, deep learning, LLMs, RAG and AI agents. Use for dataset splits, LoRA, model selection, distributed and parallel training, inference optimization, MCP tool evaluation, drift and MLOps."
+license: MIT
 ---
 
 # AI and ML engineering
@@ -19,6 +20,12 @@ Define the task, intended use, unacceptable errors, deployment environment, trai
 For distributed training validate effective global batch, gradient accumulation, partitioning and all-reduce semantics. Compare single-device and distributed loss on a fixed minibatch within numerical tolerance. Benchmark communication time, memory, worker failure recovery and checkpoint portability. Test MCP-backed agents against mocked tool schemas, permission denials, partial responses and malicious text before considering live actions.
 
 Return a dataset and model card, run manifest, baseline comparison, error analysis, deployment gates and explicit experiments still pending. Never describe a planned run as trained.
+
+## Ethics and attribution
+
+Check training rights, memorization, uneven errors, affected groups, human appeal and rollback before deployment. For material rights risks, use the ethics-human-rights workflow if available. Otherwise hold the affected step until safeguards are resolved and continue safe work.
+
+[MIT license for original material](LICENSE) · [References and reuse terms](references/credits.md)
 
 ## Working with other skills
 

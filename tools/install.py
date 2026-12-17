@@ -4,6 +4,7 @@ import hashlib
 import os
 from pathlib import Path
 import re
+from runpy import run_path
 import shutil
 import tempfile
 from zipfile import ZipFile, ZIP_DEFLATED
@@ -21,7 +22,7 @@ def files(folder):
             raise ValueError(f"Unexpected link: {f.name}")
         rel = f.relative_to(folder)
         if f.is_file() and "__pycache__" not in rel.parts:
-            if f.suffix not in {".md", ".py", ".json"}:
+            if f.name != "LICENSE" and f.suffix not in {".md", ".py", ".json"}:
                 raise ValueError(f"Unexpected file: {rel}")
             result[rel] = hashlib.sha256(f.read_bytes()).hexdigest()
     return result
@@ -35,16 +36,30 @@ def validate():
         raise ValueError("The repository and OpenCode routing guides differ")
     payload = files(SOURCE)
     ids = {path.parts[0] for path in payload}
-    if len(ids) != 24:
-        raise ValueError("Expected 24 skill directories")
+    if len(ids) != 25:
+        raise ValueError("Expected 25 skill directories")
     entries = re.findall(r"^\| [^|\n]+ \| ([a-z0-9-]+) \|$", guide.decode("utf-8").replace("\r", ""), re.M)
     if sorted(entries) != sorted(ids):
         raise ValueError("Routing guide must list every installed skill exactly once")
+    # Load the sibling generator by absolute path even when called from another directory.
+    render = run_path(str(ROOT/"tools"/"credits.py"))["render"]
+    notices = {path.parents[1].name: text for path, text in render(ROOT)}
+    if set(notices) != ids:
+        raise ValueError("Catalog must have credit records for every skill")
     for name in ids:
         data = (SOURCE/name/"SKILL.md").read_text(encoding="utf-8")
-        front = re.match(r"---\nname: ([a-z0-9]+(?:-[a-z0-9]+)*)\ndescription: (.+)\n---\n", data)
+        front = re.match(r"---\nname: ([a-z0-9]+(?:-[a-z0-9]+)*)\ndescription: (.+)\nlicense: MIT\n---\n", data)
         if not front or front[1] != name or len(name) > 64:
             raise ValueError(f"Invalid skill header in {name}")
+        if (SOURCE/name/"LICENSE").read_bytes() != (ROOT/"LICENSE").read_bytes():
+            raise ValueError(f"License mismatch in {name}")
+        credits = (SOURCE/name/"references"/"credits.md").read_text(encoding="utf8")
+        if ("[References and reuse terms](references/credits.md)" not in data
+                or "](LICENSE)" not in data or "https://" not in credits
+                or "[MIT license](../LICENSE)" not in credits):
+            raise ValueError(f"Missing attribution in {name}")
+        if notices[name] != credits:
+            raise ValueError(f"Stale attribution in {name}. Review inputs and run tools/credits.py")
         description = json.loads(front[2])
         if not isinstance(description, str) or not 1 <= len(description.strip()) <= 1024:
             raise ValueError(f"Invalid description in {name}")
@@ -110,7 +125,6 @@ def export(destination):
     destination.mkdir(parents=True, exist_ok=True)
     for name in sorted({f.parts[0] for f in payload}):
         with ZipFile(destination/(name+".zip"), "x", compression=ZIP_DEFLATED) as z:
-            z.write(ROOT/"LICENSE", name+"/LICENSE")
             for f in payload:
                 if f.parts[0] == name:
                     z.write(SOURCE/f, f.as_posix())
@@ -128,4 +142,4 @@ if __name__ == "__main__":
         print(routing(a.parent, check=a.action == "check-routing"))
     elif a.action != "validate":
         print(install(a.parent, check=a.action == "check"))
-    print(f"{a.action} OK, 24 skills, {len(validate())} files")
+    print(f"{a.action} OK, 25 skills, {len(validate())} files")

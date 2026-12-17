@@ -1,6 +1,7 @@
 ---
 name: scientific-review
 description: "Critique an individual paper, grant, scientific argument, hypothesis, causal claim, inference or rebuttal. Use for peer review, counterevidence, statistical validity and claim verification."
+license: MIT
 ---
 
 # Scientific review and argument
@@ -14,6 +15,12 @@ Review the argument on its strongest fair interpretation. Identify the target au
 5. Rank major threats to the conclusion above minor presentation issues. For each give locator, observation, consequence, evidence, minimal repair and how to verify it. Include material strengths, unresolved questions and a defensible revised claim.
 
 Example: cooler pixels near ponds on one cloud-free date support a spatial association. A claim about year-round pedestrian exposure needs repeated near-surface measurements, suitable controls and a temporal design.
+
+## Ethics and attribution
+
+Protect confidential drafts, disclose reviewer conflicts and distinguish a reporting gap from evidence of misconduct. For material rights risks, use the ethics-human-rights workflow if available. Otherwise hold the affected step until safeguards are resolved and continue safe work.
+
+[MIT license for original material](LICENSE) · [References and reuse terms](references/credits.md)
 
 ## Working with other skills
 

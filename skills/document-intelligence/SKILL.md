@@ -1,6 +1,7 @@
 ---
 name: document-intelligence
 description: "Read or audit PDF, Word DOCX, PowerPoint PPTX, Excel XLSX, scans, screenshots, spreadsheets, code and image collections. Use for OCR, page coverage, table and figure extraction, source-grounded retrieval or file intake."
+license: MIT
 ---
 
 # Document intelligence
@@ -24,6 +25,12 @@ Read [the Office guide](references/office.md) for Word, Excel or PowerPoint read
 Chunk by section and preserve document hash, version and locator. Keep a table with its headers, notes and caption. Search locally first, expand to adjacent pages and verify quotations against originals. For repeated queries consider a local hybrid index. Test retrieval against known answers and absent facts. Reindex changed files and remove stale chunks. Retrieval alone cannot establish complete reading.
 
 Deliver a manifest, coverage ledger and evidence rows with locator, extracted value or claim, confidence and verification status.
+
+## Ethics and attribution
+
+Before OCR or sharing, check restrictions on hidden metadata, identifiable pages, images and extracted tables. For material rights risks, use the ethics-human-rights workflow if available. Otherwise hold the affected step until safeguards are resolved and continue safe work.
+
+[MIT license for original material](LICENSE) · [References and reuse terms](references/credits.md)
 
 ## Working with other skills
 

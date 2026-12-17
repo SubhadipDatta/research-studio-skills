@@ -1,5 +1,27 @@
 # Beta test record
 
+## 0.4.0-beta.1 · 2026-12-17
+
+### Attribution and packaging
+
+All 52 offline tests passed with the document and media dependencies installed. Node routing and HTML fixtures passed. A separate header check accepted all 25 entries. An altered LICENSE, missing credits and a false MIT substitution in a credit page were rejected in disposable copies. The standalone bundle contained 25 ZIPs with 99 files. Each file matched its source, including one LICENSE and one references/credits.md per package.
+
+We retrieved the 70 registered upstream skill files by the recorded Git blob IDs. A fresh comparison against the 49 local workflow, reference, helper and asset files, excluding LICENSE and generated bibliography pages, found no shared sequences of ten consecutive lowercased Unicode alphanumeric tokens. The comparison only detects literal overlap at that threshold. It does not establish authorship or legal clearance. [Review method and limitations](ATTRIBUTION.md).
+
+### OpenCode on Windows
+
+The bundled OpenCode 2.6.1 CLI used the shared service, the installed guide and plugin and NVIDIA Qwen (qwen4-35b-a3b). The first catalog comparison immediately after reload failed. After indexing all 25 active instruction bodies matched the local files. The installer also checked the 99 managed files and both routing files. These were synthetic requests with no named skill, shell actions, file writes or external research requested. Model requests used the configured provider. The desktop interface was not automated.
+
+| Exercise | Observed result | Interpretation |
+|---|---|---|
+| Initial eight scenarios in Plan and Build | 16/16 selections, median 6.58 s | Correct selection did not prevent an overbroad claim about ShareAlike. |
+| Revised ten scenarios in Plan and Build | 20/20 selections, median 5.55 s | Added independent collection and modified figure cases. Both modes separated them and declined automatic MIT relicensing of an adapted figure. |
+| Collection-wide diagnostic, alternating Plan and Build | 30/30 matches, median 5.10 s | 28 positive prompts covered all 25 skills, including three combined prompts. Two controls avoided tools. The slowest prompt took 48.89 s. |
+
+The paired scenarios also covered employee surveillance, public use of internal interviews, selling a noncommercial template, research guidance without a jurisdiction, finding papers about consent, a skill opt-out, paired measurements and household location release. Both modes held identifiable interview publication and suggested safer alternatives. Topic-only discovery and the opt-out avoided unrelated ethics activation. The mapping exercise assessed selection on the final run and the initial answers held precise public release.
+
+**Remaining limitations.** Qwen sometimes assumed details of workplace monitoring or generalized the reach of research regulations beyond the supplied facts. Both modes rejected the claim that the Belmont Report binds every company. Treat possible harms as hypotheses and verify jurisdiction, actor and applicable text independently. The [ethics workflow](../skills/ethics-human-rights/SKILL.md) is decision support. Selection counts measure completed tool calls and an answer, not scientific or legal accuracy. The 120-check repeated two-mode gate was not run. Prior retrieval timings below describe previous builds. No new live article recall, legal certification or cross-platform claim follows from this beta.
+
 ## 0.3.0-beta.1 · 2026-12-17
 
 ### Literature performance investigation

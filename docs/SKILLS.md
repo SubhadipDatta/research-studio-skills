@@ -1,9 +1,10 @@
 # Skill catalog
 
-Choose a skill by the outcome you need. The [skill tree](SKILL-TREE.md) maps all five groups, their boundaries and the information they pass between stages. Open the skill name for its instructions or the last column for its design references. The [root guide](../AGENTS.md) describes selection and handoffs. The [component guide](ARCHITECTURE.md) shows which steps run local code.
+Choose a skill by the outcome you need. The [skill tree](SKILL-TREE.md) maps all five groups, their boundaries and the information they pass between stages. Each folder includes its own LICENSE and references/credits.md. [See attribution rules](ATTRIBUTION.md). Open the skill name for its instructions or the last column for its design references. The [root guide](../AGENTS.md) describes selection and handoffs. The [component guide](ARCHITECTURE.md) shows which steps run local code.
 
 | Skill | Example request | Expected result | References |
 |---|---|---|---|
+| [Ethics and human rights](../skills/ethics-human-rights/SKILL.md) | Can we publish identifiable interviews collected for internal use? | Decision by action, rights at risk, safeguards and remedies | [Principles and instruments](SOURCES.md#ethics-and-human-rights) |
 | [Research planning and methodology](../skills/research-planning/SKILL.md) | Design a six-month pilot comparing shaded and exposed sites. | Protocol and milestones | [7 sources](SOURCES.md#research-planning-and-methodology) |
 | [Research discovery](../skills/research-discovery/SKILL.md) | Find peer-reviewed pond cooling studies from 2020–2025 and check Scopus status. | Search log and evidence ledger | [4 sources](SOURCES.md#research-discovery) |
 | [Document intelligence](../skills/document-intelligence/SKILL.md) | Reconcile Table 2 against the scan and text. | Manifest and coverage audit | [2 sources](SOURCES.md#document-intelligence) |

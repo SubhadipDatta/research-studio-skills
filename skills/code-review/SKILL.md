@@ -1,6 +1,7 @@
 ---
 name: code-review
 description: "Audit a diff, codebase, statistical script or notebook. Use for independent correctness, regression tests, scientific reproducibility, defensive security, parallel code, MCP integrations, performance and release readiness."
+license: MIT
 ---
 
 # Code review and testing
@@ -16,6 +17,12 @@ Review against the requested behavior and the baseline. Keep a review read-only 
 For concurrent work compare one and several workers, reorder events, provoke cancellation and verify deterministic invariants, cleanup and race-free writes. For Model Context Protocol (MCP) review capabilities, trust boundaries, argument schemas, prompt injection through tool results, access isolation, log redaction and retries after partial writes. Mock failures before any live call.
 
 Lead with findings sorted by impact. Give severity, file and line, trigger, observed versus expected, consequence, fix and verification. Report unanswered questions, skipped tests and residual risk even when no defect is confirmed. Avoid filling space with cosmetic preferences.
+
+## Ethics and attribution
+
+Check attribution and data leakage in patches, fixtures, logs and generated code before sharing a review. For material rights risks, use the ethics-human-rights workflow if available. Otherwise hold the affected step until safeguards are resolved and continue safe work.
+
+[MIT license for original material](LICENSE) · [References and reuse terms](references/credits.md)
 
 ## Working with other skills
 

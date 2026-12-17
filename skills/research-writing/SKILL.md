@@ -1,6 +1,7 @@
 ---
 name: research-writing
 description: "Draft, revise, translate or format a scientific paper, thesis, proposal, technical report, Word DOCX, PowerPoint PPTX narrative, executive brief, abstract or reviewer response. Use for citation fidelity and submission checks."
+license: MIT
 ---
 
 # Research writing
@@ -24,6 +25,12 @@ For an open brief compare two organizing ideas, such as starting from an unexpec
 For Word output preserve styles, cross-references, captions, footnotes and pagination. For slides translate the argument into one defensible takeaway per slide, source notes, accessible visuals and speaker notes. Ask document-intelligence for an inventory of existing content and design-visualization for layout checks.
 
 Deliver the requested artifact and a concise list of unresolved evidence or formatting issues. Avoid describing a draft as ready to submit while checks are outstanding.
+
+## Ethics and attribution
+
+Credit ideas and methods even when paraphrased. Record author contributions, conflicts, AI assistance, permissions and corrections. For material rights risks, use the ethics-human-rights workflow if available. Otherwise hold the affected step until safeguards are resolved and continue safe work.
+
+[MIT license for original material](LICENSE) · [References and reuse terms](references/credits.md)
 
 ## Working with other skills
 

@@ -24,7 +24,7 @@ const rules = [
   ["software-engineering", /\b(?:debug|debugging|refactor|implement|ci\/cd|api (?:upgrade|endpoint|reference)|software architecture|parallel (?:code|computing|programming)|concurren\w+|mcp|web (?:app|development)|backend|frontend|full[- ]stack|code documentation)\b|\b(?:build|write|fix|deploy|develop)\b.{0,60}\b(?:code|script|function|website|application|program|library|api|app|service)\b/],
   ["market-research", /\b(?:competitive analysis|competitors?|market (?:research|size|sizing)|customer discovery|customer interviews?|product discovery|prior art|buyer demand|patent landscape|test demand)\b/],
   ["decision-analysis", /\b(?:break[- ]even|trade[- ]?offs?|cost[- ]benefit|business case|go\/no-go|decision matrix|prioriti[sz]ation|investment decision|compare alternatives|buy or rent|sensitivity analysis)\b/],
-  ["research-planning", /\b(?:methodology|sampling (?:strategy|plan)|ethics review|research plan|study design|experimental design|pilot study|sample size|work packages?)\b|\b(?:plan|design|structure|propose)\b.{0,75}\b(?:pilot|study|experiment|survey|research project|fieldwork|trial)\b/],
+  ["research-planning", /\b(?:methodology|sampling (?:strategy|plan)|research plan|study design|experimental design|pilot study|sample size|work packages?)\b|\b(?:plan|design|structure|propose)\b.{0,75}\b(?:pilot|study|experiment|survey|research project|fieldwork|trial)\b/],
 ]
 
 export function route(input) {
@@ -33,6 +33,12 @@ export function route(input) {
   if (/^(?:hello|hi|thanks|thank you|hey)\b[.! ]*$/.test(text)) return []
   if (/@[a-z0-9]+(?:-[a-z0-9]+)+\b/.test(text)) return []
   const matches = rules.filter(([, pattern]) => pattern.test(text)).map(([id]) => id)
+  // A topic in a paper search is not itself a request to assess a live risk.
+  const review = /\b(?:ethics|ethical|human rights|(?:informed )?consent|privacy risks?|research integrity|ethics committee|irb approval|privacy impact|discriminatory impact|plagiarism|copyright|reuse permissions?|licens(?:e|ing) compliance|authorship dispute|data protection impact|right to withdraw|re[- ]?identification)\b/.test(text)
+  const exposure = /\b(?:identifiable|exact household (?:locations?|coordinates?)|without consent|withdrawn consent|personal data|sensitive data|patient records?|biometric data|employee surveillance|facial recognition|children's data|disparate impact|unfair exclusions?|discrimination risk|consent for publication|consent to (?:publish|share)|internal use only)\b/.test(text)
+  const topic = matches.includes("research-discovery") &&
+    !/\b(?:our|my|can we|should we|also assess|also review|assess the risks?)\b/.test(text)
+  if ((review || exposure) && !topic) matches.unshift("ethics-human-rights")
   if (matches.includes("literature-review") && !matches.includes("research-discovery") &&
       /\b(?:find|search|retrieve|locate)\b/.test(text)) matches.unshift("research-discovery")
   if (matches.includes("research-discovery") && !/\b(?:derive|solve|explain|analy[sz]e|interpret|compute|calculate|simulate)\b/.test(text)) {
@@ -145,7 +151,7 @@ export function article(html,lead) {
 
 const roots = new Map()
 const nextAt = new Map()
-const ua="ResearchStudio/0.2 (+https://github.com/SubhadipDatta/research-studio-skills)"
+const ua="ResearchStudio/0.4 (+https://github.com/SubhadipDatta/research-studio-skills)"
 async function download(url,signal,robots=false) {
   const deadline=AbortSignal.any([signal,AbortSignal.timeout(6500)])
   const res=await fetch(url,{redirect:"manual",credentials:"omit",signal:deadline,

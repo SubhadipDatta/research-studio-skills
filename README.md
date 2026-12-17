@@ -1,18 +1,20 @@
 # Research Studio Skills
 
-**Public beta · v0.3.0-beta.1 · [MIT](LICENSE)**
+**Public beta · v0.4.0-beta.1 · [MIT](LICENSE)**
 
-**Research Studio helps academic and industry teams keep track of what supports a result, how it was produced and where it can safely be used.** Its 24 portable skills guide an AI assistant through the parts of a project you need, from finding papers to testing code, assessing an investment or making a short research film.
+**Research Studio helps academic and industry teams keep track of what supports a result, how it was produced and where it can safely be used.** Its 25 portable skills guide an AI assistant through the parts of a project you need, from finding papers to testing code, assessing an investment or making a short research film.
 
-[Install](docs/INSTALLATION.md) · [See the skill tree and handoffs](docs/SKILL-TREE.md) · [Explore all 24 skills](docs/SKILLS.md) · [See worked examples](docs/WORKFLOWS.md) · [Read the test results](docs/BENCHMARKS.md)
+[Install](docs/INSTALLATION.md) · [See the skill tree and handoffs](docs/SKILL-TREE.md) · [Explore all 25 skills](docs/SKILLS.md) · [See worked examples](docs/WORKFLOWS.md) · [Read the test results](docs/BENCHMARKS.md)
 
 ## In this beta
 
+- **[Ethics and human rights](skills/ethics-human-rights/SKILL.md)** connects all 25 workflows. A researcher can draft a documentary storyboard while holding public release of interviews recorded for internal use. A mapping team can test aggregate areas while withholding household locations. The assistant identifies the affected action, evidence needed to proceed, a safer alternative and a route to remedy.
+- **[Attribution and reuse](docs/ATTRIBUTION.md)** travel with each skill. Open its LICENSE and references/credits.md to distinguish original MIT work from design inputs, excluded candidates and separately licensed resources. [Inspect the 70-file register](docs/source-register.csv). Research Studio was developed with AI assistance.
 - [Mathematics and the sciences](docs/SCIENCE.md) cover precalculus through differential equations, physics, astronomy, planetary and interstellar motion, classical engineering, quantum circuits and published genomics summaries. The statistics workflow now covers hierarchical models, survival analysis and Bayesian checks.
 - [Literature and history](skills/humanities-research/SKILL.md) covers close reading, archival sources and competing historical explanations.
 - [Faster article lookup](docs/SEARCH.md) uses a permission-checked OpenCode tool to search selected public HTML pages and return compact article records. It does not call literature APIs. A targeted lookup cannot establish exhaustive coverage.
 
-**Compatibility**. The 24 folders follow the portable Agent Skills structure. OpenCode on Windows was tested with NVIDIA Qwen. Other hosts have different installation and execution rules. Check [which features travel](docs/COMPATIBILITY.md) before enabling automation.
+**Compatibility**. The 25 folders follow the portable Agent Skills structure. OpenCode on Windows was tested with NVIDIA Qwen. Other hosts have different installation and execution rules. Check [which features travel](docs/COMPATIBILITY.md) before enabling automation.
 
 ## Why Research Studio exists
 
@@ -22,7 +24,7 @@ Research Studio gives the assistant a method for answering those questions. It a
 
 The same problem appears later in a project. A statistic loses its units on a slide. A map of author affiliations is mistaken for study locations. A film shows a simulation without explaining what was measured. The skills carry the relevant evidence and limits into each new output so a reviewer can check it.
 
-## Why these 24 skills belong together
+## Why these 25 skills belong together
 
 Each skill owns a different decision or deliverable. Work that shares the same inputs and checks stays together. Steps that benefit from a second look, such as writing code and reviewing it, stay separate. You can use a single workflow or combine several. [Read the grouping rationale](docs/MERGE-METHODOLOGY.md).
 
@@ -91,6 +93,10 @@ The package supplies instructions, optional Python utilities and synthetic test 
 - [Code manual and file formats](docs/CODE.md), [test procedures](docs/TESTING.md) and [benchmark results](docs/BENCHMARKS.md)
 - [How the workflows were grouped](docs/MERGE-METHODOLOGY.md), [source credits](docs/SOURCES.md) and [third-party notices](THIRD-PARTY-NOTICES.md)
 - [Release history](CHANGELOG.md) and [maintenance](CONTRIBUTING.md)
+
+## Before sharing results
+
+Credit the people and methods behind a result, including sources of paraphrased ideas. Confirm a separate basis for reusing text, data, code, figures or recordings. Check affected people, publication scope and conflicts at every handoff. An assistant cannot grant consent, issue ethics clearance or certify compliance. See [worked decisions](docs/WORKFLOWS.md#ethics-at-different-levels) and [the release review](docs/ATTRIBUTION.md#required-release-review).
 
 ## Beta feedback and terms
 

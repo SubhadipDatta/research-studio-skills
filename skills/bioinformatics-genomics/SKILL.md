@@ -1,6 +1,7 @@
 ---
 name: bioinformatics-genomics
 description: "Critically interpret published bioinformatics and genomics results, data dictionaries, aggregate cohort tables, genome-wide associations, gene annotation versions, expression summaries, privacy and reproducibility."
+license: MIT
 ---
 
 # Bioinformatics and genomics
@@ -19,6 +20,12 @@ Work with published or authorized de-identified summaries, documentation and syn
 Suppose a teaching table describes 12 donors and 1,200 measurements. The donors supply the independent biological units for a donor-level comparison. A narrow interval calculated under 1,200 independent observations needs reassessment. If every case was measured in one batch and every control in another, their separate effects are unidentifiable from that design. Flag the issue even if a reported adjusted p-value is small.
 
 Return a provenance table, issue severity, evidence locator, what can be concluded and what remains unresolved. Use document-intelligence for extraction checks and scientific-review for disputed causal claims. This workflow provides summary-level interpretation and evidence review. It does not provide clinical decisions, laboratory procedures or sequence engineering.
+
+## Ethics and attribution
+
+Check cohort permissions, group stigma, relatedness and re-identification risks. Use only authorized non-identifying summaries. For material rights risks, use the ethics-human-rights workflow if available. Otherwise hold the affected step until safeguards are resolved and continue safe work.
+
+[MIT license for original material](LICENSE) · [References and reuse terms](references/credits.md)
 
 ## Working with other skills
 

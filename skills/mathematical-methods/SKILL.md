@@ -1,6 +1,7 @@
 ---
 name: mathematical-methods
 description: "Prove or solve a mathematical problem in precalculus, algebra, trigonometry, calculus, linear algebra, differential equations, discrete mathematics, optimization or numerical analysis."
+license: MIT
 ---
 
 # Mathematical methods
@@ -23,6 +24,12 @@ Identify the requested result and level, variables, domain, units, knowns, quant
 For sin(2x) = 1/2 on [0, 2π), use radians. The doubled angle covers two cycles. The solutions are π/12, 5π/12, 13π/12 and 17π/12. Substitute all four. For the derivative of sin(2x), the factor of two in 2 cos(2x) follows from the chain rule. Compare with a central difference away from an endpoint.
 
 Return the result with units and domain, a check and unresolved assumptions. Send measured uncertainty to data-analysis, laws and interpretation to physics-modeling, and production code to software-engineering.
+
+## Ethics and attribution
+
+For consequential scoring, test whose outcomes change under alternative assumptions or thresholds. Credit nontrivial proof ideas. For material rights risks, use the ethics-human-rights workflow if available. Otherwise hold the affected step until safeguards are resolved and continue safe work.
+
+[MIT license for original material](LICENSE) · [References and reuse terms](references/credits.md)
 
 ## Working with other skills
 

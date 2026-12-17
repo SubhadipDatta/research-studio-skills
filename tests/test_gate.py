@@ -31,7 +31,7 @@ class ReleaseGate(unittest.TestCase):
         tree = (install.ROOT/"docs"/"SKILL-TREE.md").read_text(encoding="utf-8")
         guide = (install.ROOT/"AGENTS.md").read_text(encoding="utf-8")
         ids = re.findall(r"^\| [^|\n]+ \| ([a-z0-9-]+) \|$", guide, re.M)
-        self.assertEqual(len(ids), 24)
+        self.assertEqual(len(ids), 25)
         self.assertEqual(re.findall(r"[├└]── ([a-z][a-z-]+) +", tree), ids)
         for doc in (tree, (install.ROOT/"docs"/"SKILLS.md").read_text(encoding="utf-8")):
             self.assertEqual(sorted(re.findall(r"skills/([a-z-]+)/SKILL.md", doc)), sorted(ids))

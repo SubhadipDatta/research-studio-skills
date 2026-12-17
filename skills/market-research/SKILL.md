@@ -1,6 +1,7 @@
 ---
 name: market-research
 description: "Investigate competitors, customer needs, pricing, product opportunities, patents, adoption, market size and technology landscapes. Use for interviews, demand validation and innovation scouting."
+license: MIT
 ---
 
 # Market and product research
@@ -14,6 +15,12 @@ State the decision, product, buyer versus user, geography, market boundary, curr
 5. Rank opportunities by evidence and uncertainty. For the riskiest assumption define the cheapest ethical test, success threshold, failure threshold and next decision.
 
 Deliver a dated comparison matrix, evidence-backed customer needs, range with formulas, conflicting signals, blind spots and a validation plan.
+
+## Ethics and attribution
+
+Check pressure on interviewees, secondary use of customer records and exclusion of vulnerable groups. For material rights risks, use the ethics-human-rights workflow if available. Otherwise hold the affected step until safeguards are resolved and continue safe work.
+
+[MIT license for original material](LICENSE) · [References and reuse terms](references/credits.md)
 
 ## Working with other skills
 

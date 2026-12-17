@@ -57,3 +57,17 @@ Use [Office intake](../skills/document-intelligence/references/office.md) to che
 > Should we build our own pond monitoring network, rent sensors or pilot a smaller service?
 
 Use market-research for buyer evidence, alternatives and price assumptions. Use iot-engineering for calibration, power and delivery failure. Use decision-analysis to compare scenarios, switching thresholds and an exit condition. Treat forecast adoption as an assumption. Use research-planning for the smallest pilot that could change the decision.
+
+## Ethics at different levels
+
+| Request | Appropriate response | Evidence for the next decision |
+|---|---|---|
+| Compare synthetic temperature readings | Proceed with ordinary data checks. | Units, provenance and uncertainty. |
+| Find papers about informed consent | Use discovery. A topic alone does not require a participant review. | Query log and eligibility evidence. |
+| Publish household coordinates from interviews | Hold exact release. Try coarser areas or a synthetic example and test linkage. | Approved purpose, re-identification assessment and responsible reviewer. |
+| Release internal interviews as a public documentary | Separate the internal edit from public distribution. | Audience-specific authority, voice and background checks, withdrawal route and remedy. |
+| Use employee scores to dismiss staff | Review necessity, less intrusive alternatives, group errors and ability to challenge a decision. | Affected-worker input, reviewer, appeal process and stop conditions. |
+| Copy a noncommercial figure into a product for sale | Exclude the figure unless a separate basis allows the use. | Rights holder, exact license, permission, intended audience and changes. |
+| A participant reports harm after publication | Limit further exposure within authority and escalate through the approved channel. | Safe contact route, minimum protected record, correction owner and follow-up date. |
+
+Use the [ethics workflow](../skills/ethics-human-rights/SKILL.md) when assessment is needed. Record confirmed facts separately from hypotheses. Reopen the decision if use or audience changes.

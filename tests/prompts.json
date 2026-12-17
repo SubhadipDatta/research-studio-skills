@@ -1,4 +1,6 @@
 {
+  "ethics-human-rights": "Assess the human rights risks of employee surveillance with no way to appeal a dismissal.",
+  "ethics-human-rights+documentary-production": "Edit raw footage for a documentary and assess whether we may publish identifiable interviews recorded for internal use only.",
   "documentary-production": "Edit our raw field footage into a documentary with a voice-over and subtitles.",
   "animation-motion": "Animate a 3D model of a terrain surface and add 2D motion graphics.",
   "documentary-production+animation-motion": "Create a documentary from field interviews with animated sections showing heat transfer.",

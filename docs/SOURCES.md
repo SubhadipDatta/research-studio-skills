@@ -1,6 +1,6 @@
 # Sources and design provenance
 
-This index covers the external references linked throughout the v0.3.0-beta.1 Markdown guides. The original 15 skill sections cite **68 distinct upstream files from 29 GitHub repositories**. Two files inform more than one skill, giving 70 entries. To connect a user request to a source, start with the [skill catalog](SKILLS.md). For the implementation, see [the component guide](ARCHITECTURE.md).
+This index covers the external references linked throughout the v0.4.0-beta.1 Markdown guides. The original 15 skill sections cite **68 distinct upstream files from 29 GitHub repositories**. Two files inform more than one skill, giving 70 entries. To connect a user request to a source, start with the [skill catalog](SKILLS.md). For the implementation, see [the component guide](ARCHITECTURE.md).
 
 - [Research methods and bibliometrics](#research-methods-and-bibliometrics)
 - [Host installation and compatibility](#host-installation-and-compatibility)
@@ -11,6 +11,58 @@ This index covers the external references linked throughout the v0.3.0-beta.1 Ma
 These are design references examined during selection. Each link identifies the upstream repository owner, project and file. The hexadecimal value identifies the Git file blob reviewed, not a commit or a license grant. Links to branches can move. The workflows here were written independently. No external skill is downloaded at runtime.
 
 Discovery directories included [AwesomeSkill](https://awesomeskill.ai/), [MD Skills](https://www.mdskills.ai/), [Agentic Skills](https://agenticskills.io/), [SkillsLLM](https://skillsllm.com/), [MCP Servers](https://mcpservers.org/agent-skills) and [skills.sh](https://skills.sh/). Directory rank was not evidence of reliability. The sources below reflect the selected design inputs, not an endorsement of every capability or installation command.
+
+## Ethics and human rights
+
+The guidance distinguishes the status of each instrument. For legal applications verify the current local text, actor, time and jurisdiction. Review date for these references was 17 December 2026.
+
+- [United Nations, Universal Declaration of Human Rights](https://www.un.org/en/about-us/universal-declaration-of-human-rights) (1948), arts. 1–2, 12, 19 and 27. A declaration informing dignity, equality, privacy, expression and participation in science and culture.
+- [United Nations, International Covenant on Civil and Political Rights](https://www.ohchr.org/sites/default/files/ccpr.pdf) (1966), arts. 2, 7, 17, 19 and 26. Treaty duties for states parties include protections concerning remedy, experimentation, privacy, expression and equality. Consult the [UN Treaty Collection status and reservations](https://treaties.un.org/pages/ViewDetails.aspx?chapter=4&mtdsg_no=IV-4&src=TREATY) and domestic implementation.
+- [United Nations, Convention on the Rights of Persons with Disabilities, art. 9](https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-9-%20accessibility.html) (2006). Accessible information, technology and services under state-party obligations.
+- [UN Guiding Principles on Business and Human Rights](https://documents.un.org/api/symbol/access?l=en&s=a%2Fhrc%2F17%2F31&t=pdf) (2011), annex, principles 17–22 and 29–31. Guidance on due diligence, remediation and grievance mechanisms.
+- [National Commission, Belmont Report](https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/index.html) (1979), parts B and C. US research ethics framework for respect, benefits and harms, fair selection and consent.
+- [Office of Research Integrity, guidelines on avoiding plagiarism](https://ori.hhs.gov/28-guidelines-glance-avoiding-plagiarism) for credit, quotation and paraphrase.
+- [Creative Commons BY-NC-SA 4.0 legal code](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.en), sections 1–3, and [Creative Commons FAQ](https://creativecommons.org/faq/) on distinguishing independent items in collections from adaptations.
+
+## Attribution and license review
+
+The [file register](source-register.csv) identifies 68 design references and two additional Kalaris candidate files. Each row gives owner and project, reviewed Git blob, topic, use, license evidence and review date. The [audit procedure](ATTRIBUTION.md) distinguishes intellectual credit from permission. See the [MIT terms](https://opensource.org/license/mit), [Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), [US Copyright Office explanation of expression and methods](https://www.copyright.gov/help/faq/faq-protect.html) and [GitHub licensing guidance](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository). These are reference links. No rights in external publications are conveyed.
+
+Inherited notices warrant separate review, including [MapLibre](https://github.com/maplibre/maplibre-agent-skills/blob/main/NOTICE) and [Kalaris](https://github.com/KalarisLabs/research-agent-skills/blob/main/THIRD_PARTY_NOTICES.md).
+
+### Repository license evidence
+
+The evidence links may move. The register preserves the corresponding Git file identities at review.
+
+- [AlterLab-IEU/AlterLab-Academic-Skills](https://github.com/AlterLab-IEU/AlterLab-Academic-Skills/blob/main/LICENSE) · MIT (License file)
+- [Getty/skills](https://github.com/Getty/skills/blob/main/LICENSE) · Artistic-2.0 (License file)
+- [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/LICENSE.md) · MIT (License file)
+- [KalarisLabs/research-agent-skills](https://github.com/KalarisLabs/research-agent-skills/blob/main/LICENSE) · MIT (License file)
+- [Meghshyams/Production-Readiness](https://github.com/Meghshyams/Production-Readiness/blob/main/LICENSE) · MIT (License file)
+- [NVIDIA/skills](https://github.com/NVIDIA/skills/blob/main/README.md) · Apache-2.0 for code and CC BY 4.0 for documentation (README)
+- [ShaishavMaisuria/research-paper-lifecycle-skills](https://github.com/ShaishavMaisuria/research-paper-lifecycle-skills/blob/main/LICENSE) · Apache-2.0 (License file)
+- [TerraLabAI/geoai-skills](https://github.com/TerraLabAI/geoai-skills/blob/main/LICENSE) · MIT (License file)
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/blob/main/LICENSE) · MIT (License file)
+- [addyosmani/web-quality-skills](https://github.com/addyosmani/web-quality-skills/blob/main/LICENSE) · MIT (License file)
+- [affaan-m/ECC](https://github.com/affaan-m/ECC/blob/main/LICENSE) · MIT (License file)
+- [aicodedecode/awesome-muse-skills](https://github.com/aicodedecode/awesome-muse-skills/blob/main/LICENSE) · MIT (License file)
+- [biocheming/literature-research](https://github.com/biocheming/literature-research/blob/main/README.md) · MIT (README)
+- [deanpeters/Product-Manager-Skills](https://github.com/deanpeters/Product-Manager-Skills/blob/main/LICENSE) · CC BY-NC-SA 4.0 (License file)
+- [dsebastien/ai-skill-scholar](https://github.com/dsebastien/ai-skill-scholar/blob/main/LICENSE) · MIT (License file)
+- [magnus919/agent-skills](https://github.com/magnus919/agent-skills/blob/main/LICENSE.md) · MIT (License file)
+- [maplibre/maplibre-agent-skills](https://github.com/maplibre/maplibre-agent-skills/blob/main/LICENSE.md) · MIT (License file)
+- [mejbaurbahar/software-tester-skills](https://github.com/mejbaurbahar/software-tester-skills/blob/main/LICENSE) · MIT (License file)
+- [microsoft/ResearchStudio](https://github.com/microsoft/ResearchStudio/blob/main/LICENSE) · MIT (License file)
+- [microsoft/cat-agent-skills](https://github.com/microsoft/cat-agent-skills/blob/main/LICENSE) · MIT (License file)
+- [neuromechanist/research-skills](https://github.com/neuromechanist/research-skills/blob/main/LICENSE) · BSD-3-Clause (License file)
+- [peterbamuhigire/proposal-skills](https://github.com/peterbamuhigire/proposal-skills/blob/main/LICENSE) · MIT (License file)
+- [phuryn/pm-skills](https://github.com/phuryn/pm-skills/blob/main/LICENSE) · MIT (License file)
+- [posit-dev/skills](https://github.com/posit-dev/skills/blob/main/LICENSE) · MIT (License file)
+- [r-iki/embedded-systems-kit](https://github.com/r-iki/embedded-systems-kit/blob/main/LICENSE) · MIT (License file)
+- [smallnest/crawl4ai-skill](https://github.com/smallnest/crawl4ai-skill/blob/master/README.md) · MIT (README)
+- [stephenrogan/leadership-skills](https://github.com/stephenrogan/leadership-skills/blob/main/LICENSE) · MIT (License file)
+- [testland/qa](https://github.com/testland/qa/blob/main/LICENSE) · MIT (License file)
+- [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills/blob/main/README.md) · MIT (README)
 
 ## Research planning and methodology
 

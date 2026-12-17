@@ -1,6 +1,7 @@
 ---
 name: research-discovery
 description: "Find publications, recent evidence, grey literature, datasets or web sources from natural questions. Use for literature search, public HTML discovery, scraping, date and indexing filters, retrieval, citation chasing and deduplication."
+license: MIT
 ---
 
 # Research discovery
@@ -42,6 +43,12 @@ For the latest N papers expand acronyms and use topic-specific terminology. Retu
 - Prefer lawful full HTML or PDF, including permitted repository or ResearchGate copies. Match title, DOI and version. Distinguish full, partial, abstract, metadata and inaccessible. Never promote a snippet to a finding.
 - Use [ledger.py](scripts/ledger.py) for local merges. Run python scripts/ledger.py hits.json --date YYYY-MM-DD --output next.json with optional --previous prior.json. Each hit needs title and may carry doi, year, url, query, page and other metadata. Inspect conflicts and title/year candidates manually. Distinguish new-to-ledger from newly published. For final direct studies run screen.py with --strict and verify the evidence manually. Keep separate reports of the same study linked.
 - Deliver the query log, unique records, unresolved duplicates, exclusions with reasons, coverage limits and update date.
+
+## Ethics and attribution
+
+Keep private identifiers out of queries. Respect site terms, access limits and the rights of authors and subjects. For material rights risks, use the ethics-human-rights workflow if available. Otherwise hold the affected step until safeguards are resolved and continue safe work.
+
+[MIT license for original material](LICENSE) · [References and reuse terms](references/credits.md)
 
 ## Working with other skills
 

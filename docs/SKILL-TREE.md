@@ -1,10 +1,11 @@
 # Research Studio skill tree
 
-Start with the outcome you want. Each leaf below is one installed skill. The five branches match [AGENTS.md](../AGENTS.md). They organize the guide only. All 24 folders are siblings inside the installed Research Studio group, so a task can cross branches without loading a whole category.
+Start with the outcome you want. Each leaf below is one installed skill. The five branches match [AGENTS.md](../AGENTS.md). They organize the guide only. All 25 folders are siblings inside the installed Research Studio group, so a task can cross branches without loading a whole category.
 
 ```text
 Research Studio
 ├── Research, evidence and writing
+│   ├── ethics-human-rights        Rights, permissions, harms and remedies
 │   ├── research-planning          Question, comparison and protocol
 │   ├── research-discovery         Queries, records and eligibility evidence
 │   ├── document-intelligence      Page, figure and table coverage
@@ -41,6 +42,8 @@ In this example, a team studies pond cooling and prepares a policy brief and a n
 
 ```mermaid
 flowchart TD
+    E["Ethics and human rights"] -.->|Consent and permitted use| P
+    E -.->|Release review| R
     P["Research planning"] -->|Question and criteria| S["Research discovery"]
     S -->|Unique records and access status| I["Document intelligence"]
     I -->|Extracts and unread sections| L["Literature review"]
@@ -59,6 +62,7 @@ flowchart TD
 
 | Start here | This skill owns | When to involve another skill |
 |---|---|---|
+| [Ethics and human rights](../skills/ethics-human-rights/SKILL.md) | Review a concrete risk at any stage. | Pass permitted uses, unresolved risks and review triggers to the affected workflow. |
 | [Research planning](../skills/research-planning/SKILL.md) | Define the population, sampling and comparison. | Send eligibility criteria to discovery when retrieval begins. |
 | [Research discovery](../skills/research-discovery/SKILL.md) | Search, log coverage, deduplicate and record evidence for filters. | Send accessible files to intake. Keep unverified papers separate from eligible ones. |
 | [Document intelligence](../skills/document-intelligence/SKILL.md) | Locate text, tables and images. Mark unread content. | Pass extracts and page locators to review. A readable page alone cannot establish validity. |

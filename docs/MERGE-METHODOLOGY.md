@@ -39,3 +39,7 @@ The original 15 workflows remain. Two additional workflows bring the total to 17
 [Candidate collections](SOURCES.md#review-of-candidate-collections) supplied ideas for what to evaluate. Selection used the required inputs, unique failure modes, verification method, overlaps with existing workflows, licensing and dependency cost. The outcome was seven new workflows and one expanded statistical guide. See [the decision table](SCIENCE.md).
 
 The HTML collector lives in the existing optional OpenCode integration. It is an execution tool for discovery, so it does not compete with research-discovery for activation. No external collection, API client or MCP server was installed.
+
+## 0.4.0-beta.1 ethics and human rights
+
+The 25th workflow addresses decisions that recur across disciplines. A local check in each workflow handles routine tasks. A separate assessment becomes useful when a change in audience, use, exposure or impact alters the decision. This keeps a literature search on consent separate from an assessment of consent for real interviews. The [ethics references](SOURCES.md#ethics-and-human-rights) distinguish declarations, treaty duties, business guidance, research principles and license terms. No external skill was imported. See [the provenance review](ATTRIBUTION.md).

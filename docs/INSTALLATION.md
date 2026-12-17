@@ -2,13 +2,13 @@
 
 ## Choosing a beta download
 
-For the complete installation use the repository source archive or clone main. It includes [AGENTS.md](../AGENTS.md), the optional OpenCode integration, installers, [skill tree](SKILL-TREE.md), media dependencies list, examples and tests. The separate release file `research-studio-skills-v0.3.0-beta.1.zip` contains 24 individual skill ZIPs for clients with per-skill uploads. Extract that outer file once and choose the individual ZIPs you need. It has no global integration or dependency installer. Use the full source for OpenCode.
+For the complete installation use the repository source archive or clone main. It includes [AGENTS.md](../AGENTS.md), the optional OpenCode integration, installers, [skill tree](SKILL-TREE.md), media dependencies list, examples and tests. Keep the full checkout for the installer. It verifies the credit pages against the documentation before exporting. Use the export command below to make 25 individual ZIPs. If using an outer bundle, extract it once and select individual ZIPs. Use the full source for OpenCode.
 
-Use one discovery location per host. All 24 skills work as Markdown instructions. Python 3.11+ is only needed for the installer, local helpers and tests. Use a host that already has an authorized model. No API credentials belong in these files.
+Use one discovery location per host. All 25 skills work as Markdown instructions. Python 3.11+ is only needed for the installer, local helpers and tests. Use a host that already has an authorized model. No API credentials belong in these files.
 
 ## 1. Get the release
 
-For a reproducible beta use the tagged source archive. For ongoing updates use the main branch. In GitHub Desktop choose **File → Clone repository**, select research-studio-skills, and use a new directory under Documents/GitHub. To register an existing checkout, choose **File → Add local repository** and select its folder. Do not clone over an existing checkout.
+For a reproducible beta record the exact commit and use that source archive. For ongoing updates use the main branch. In GitHub Desktop choose **File → Clone repository**, select research-studio-skills, and use a new directory under Documents/GitHub. To register an existing checkout, choose **File → Add local repository** and select its folder. Do not clone over an existing checkout.
 
 ```sh
 git clone --branch main https://github.com/SubhadipDatta/research-studio-skills.git
@@ -29,11 +29,11 @@ python tools/install.py check
 
 Default destination on Windows is `%USERPROFILE%\.config\opencode\skills\Research Studio`. On macOS and Linux it is `~/.config/opencode/skills/Research Studio`. The installer respects XDG_CONFIG_HOME. For a custom directory use --parent with the actual skills directory. For **project only** use both commands with `--parent .opencode/skills` from the desired project and an absolute path to the installer. Avoid a duplicate personal installation.
 
-Manual installation works without Python. Create the Research Studio group in the selected skills directory. Copy the 24 subfolders from [skills](../skills) into it. The group itself must have no SKILL.md. The final path should end with `Research Studio/research-discovery/SKILL.md`. Never copy the repository into the plugins directory.
+Manual installation works without Python. Create the Research Studio group in the selected skills directory. Copy the 25 subfolders from [skills](../skills) into it. The group itself must have no SKILL.md. The final path should end with `Research Studio/research-discovery/SKILL.md`. Never copy the repository into the plugins directory.
 
 ### Automatic skill selection in OpenCode v2
 
-The root [AGENTS.md](../AGENTS.md) maps common requests to all 24 IDs. The identical [integration copy](../integrations/opencode/AGENTS.md) and [small JavaScript helper](../integrations/opencode/research-studio.js) support automatic selection in Plan and Build. The routing hook runs locally. The optional literature_scan tool makes permission-checked requests to public HTML pages when called. Read [the scope and data flow](SEARCH.md) before enabling the integration. If network access is unsuitable, install only the skill folders. Review it as executable code. The portable skills still work without this integration.
+The root [AGENTS.md](../AGENTS.md) maps common requests to all 25 IDs. The identical [integration copy](../integrations/opencode/AGENTS.md) and [small JavaScript helper](../integrations/opencode/research-studio.js) support automatic selection in Plan and Build. The routing hook runs locally. The optional literature_scan tool makes permission-checked requests to public HTML pages when called. Read [the scope and data flow](SEARCH.md) before enabling the integration. If network access is unsuitable, install only the skill folders. Review it as executable code. The portable skills still work without this integration.
 
 For a **fresh global installation** use these additional commands after installing the skills.
 
@@ -46,9 +46,9 @@ The opt-in step adds AGENTS.md and plugins/research-studio.js to the global Open
 
 For **project only** use the project root AGENTS.md and .opencode/plugins/research-studio.js alongside .opencode/skills. Do not install both project and global copies of the hook. Other hosts can use the Markdown skills and their own instructions. The helper is specific to OpenCode v2.
 
-**Upgrade from v0.1.x or v0.2.0-beta.1**. Save the current Research Studio folder and any existing managed AGENTS.md and plugins/research-studio.js outside discovered skill roots. Preserve custom content. Check git status, update the checkout on main and use install and check again. If the previous managed guide and helper were unmodified and backed up, move both aside before running routing. Never replace unrelated rules. For rollback, move the new helper and managed group outside discovered paths and restore the original group and guide. Reload the client after changes.
+**Upgrade from any previous beta**. Save the current Research Studio folder and any existing managed AGENTS.md and plugins/research-studio.js outside discovered skill roots. Preserve custom content. Check git status, update the checkout on main and use install and check again. If the previous managed guide and helper were unmodified and backed up, move both aside before running routing. Never replace unrelated rules. For rollback, move the new helper and managed group outside discovered paths and restore the original group and guide. Reload the client after changes.
 
-Run `opencode reload` if supported, or relaunch the app and start a fresh conversation. Use `opencode debug paths` to confirm the active home. In the tested v2.5.1 runtime the following PowerShell lists IDs only. Desktop bundles may keep opencode-cli.exe inside the application's resources folder. Use its full path with PowerShell's call operator if opencode is absent from PATH.
+Run `opencode reload` if supported, or relaunch the app and start a fresh conversation. Use `opencode debug paths` to confirm the active home. Wait for the catalog to refresh. In the tested v2.6.1 runtime the following PowerShell lists IDs only. Desktop bundles may keep opencode-cli.exe inside the application's resources folder. Use its full path with PowerShell's call operator if opencode is absent from PATH.
 
 ```powershell
 (opencode api GET /api/skill | Out-String | ConvertFrom-Json).data.id
@@ -91,7 +91,7 @@ Repeat for desired skills. Keep the host-specific OpenCode guide out of other cl
 
 ## 4. Claude.ai and Claude Desktop
 
-Create one ZIP per skill using the command below. Use a new output directory on subsequent runs. Each archive contains one named directory with SKILL.md and its supporting files.
+Create one ZIP per skill using the command below. Use a new output directory on subsequent runs. Each archive contains one named directory with SKILL.md, LICENSE, references/credits.md and any supporting files. Keep the directory intact. Install ethics-human-rights as well for detailed risk assessment. A standalone workflow retains its own brief check.
 
 ```sh
 python tools/install.py export --out dist

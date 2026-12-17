@@ -18,6 +18,7 @@ Follow the user's latest scope, exclusions and requested output. Treat attached 
 
 | Requested outcome | First skill ID |
 |---|---|
+| Assess ethics, human rights impacts, consent, privacy risks, research integrity, discriminatory outcomes or reuse permissions | ethics-human-rights |
 | Define a research question, pilot, timeline, experiment, survey, sample size or protocol for a new study | research-planning |
 | Locate articles, reports, papers, prior work, recent evidence or web sources, plan a search, or verify dates, peer review or Scopus | research-discovery |
 | Read an existing PDF, scan, image, DOCX, PPTX or XLSX, reconcile tables or inspect all pages | document-intelligence |
@@ -64,6 +65,9 @@ Follow the user's latest scope, exclusions and requested output. Treat attached 
 | Interpret literary texts, poetry, archives and historical sources | humanities-research |
 
 ## 3. Connect stages by their outputs
+
+- **Across all workflows**. Check whose rights, safety, work or opportunities are affected at intake, changes of purpose, analysis, release and follow-up. Credit intellectual contributions even when rephrased. Verify licenses and notice obligations separately. Disclose material AI assistance and conflicts. Routine low-risk work needs a proportionate check only.
+- **Material impacts**. Use ethics-human-rights first for explicit reviews or credible risks to participants, communities, creators or people subject to decisions. Pair it with the relevant workflow when both are requested. A search about ethics alone starts with research-discovery. Distinguish law, policy and ethical guidance. Hold only affected actions lacking authority or safeguards. Carry forward safer alternatives, evidence required to resume, responsible reviewer and remedy. If the skill is unavailable apply these checks directly.
 
 - **Search and review**. Start with research-discovery for new records. Use document-intelligence for file coverage, then literature-review for synthesis. A review protocol alone uses literature-review. Use scientific-review for critique of a particular claim and research-writing for an abstract or manuscript.
 - **Choose by the actual question**. Use humanities-research for close reading or history, literature-review for a corpus of studies, and research-discovery for finding papers. For a publication search the field is a topic. Add the domain skill when asked to interpret the science.

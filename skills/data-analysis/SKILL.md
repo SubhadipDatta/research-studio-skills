@@ -1,6 +1,7 @@
 ---
 name: data-analysis
 description: "Clean, join, model and interpret data. Use for advanced statistics, Bayesian, multilevel, survival, longitudinal and causal inference, multiplicity, Excel workbooks, Python, R, MATLAB, graphs, parallel computing, data pipelines, exploratory analysis, experiments, numerical methods, causal estimates, uncertainty and quantitative charts."
+license: MIT
 ---
 
 # Data analysis and statistics
@@ -24,6 +25,12 @@ Read [the advanced statistics guide](references/advanced-statistics.md) for comp
 ## Trend analysis
 
 Order observations by actual time, verify sampling intervals, missing periods, changing denominators and partial years. Plot raw observations and uncertainty before fitting trends. Compare robust and ordinary slopes, investigate structural breaks, autocorrelation, seasonality and measurement changes. Use time-aware validation and explain whether estimates describe or forecast. For publication and keyword trends use literature-review.
+
+## Ethics and attribution
+
+Check subgroup harms, repeated releases and small-cell disclosure before publishing estimates or linked tables. For material rights risks, use the ethics-human-rights workflow if available. Otherwise hold the affected step until safeguards are resolved and continue safe work.
+
+[MIT license for original material](LICENSE) · [References and reuse terms](references/credits.md)
 
 ## Working with other skills
 

@@ -1,6 +1,7 @@
 ---
 name: animation-motion
 description: "Create, storyboard, render or review 2D and 3D animation, motion graphics, animated maps and charts, scientific explainers, animated diagrams, simulations, keyframes, compositing, VFX and moving titles."
+license: MIT
 ---
 
 # Animation and motion graphics
@@ -21,6 +22,12 @@ Prefer an authorized project Python environment. If Python is missing from PATH,
 2. Match the user's visual brief. Create style frames, hierarchy, labels and safe areas. Align transitions to speech and maintain visual continuity. Read [the animation production guide](references/animation.md) for the relevant 2D, 3D or compositing steps.
 3. For a locally generated animated graph or rotating 3D surface use [render.py](scripts/render.py) with [the example data](assets/scene.json). It creates a preview from supplied values. It is not a physical model. For other scenes use an available renderer, such as Blender or Manim. Retain editable geometry, tracks or code. If unavailable, distinguish source and storyboard delivery from an actual render.
 4. Test a short sequence before the full render. Compare source values with frame labels, test boundary frames, inspect occlusion, seams, aliasing and pacing. Check the entire output for abrupt flashes, misleading motion, clipping, illegible annotations and missing frames. Provide a static equivalent, transcript or reduced-motion version where appropriate. Report export settings, source provenance, tool versions and outstanding checks.
+
+## Ethics and attribution
+
+Check likeness, voice and asset permissions. Label reconstructions and offer alternatives for flashing or intense motion. For material rights risks, use the ethics-human-rights workflow if available. Otherwise hold the affected step until safeguards are resolved and continue safe work.
+
+[MIT license for original material](LICENSE) · [References and reuse terms](references/credits.md)
 
 ## Working with other skills
 

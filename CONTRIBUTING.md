@@ -11,3 +11,7 @@ Keep the repository as the source of truth. Edit skill sources here and deploy a
 5. Update VERSION and CHANGELOG.md for a release. Review the exact staged paths, push main only with authorization, and verify the installed copy.
 
 Never add model credentials, private research, unpublished user documents, full web traces or machine-specific configuration. Confirm rights before copying external material. Report security concerns privately to the repository owner.
+
+## Required attribution and ethics checks
+
+Follow the [release review](docs/ATTRIBUTION.md#required-release-review) for every release. Identify material influences even for independently written or AI-assisted work. Record the relationship to each source, applicable terms, changed material, inherited notices and excluded candidates. Keep private records private. Block unresolved imports. Regenerate credits and verify each installed and exported notice. For corrections, give the file path, source, version, concern and proposed fix without posting confidential evidence.

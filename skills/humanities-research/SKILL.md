@@ -1,6 +1,7 @@
 ---
 name: humanities-research
 description: "Interpret literary works, poetry, novels, oral histories, historical archives, primary sources, historiography, translation and cultural context through close reading and source criticism."
+license: MIT
 ---
 
 # Literature and history
@@ -24,6 +25,12 @@ For history, compare audience, motive, proximity and material context. Separate 
 A fictional diary written in 1910 describing a 1900 event is retrospective evidence. A 1920 reprint is a later witness to that text. It does not independently corroborate the event.
 
 Return a source register, chronology or passage map, thesis, counter-reading, citations and limits. Use research-discovery to locate new scholarship, document-intelligence for OCR, and research-writing for the essay. Use literature-review for systematic synthesis of published studies.
+
+## Ethics and attribution
+
+Respect archive conditions, cultural restrictions and living persons. Credit translators, oral testimony and contested interpretations. For material rights risks, use the ethics-human-rights workflow if available. Otherwise hold the affected step until safeguards are resolved and continue safe work.
+
+[MIT license for original material](LICENSE) · [References and reuse terms](references/credits.md)
 
 ## Working with other skills
 

@@ -65,6 +65,15 @@ assert.deepEqual(route("Design a quantum circuit"),["quantum-computing"])
 assert.deepEqual(route("Compare the physics of waves"),["physics-modeling"])
 assert.deepEqual(route("Derive a trigonometric identity"),["mathematical-methods"])
 
+for (const [prompt, expected] of [
+  ["Find papers on human rights and informed consent", ["research-discovery"]],
+  ["No skills please. Check human rights.", []],
+  ["Check copyright and reuse permissions", ["ethics-human-rights"]],
+  ["Design a survey and assess informed consent", ["ethics-human-rights", "research-planning"]],
+  ["Assess re-identification in a GIS map", ["ethics-human-rights","geospatial-intelligence"]],
+  ["Run an ethics review", ["ethics-human-rights"]],
+  ["Calculate 3 + 1", []],
+]) assert.deepEqual(route(prompt), expected, prompt)
 let native
 await plugin.setup({session:{async hook(){}},tool:{async transform(fn){fn({add(t){native=t}})}},permission:{async assert(){}}})
 assert.equal(native.name,"literature_scan")

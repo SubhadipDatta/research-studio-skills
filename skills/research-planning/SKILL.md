@@ -1,6 +1,7 @@
 ---
 name: research-planning
 description: "Plan academic or corporate R&D projects, research questions, experiments, surveys, mixed methods, sampling, ethics, milestones and reproducibility. Use for a protocol, feasibility study or project plan."
+license: MIT
 ---
 
 # Research planning and methodology
@@ -18,6 +19,12 @@ Start with the decision the work will inform. Recover objectives, evidence alrea
 ## Deliver
 
 Return the protocol, milestone table, top risks and next executable step. For continuing projects keep a dated ledger in the existing project convention when writes are allowed. Track decision, evidence ID, changed assumption, version, open risk and next check. Reconcile earlier decisions before overwriting anything.
+
+## Ethics and attribution
+
+Check who can decline participation freely, approval scope, recruitment burdens and access to benefits. For material rights risks, use the ethics-human-rights workflow if available. Otherwise hold the affected step until safeguards are resolved and continue safe work.
+
+[MIT license for original material](LICENSE) · [References and reuse terms](references/credits.md)
 
 ## Working with other skills
 

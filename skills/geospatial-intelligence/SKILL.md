@@ -1,6 +1,7 @@
 ---
 name: geospatial-intelligence
 description: "Use for GIS, spatial data manipulation and filtering, remote sensing, satellite image analysis, raster and vector processing, zonal statistics, spatial SQL, GeoAI, cartography and interactive maps."
+license: MIT
 ---
 
 # Geospatial intelligence
@@ -18,6 +19,12 @@ Begin with the spatial question, area of interest, scale, dates, intended decisi
 For optical, thermal, SAR, LiDAR, elevation, GeoAI, change detection or WebGIS follow [the workflow guide](references/workflows.md). The optional [pixels.py](scripts/pixels.py) checks small Landsat 8/9 Collection 2 Level-2 samples locally. Verify product metadata before applying it. A pixel check does not validate a scene.
 
 Deliver a reproducible operation log with source IDs, processing dates, parameters, CRS, counts, excluded area, validation and uncertainty. Maps need units, readable legend, projection and date, scale where meaningful, attribution, missing coverage and protected location handling. Inspect exports and web layer alignment at multiple zooms.
+
+## Ethics and attribution
+
+Test whether coordinates or spatial joins reveal households or sensitive community sites. Reduce precision or withhold risky layers. For material rights risks, use the ethics-human-rights workflow if available. Otherwise hold the affected step until safeguards are resolved and continue safe work.
+
+[MIT license for original material](LICENSE) · [References and reuse terms](references/credits.md)
 
 ## Working with other skills
 
