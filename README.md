@@ -1,10 +1,10 @@
 # Research Studio Skills
 
-**Private preview · v0.1.0**
+**Private preview · v0.1.1**
 
 Fifteen portable skills for academic and corporate R&D. Start from a research question, follow the evidence through analysis and review, and produce a document, decision or implementation. The skills also work individually.
 
-[Installation manual](docs/INSTALLATION.md) · [All 15 skills](docs/SKILLS.md) · [Examples](docs/WORKFLOWS.md) · [Test results](docs/BENCHMARKS.md)
+[AGENTS.md](AGENTS.md) · [Installation manual](docs/INSTALLATION.md) · [All 15 skills](docs/SKILLS.md) · [Examples](docs/WORKFLOWS.md) · [Test results](docs/BENCHMARKS.md)
 
 ## Start in OpenCode
 
@@ -16,7 +16,7 @@ python tools/install.py install
 python tools/install.py check
 ```
 
-For stronger automatic selection review the [optional routing guide](integrations/opencode/AGENTS.md) and follow [the installation steps](docs/INSTALLATION.md). Reload OpenCode and begin a new session. The installer preserves unrelated skills and refuses to overwrite a changed group. The [manual](docs/INSTALLATION.md) also covers Claude, ChatGPT, Codex, VS Code, Gemini CLI, Antigravity and Cursor-compatible clients.
+For automatic selection in both Plan and Build review [the root routing rules](AGENTS.md) and [the optional OpenCode helper](integrations/opencode/research-studio.js). On a fresh OpenCode v2 setup run `python tools/install.py routing` and `python tools/install.py check-routing`. For an existing installation follow [the upgrade steps](docs/INSTALLATION.md) to preserve your own guidance. Reload OpenCode and begin a new session. The installer preserves unrelated skills and refuses to overwrite a changed group. The [manual](docs/INSTALLATION.md) also covers Claude, ChatGPT, Codex, VS Code, Gemini CLI, Antigravity and Cursor-compatible clients.
 
 **Try Plan**
 
@@ -38,9 +38,13 @@ You can ask in natural language. The model may miss a skill, so inspect the skil
 | Engineering | Full-stack development, multi-source debugging, code review, parallel computing, MCP tools, IoT and AI training through deployment |
 | Decisions | Product and market research, risk, uncertainty, sensitivity analysis and investment choices |
 
+## Bibliometrics and trends
+
+Run [the bibliometric workflow](skills/literature-review/references/bibliometrics.md) on screened records to map keyword co-occurrence, co-authors, institutions, cross-country collaboration, co-citations, bibliographic coupling and study locations. Count full and fractional contributions and inspect year-by-year trends. See [the worked PRISMA example](docs/WORKFLOWS.md) and [code manual](docs/CODE.md).
+
 ## What runs locally
 
-The package supplies instructions, optional Python utilities and synthetic test examples. OpenCode provides the model and host tools. Background literature discovery uses permitted searches and public pages. There is no built-in access to Scholar, paywalls or Scopus. The local tools check ledger consistency, file coverage and sampled satellite pixels. They cannot establish that a scientific claim is true. Review direct evidence before relying on conclusions.
+The package supplies instructions, optional Python utilities and synthetic test examples. OpenCode provides the model and host tools. Background literature discovery uses public HTML search pages and no literature APIs. Google Scholar is off unless the user explicitly asks for it. The [search protocol](skills/research-discovery/references/search.md) covers sources, pagination, updates and direct evidence. There is no built-in access to Scholar, paywalls or Scopus. The local tools check ledger consistency, file coverage and sampled satellite pixels. They cannot establish that a scientific claim is true. Review direct evidence before relying on conclusions.
 
 ## Documentation
 

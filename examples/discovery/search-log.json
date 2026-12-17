@@ -1,0 +1,46 @@
+{
+  "queries": [
+    {
+      "id": "Q1",
+      "engine": "synthetic",
+      "query": "pond cooling",
+      "executed_at": "2026-12-17",
+      "pages": [
+        {
+          "cursor": "p1",
+          "ids": [
+            "A",
+            "B"
+          ],
+          "next": "p2"
+        },
+        {
+          "cursor": "p2",
+          "ids": [
+            "C",
+            "D"
+          ],
+          "next": "p3"
+        },
+        {
+          "cursor": "p3",
+          "ids": [
+            "E",
+            "F",
+            "G"
+          ],
+          "next": null
+        }
+      ],
+      "stop": "exhausted"
+    },
+    {
+      "id": "Q2",
+      "engine": "synthetic",
+      "query": "urban cooling",
+      "executed_at": "2026-12-17",
+      "pages": [],
+      "stop": "blocked"
+    }
+  ]
+}

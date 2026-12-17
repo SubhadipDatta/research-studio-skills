@@ -7,11 +7,32 @@ Each example starts with a normal user request. The selected host may need the e
 > Find research gaps in cooling from ponds, wetlands and lakes in peri-urban South Asia. Prioritize India. Screen peer-reviewed studies published in 2018 or 2020–2026. Check Scopus separately. Prepare a review and a proposal from the evidence.
 
 1. **Plan** defines the review type and criteria, analyses and deliverables. Separate skin temperature, air temperature and human thermal comfort. Distinguish wetland-specific evidence from wider urban land-cover studies.
-2. **Discover** terms and sources using the [search protocol](../skills/research-discovery/references/search.md). Start without URLs. Log exact queries, result pages, inclusion dates and access limits. If Google Scholar is blocked, record that and try permitted publisher and repository searches. Keep reports and news in a separate context set. Follow citations in both directions.
+2. **Discover** terms and sources using the [search protocol](../skills/research-discovery/references/search.md). Start without URLs. Log exact queries, result pages, inclusion dates and access limits. Start with public publisher and repository searches. Skip Google Scholar unless explicitly requested. If opted in and blocked, log the access limit and keep searching elsewhere. Keep reports and news in a separate context set. Follow citations in both directions.
 3. **Refresh** the [local ledger](CODE.md) with repeat searches. Check new records, alternate reports, corrections and changes in dates. Publisher metadata can establish a title without establishing a study's findings.
 4. **Inspect** HTML or the legally accessible full PDF. Verify figures, legends, tables, units, samples and supplements. Mark unread pages and unavailable data. Abstract-only evidence stays labeled. Use a local retrieval index only when useful and verify every critical passage at its source.
 5. **Synthesize** using study IDs, flow counts, appraisal and incompatible-outcome strata. A missing full text remains visible in the flow. Critique whether comparisons identify a cooling effect. Give alternate explanations and specific gaps.
 6. **Deliver** a review with an evidence table and a separate proposal that tests a gap. Chart only real values. For maps record coordinates, scale, source and confidence. Verify DOCX pagination, references, figure captions and unresolved checks.
+
+## PRISMA flow reconciliation
+
+For a systematic review use the applicable [PRISMA 2020 flow diagram](https://www.prisma-statement.org/prisma-2020-flow-diagram) and reporting checklist. For a scoping review consult [PRISMA-ScR](https://www.prisma-statement.org/scoping). A blocked database is a search limitation. Never present its unknown result count as zero. PRISMA documents the process and does not by itself establish a comprehensive search or eliminate risk of bias.
+
+For this **synthetic** one-stream example assume no other pre-screen removals and no unresolved decisions.
+
+| Stage | Count | Check |
+|---|---:|---|
+| Records identified | 120 | Observed records, excluding unknown blocked sources |
+| Duplicates removed | 20 | Preserve the duplicate links |
+| Records screened | 100 | 120 − 20 |
+| Excluded at title or abstract | 60 | Apply prespecified criteria |
+| Reports sought | 40 | 100 − 60 |
+| Reports not retrieved | 5 | Track separately from exclusions |
+| Full reports assessed | 35 | 40 − 5 |
+| Full reports excluded | 12 | 7 wrong setting + 5 wrong outcome |
+| Included reports | 23 | 35 − 12 |
+| Included studies | 20 | Three additional reports of already counted studies |
+
+Retain a primary exclusion reason for each excluded report and a crosswalk from report ID to study ID. If there are other search streams, multiple reviewer decisions or unresolved eligibility, use the appropriate template and show those differences. Do not assume one article equals one study.
 
 ## A reproducible spatial project
 

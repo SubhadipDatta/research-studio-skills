@@ -30,11 +30,16 @@ def files(folder):
 def validate():
     """Enforce the narrow name and description convention used in this project."""
     import json
+    guide = (ROOT/"AGENTS.md").read_bytes()
+    if guide != (ROOT/"integrations"/"opencode"/"AGENTS.md").read_bytes():
+        raise ValueError("The repository and OpenCode routing guides differ")
     payload = files(SOURCE)
     ids = {path.parts[0] for path in payload}
     if len(ids) != 15:
         raise ValueError("Expected 15 skill directories")
     for name in ids:
+        if ("| "+name+" |").encode() not in guide:
+            raise ValueError(f"Missing routing entry for {name}")
         data = (SOURCE/name/"SKILL.md").read_text(encoding="utf-8")
         front = re.match(r"---\nname: ([a-z0-9]+(?:-[a-z0-9]+)*)\ndescription: (.+)\n---\n", data)
         if not front or front[1] != name or len(name) > 64:
@@ -70,6 +75,34 @@ def install(parent, check=False):
     return target
 
 
+def routing(parent, check=False):
+    """Opt-in OpenCode global integration. Never replace a different local setup."""
+    install(parent, check=True)
+    if parent.name != "skills" or parent.parent.name != "opencode":
+        raise ValueError("Use the OpenCode global config directory ending in opencode/skills")
+    config = parent.parent
+    source = ROOT/"integrations"/"opencode"
+    plugins = config/"plugins"
+    if plugins.is_symlink() or getattr(plugins, "is_junction", lambda: False)():
+        raise ValueError("Refusing linked plugin folder")
+    guide = config/"AGENTS.md"
+    targets = {guide: source/"AGENTS.md", plugins/"research-studio.js": source/"research-studio.js"}
+    if not guide.exists() and (Path.home()/".claude"/"CLAUDE.md").is_file():
+        raise FileExistsError("Review fallback CLAUDE.md and merge guidance manually first")
+    for dest, src in targets.items():
+        if dest.is_symlink() or (dest.exists() and dest.read_bytes() != src.read_bytes()):
+            raise FileExistsError(f"Review and merge existing {dest.name} manually")
+        if check and not dest.is_file():
+            raise FileNotFoundError(dest)
+    if not check:
+        plugins.mkdir(exist_ok=True)
+        for dest, src in targets.items():
+            if not dest.exists():
+                with dest.open("xb") as out:
+                    out.write(src.read_bytes())
+    return config
+
+
 def export(destination):
     """Build new archives. Refuse overwriting any existing archive."""
     payload = validate()
@@ -83,12 +116,14 @@ def export(destination):
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("action", choices=["validate", "install", "check", "export"])
+    p.add_argument("action", choices=["validate", "install", "check", "export", "routing", "check-routing"])
     p.add_argument("--parent", type=Path, default=DEFAULT)
     p.add_argument("--out", type=Path, default=ROOT/"dist")
     a = p.parse_args()
     if a.action == "export":
         export(a.out)
+    elif a.action in {"routing", "check-routing"}:
+        print(routing(a.parent, check=a.action == "check-routing"))
     elif a.action != "validate":
         print(install(a.parent, check=a.action == "check"))
     print(f"{a.action} OK, 15 skills, {len(validate())} files")

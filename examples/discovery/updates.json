@@ -1,0 +1,37 @@
+[
+  {
+    "title": "Urban pond cooling fixture",
+    "year": 2025,
+    "doi": "https://doi.org/10.1234/example",
+    "url": "https://example.org/pond",
+    "match": "direct",
+    "relevant": true,
+    "peer": true,
+    "peer_proof": "Synthetic source A, editorial decision",
+    "scopus": true,
+    "scopus_scope": "article",
+    "scopus_year": 2025,
+    "scopus_proof": "Synthetic A",
+    "access": "full",
+    "retracted": false,
+    "retraction_proof": "Synthetic publisher notice check",
+    "query": "updating"
+  },
+  {
+    "title": "New report",
+    "year": 2026,
+    "doi": "10.1234/h",
+    "url": "https://example.org/pond",
+    "match": "direct",
+    "relevant": true,
+    "peer": true,
+    "peer_proof": "Synthetic source A, editorial decision",
+    "scopus": true,
+    "scopus_scope": "article",
+    "scopus_year": 2026,
+    "scopus_proof": "Synthetic A",
+    "access": "full",
+    "retracted": false,
+    "retraction_proof": "Synthetic publisher notice check"
+  }
+]

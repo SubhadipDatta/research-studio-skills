@@ -1,11 +1,11 @@
 ---
 name: literature-review
-description: "Screen and synthesize studies for systematic, scoping, rapid, narrative, umbrella, qualitative, bibliometric, living or meta-analytic reviews. Use for PRISMA flow, risk of bias, evidence maps and gaps."
+description: "Screen and synthesize studies for systematic, scoping, rapid, narrative, umbrella, qualitative, bibliometric, living or meta-analytic reviews. Use for bibliometrics, publication trends, co-author, keyword and institution networks, collaboration maps, PRISMA flow, risk of bias, evidence maps and gaps."
 ---
 
 # Literature review
 
-Choose the review design from the question and label it accurately. Freeze a protocol before formal screening. Record deviations, dates, funding conflicts and whether registration exists.
+Choose the review design from the question and label it accurately. Freeze a protocol before formal screening. When new sources are requested, first use research-discovery for permitted public HTML searches. Skip Google Scholar unless explicitly requested. Separate studies retrieved, unavailable full texts and contextual records before calculating flow totals. Record deviations, dates, funding conflicts and whether registration exists.
 
 ## Select the synthesis
 
@@ -13,6 +13,10 @@ Choose the review design from the question and label it accurately. Freeze a pro
 - Scoping or mapping reviews chart population, concept, context and empty cells. Use PRISMA-ScR when applicable. A sparse map does not demonstrate no effect.
 - Narrative or integrative work states its selection rationale and evaluates conflicting mechanisms. A rapid review lists each shortcut and likely bias. For living work set an update trigger, cutoff and change log.
 - For qualitative work code evidence, record context and negative cases, and explain interpretive decisions. For umbrella reviews map overlap among primary studies. For bibliometrics clean names, time-normalize comparisons and distinguish citation attention from quality.
+
+## Bibliometrics and trends
+
+For publication trends, contributions, keyword co-occurrence, author, institution and country collaborations, co-citation, bibliographic coupling and geographic study maps, follow [the bibliometric workflow](references/bibliometrics.md). Run [bibliometrics.py](scripts/bibliometrics.py) locally on curated data if available. Report full and fractional contributions, missingness and the difference between report and study counts. Use geospatial-intelligence for study boundaries and data-analysis for inferential trends. Pair science mapping with critical appraisal. Preserve PRISMA counts separately.
 
 ## Screen, extract and challenge
 

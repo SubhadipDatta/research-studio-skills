@@ -1,6 +1,6 @@
 # Skill catalog
 
-The example requests double as routing probes. Follow a title for its full workflow and handoffs.
+The [root AGENTS.md](../AGENTS.md) spells out selection and handoffs. The example requests double as routing probes. Follow a title for its full workflow and handoffs.
 
 | Skill | Example request | Expected result |
 |---|---|---|

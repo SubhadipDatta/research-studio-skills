@@ -13,17 +13,22 @@ Review skipped tests, not only exit status. Tests use temporary synthetic files 
 
 Use [the code manual](CODE.md) to check helper outputs and R graph creation. Validate installed files with python tools/install.py check. The skill-creator quick validator can provide an additional independent header check when available.
 
+The Python suite also exercises opt-in Scholar URLs, query encoding, full-text requirements, reordered pages, journal versus article indexing, integration installation and release-gate rejection. Install Node.js to run the [hook checks](../tests/router.mjs). The routing tests do not need an npm install.
+
 ## Optional live routing gate
 
 This test explicitly uses an existing NVIDIA Qwen configuration. It spends provider quota. Confirm a free model is available before running. No API keys belong on a command line or in the repository. It uses the OpenCode CLI's existing profile and normal permission policy. Archived test sessions may remain in OpenCode's local history.
 
 ```sh
-python tests/opencode_smoke.py --model nvidia/qwen/qwen4-35b-a3b
+python tests/opencode_smoke.py --model nvidia/qwen/qwen4-35b-a3b --agent both --repeat 2 --out routing.local.jsonl
+python tests/release_gate.py routing.local.jsonl
 ```
 
-Pass --cli with the actual bundled executable if it is absent from PATH. Use --case research-discovery to isolate a case or --agent plan or --agent build to force one mode. The default alternates modes across [16 requests](../tests/prompts.json) in an ignored runs directory. Keep that directory free of project data. Each probe requests a short plan without actions. Results contain tool names, status, time and retrieved IDs. A miss, provider error or 100-second timeout gives a nonzero exit. Activation requires a completed skill event and a model answer. Additional skills are visible but do not negate a match.
+Pass --cli with the actual bundled executable if it is absent from PATH. Use --case research-discovery to isolate a case or --agent plan or --agent build to force one mode. The default runs both modes on [16 positive requests](../tests/prompts.json) and two negative controls in an ignored runs directory. Use --repeat 2 for two complete rounds or --workers 2 for up to two concurrent requests if the provider permits. Use --workspace only for a dedicated synthetic project. The older --agent alternate option is for diagnostics only. Keep that directory free of project data. Each probe requests a short plan without actions. Results contain tool names, status, time and retrieved IDs. A miss, provider error or 100-second timeout gives a nonzero exit. Positive cases require a completed native skill call before other tools, a model answer and exactly the expected set of skill IDs, each once. The two-skill request permits either order of completion. Only skill and read events are acceptable. The greeting and opt-out must answer without tool calls.
 
-For a negative control ask a trivial greeting and inspect tool activity. For a critical workflow inspect the actual answer, not just the skill event. Repeat the same prompt where activation is inconsistent.
+The [release gate](../tests/release_gate.py) requires every combination of prompt, trial and mode exactly once. Two full trials mean 72 checks. The result file is newly created, never appended. Release validation rejects misses, failures, stale fingerprints, missing cases, mixed model IDs and added retries. The fingerprint covers the source skill tree, root and integration guides, helper, routing prompts and runner. Separately verify the deployed payload with check-routing and confirm the plugin and all 15 definitions appear in the active service. A clean rerun after a fix must be a new complete suite. Preserve prior failures in the test record. Passing a finite suite cannot guarantee automatic use on unfamiliar requests.
+
+For a critical workflow inspect the actual answer, not just the skill event. Repeat the same prompt where activation is inconsistent.
 
 ## Search acceptance exercise
 

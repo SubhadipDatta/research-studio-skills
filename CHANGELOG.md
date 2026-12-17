@@ -1,5 +1,13 @@
 # Change log
 
+## 0.1.1 · 2026-12-17
+
+- Added offline bibliometric analysis, collaboration and keyword networks, publication trends, fractional credit, study site exports and a worked PRISMA flow.
+- Made Scholar opt-in. Added a local query queue, public HTML search instructions and explicit stop reasons. Kept publisher and repository discovery independent of Scholar.
+- Added optional strict direct-evidence, retraction, article indexing and full-text checks. Added fixtures for blocked channels, pagination, duplicate reports and new publications.
+- Added a visible [root AGENTS.md](AGENTS.md), an identical OpenCode guide, a local context hook for Plan and Build, and guarded routing installation.
+- Added repeated live tests, negative controls, deployment checks and a release gate that rejects incomplete or failed runs and extra retries. See [the benchmark record](docs/BENCHMARKS.md).
+
 ## 0.1.0 · 2026-12-17
 
 Initial private preview of Research Studio Skills.

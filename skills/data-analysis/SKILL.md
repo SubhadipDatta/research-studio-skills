@@ -17,6 +17,10 @@ A pooled mean over readings gives busy sensors more weight. Compare per-site mea
 
 For Excel workbooks, Python, R or MATLAB code, graphs and parallel analysis read [the computational guide](references/computing.md). Preserve editable outputs, reconstruct formulas, compare across runtimes on fixed data and disclose unavailable tools.
 
+## Trend analysis
+
+Order observations by actual time, verify sampling intervals, missing periods, changing denominators and partial years. Plot raw observations and uncertainty before fitting trends. Compare robust and ordinary slopes, investigate structural breaks, autocorrelation, seasonality and measurement changes. Use time-aware validation and explain whether estimates describe or forecast. For publication and keyword trends use literature-review.
+
 ## Working with other skills
 
 Pass spatial dependence to `geospatial-intelligence`, predictive deployment to `ai-ml-engineering`, plots to `design-visualization` and inferential claims to `scientific-review`.

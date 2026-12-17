@@ -20,7 +20,7 @@ def parse_years(spec):
     return years
 
 
-def decide(hit, years, require):
+def decide(hit, years, require, strict=False, full_text=False):
     """Use tri-state eligibility. Only explicit positive evidence qualifies."""
     fail, pending = [], []
     if not str(hit.get("title") or "").strip():
@@ -45,7 +45,25 @@ def decide(hit, years, require):
             return True
         return None
 
+    if full_text and hit.get("access") != "full":
+        pending.append("full_text")
     peer, scopus = verify("peer"), verify("scopus")
+    if strict:
+        if hit.get("match") == "context":
+            fail.append("indirect")
+        elif hit.get("match") != "direct":
+            pending.append("match")
+        if not any(isinstance(hit.get(k), str) and hit[k].strip() for k in ("url", "source_locator")):
+            pending.append("locator")
+        if hit.get("access") not in ("full", "partial", "abstract"):
+            pending.append("access")
+        if hit.get("retracted") is not True and (hit.get("retracted") is not False or
+                not isinstance(hit.get("retraction_proof"), str) or not hit["retraction_proof"].strip()):
+            pending.append("retraction_check")
+        if scopus is True and (hit.get("scopus_scope") != "article" or
+                               not re.fullmatch(r"[0-9]{4}", str(hit.get("year", ""))) or
+                               str(hit.get("scopus_year")) != str(hit.get("year"))):
+            scopus = None
     flags = {"peer": [peer], "scopus": [scopus], "both": [peer, scopus],
              "either": [peer, scopus], "any": []}[require]
     if require == "either":
@@ -68,7 +86,9 @@ def coverage(log):
         count = 0
         for i, page in enumerate(pages):
             cursor = page["cursor"]
-            ids = tuple(page["ids"])
+            ids = tuple(sorted(page["ids"]))
+            if not cursor or "next" not in page:
+                problems.add("unverified")
             if cursor in seen or (ids and ids in signatures):
                 problems.add("repeat")
             if i and pages[i-1].get("next") != cursor:
@@ -91,11 +111,13 @@ if __name__ == "__main__":
     p.add_argument("--years")
     p.add_argument("--require", choices=["any", "peer", "scopus", "both", "either"], default="any")
     p.add_argument("--log", type=Path)
+    p.add_argument("--strict", action="store_true")
+    p.add_argument("--full-text", action="store_true")
     p.add_argument("--output", required=True, type=Path)
     a = p.parse_args()
     hits = json.loads(a.hits.read_text(encoding="utf-8-sig"))
     years = parse_years(a.years)
-    result = {"screening": [decide(h, years, a.require) for h in hits]}
+    result = {"screening": [decide(h, years, a.require, a.strict, a.full_text) for h in hits]}
     if a.log:
         result["coverage"] = coverage(json.loads(a.log.read_text(encoding="utf-8-sig")))
     with a.output.open("x", encoding="utf-8") as out:

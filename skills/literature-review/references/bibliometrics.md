@@ -1,0 +1,17 @@
+# Bibliometric, collaboration and trend analysis
+
+Define the corpus, version, retrieval date and question before measuring it. Use screened reports for publication counts and study IDs for scientific synthesis. Reconcile a PRISMA flow separately. Record source, language and access bias. A growth in indexed publications is not proof of a growing physical effect.
+
+1. Use actual author IDs or disambiguated names, institution IDs with a dated alias table, affiliation countries, controlled keywords and normalized reference IDs. Separate author keywords from inferred terms. Check initials, homonyms, transliteration and university mergers. Do not infer countries from names or assign every author to every institution.
+2. Count each unique entity once per report. Full credit counts reports. Fractional credit divides one equally among distinct contributors in that dimension. This measures publication participation, never actual labor. Report the metadata denominator, isolated contributors, multi-institution share and international co-affiliation. A shared affiliation list indicates co-presence and can include a single author with two affiliations.
+3. Co-authorship, organization, country and keyword edges count shared reports. Co-citation counts reports listing each pair of references. Coupling counts distinct references shared between reports. Check sensitivity to thresholds, generic terms, missing reference lists and large teams. Summarize citation counts only within a common source and observation date. Never rank scientific quality from citations.
+4. Separate complete calendar years from partial collection and indexing delays. Compare annual totals, absolute changes, growth rates and keyword shares among keyword-bearing reports. Inspect underlying denominators. Use descriptive slopes only on comparable periods. For inferential trends use data-analysis to assess temporal dependence, exposure, seasonality and uncertainty. Never extrapolate from one partial year.
+5. Map only documented study locations, with source locators, WGS 84 coordinates and permission for disclosure. Retain unmapped records. For study area boundaries use geospatial-intelligence and verified polygons. Avoid converting institutional addresses into study areas. Check multi-site duplicates and use an appropriate projection for area measures.
+
+## Local analysis
+
+Run python scripts/bibliometrics.py reports.json --output results --complete-years 2021 2022 2023 only if those years have complete coverage. Otherwise omit the years. The script uses the Python standard library and the adjacent [SVG renderer](../scripts/visuals.py). No web requests occur.
+
+Input is a JSON list. Require a unique id and title. Optional fields include doi, year, authors, institutions, affiliation_countries, keywords and references. Use lists of curated strings for the last five. A citation count requires citations, citation_source and citation_date (YYYY-MM-DD). Each study_sites entry needs name and locator plus lon and lat if known. Redact sensitive sites before processing. Resolve flagged same-title records before reporting results.
+
+The fresh output folder contains summary.json, annual.csv, annual.svg when years exist, study-sites.geojson and a locator grid if there are mapped sites. Each nonempty network gets an SVG with up to 16 connected nodes. The complete edge lists are in JSON. Layout is schematic, link weights are shared counts. The renderer omits empty graphs. Use --counts-only for large corpora. Verify all important labels and results before publication.

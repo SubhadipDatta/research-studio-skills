@@ -4,9 +4,27 @@ All commands start at the repository root. Python 3.11+ is required. Helpers use
 
 ## Installation and packaging
 
-[tools/install.py](../tools/install.py) exposes validate, install, check and export. The validation routine checks the exact preview count, header convention, directory name, file extensions and symlinks. It is a project-specific check. The install routine stages a copy, verifies SHA-256 digests and renames it into a fresh group. On different contents it stops before replacing anything. Check compares the installed payload. Export creates one ZIP per skill under --out, with the named folder at the top. Existing ZIPs are refused. See [installation](INSTALLATION.md) for targets.
+[tools/install.py](../tools/install.py) exposes validate, install, check, routing, check-routing and export. The validation routine checks the exact preview count, header convention, directory name, file extensions and symlinks. It is a project-specific check. The install routine stages a copy, verifies SHA-256 digests and renames it into a fresh group. On different contents it stops before replacing anything. Check compares the installed payload. Export creates one ZIP per skill under --out, with the named folder at the top. Existing ZIPs are refused. See [installation](INSTALLATION.md) for targets.
+
+## Optional OpenCode routing integration
+
+The [root guide](../AGENTS.md) and its [installation copy](../integrations/opencode/AGENTS.md) must be byte-identical and list every installed ID. The routing command verifies the group before it copies both the guide and [JavaScript hook](../integrations/opencode/research-studio.js) into a global OpenCode profile. It refuses a conflicting file. check-routing only reads and compares. Neither command adjusts permissions.
+
+The hook examines text from the most recent user message, bounded to 12,000 characters, before a Plan or Build response. It recognizes English task patterns, selects up to three matching IDs, and adds a short native tool call recommendation to the outgoing instructions. It skips other agents, later tool results, unsupported hosts and recognized opt-outs. It does not execute tools, contact providers, retain data, change the message or override a denied skill. The LLM can still select a different skill. The portable fallback is the description and instructions in each skill folder.
 
 ## Literature tools
+
+### Build public HTML searches
+
+The [query builder](../skills/research-discovery/scripts/queue.py) normalizes outer whitespace, preserves terms and interleaves sources for each query. Supply multiple concept variants derived from the request. It generates a plan with URLs, no HTTP requests. A query remains unexecuted until the agent records the actual engine, pages and stop condition.
+
+```sh
+python skills/research-discovery/scripts/queue.py --query "wetland cooling" --query "pond land surface temperature" --sources springer mdpi google --output runs/queue.json
+```
+
+Use pubmed or arxiv when relevant. Google Scholar is excluded by default. The optional --include-scholar switch is for an explicit user request only. Stop on an access challenge. Use public result pages and direct lawful links. There is no API fallback. A general web search and a native database search are distinct evidence channels.
+
+### Merge and screen
 
 Save a UTF-8 JSON array as runs/hits.json. This example is synthetic. Proof values illustrate the field structure only.
 
@@ -34,6 +52,30 @@ For pagination add --log runs/search.json. Copy the [query template](../skills/r
 ```
 
 coverage checks observed count, gaps, repeats, missing execution fields and unfinished queries. An empty problems list cannot prove that the search engine exposed every result. For month, relative or disjoint day windows resolve dates during screening. The helper accepts inclusive year sets only.
+
+### Strict screening exercise
+
+Use the bundled [synthetic hits](../examples/discovery/hits.json), [three-page search and blocked channel](../examples/discovery/search-log.json) and [update batch](../examples/discovery/updates.json). They are fixtures only. No DOI, editorial status or indexing record in this exercise is an actual scientific source.
+
+```sh
+python skills/research-discovery/scripts/screen.py examples/discovery/hits.json --years 2018,2020-2026 --require both --strict --full-text --log examples/discovery/search-log.json --output runs/audit.json
+python skills/research-discovery/scripts/ledger.py examples/discovery/hits.json --date 2026-12-16 --output runs/initial.json
+python skills/research-discovery/scripts/ledger.py examples/discovery/updates.json --date 2026-12-17 --previous runs/initial.json --output runs/update.json
+```
+
+Expect one candidate, two pending and four exclusions. The blocked query remains incomplete. The update adds one new report, groups the repeated DOI and preserves eight reports in total.
+
+Strict mode requires match=direct, relevance, a URL or source_locator, evidence access (full, partial or abstract), retracted=false and a nonempty retraction_proof. If Scopus is required, a true flag additionally needs scopus_scope=article and scopus_year equal to year alongside its proof. For either, a verified peer-review status can independently qualify. The separate --full-text flag holds abstract and partial items for follow-up. A candidate still needs manual verification of the supplied proof, location, outcome and eligibility. Leave unknown fields null. Use --strict explicitly for the stronger checks. Earlier records still work in standard mode.
+
+## Bibliometric analysis and maps
+
+Run the [local analyzer](../skills/literature-review/scripts/bibliometrics.py) on the [synthetic corpus](../examples/discovery/reports.json) from the repository root.
+
+```sh
+python skills/literature-review/scripts/bibliometrics.py examples/discovery/reports.json --output runs/bibliometrics --complete-years 2021 2022 2023
+```
+
+Use a fresh folder. This fixture deliberately declares 2023 completely observed with no reports. Omit --complete-years to represent unknown coverage. Check the [field definitions and counting rules](../skills/literature-review/references/bibliometrics.md). The sample produces six network SVGs, two chart or location SVGs, annual.csv, summary.json and study-sites.geojson. Two reports lack geocoded sites. No locations are inferred. Use normalized institution IDs, retain unlinked authors and inspect collaborations before drawing conclusions. For concepts see the [VOSviewer manual](https://www.vosviewer.com/documentation/Manual_VOSviewer_1.6.20.pdf) and [Biblioshiny](https://www.bibliometrix.org/biblioshiny/). Neither application is required.
 
 ## Local inventory
 

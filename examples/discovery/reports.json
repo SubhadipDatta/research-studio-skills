@@ -1,0 +1,108 @@
+[
+  {
+    "id": "A",
+    "title": "Synthetic study A",
+    "year": 2021,
+    "authors": [
+      "Ada",
+      "Beth"
+    ],
+    "institutions": [
+      "Lab A",
+      "Lab B"
+    ],
+    "affiliation_countries": [
+      "India",
+      "Nepal"
+    ],
+    "keywords": [
+      "cooling",
+      "water"
+    ],
+    "references": [
+      "ref1",
+      "ref2"
+    ],
+    "study_sites": [
+      {
+        "name": "Site 1",
+        "lon": 88,
+        "lat": 22,
+        "locator": "synthetic p1"
+      }
+    ]
+  },
+  {
+    "id": "B",
+    "title": "Synthetic study B",
+    "year": 2022,
+    "authors": [
+      "Ada",
+      "Cy"
+    ],
+    "institutions": [
+      "Lab A",
+      "Lab C"
+    ],
+    "affiliation_countries": [
+      "India",
+      "Bhutan"
+    ],
+    "keywords": [
+      "water",
+      "cooling"
+    ],
+    "references": [
+      "ref1",
+      "ref3"
+    ],
+    "study_sites": [
+      {
+        "name": "Site 2",
+        "lon": 90,
+        "lat": 24,
+        "locator": "synthetic p3"
+      }
+    ]
+  },
+  {
+    "id": "C",
+    "title": "Synthetic study C",
+    "year": 2022,
+    "authors": [
+      "Beth"
+    ],
+    "institutions": [
+      "Lab B"
+    ],
+    "affiliation_countries": [
+      "Nepal"
+    ],
+    "keywords": [
+      "water"
+    ],
+    "references": [
+      "ref2"
+    ],
+    "study_sites": []
+  },
+  {
+    "id": "D",
+    "title": "Synthetic study D",
+    "year": 2024,
+    "authors": [
+      "Cy"
+    ],
+    "institutions": [
+      "Lab C"
+    ],
+    "affiliation_countries": [
+      "Bhutan"
+    ],
+    "keywords": [
+      "pond"
+    ],
+    "references": [],
+    "study_sites": []
+  }
+]

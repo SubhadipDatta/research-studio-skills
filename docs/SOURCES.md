@@ -157,6 +157,10 @@ Cover classical baselines, deep learning, model training and controlled serving 
 - See [WCAG 2.2](https://www.w3.org/TR/WCAG22/) for accessibility and [scikit-learn pitfalls](https://scikit-learn.org/stable/common_pitfalls.html) for leakage tests.
 - The [debugging guide](../skills/software-engineering/references/debugging.md) links to Git, Python, Chrome DevTools, GitHub and Stack Overflow. See [compatibility](COMPATIBILITY.md) for host documentation.
 
+## OpenCode v2 integration
+
+For the 0.1.1 selection hook, consult the [server plugin lifecycle and context hook](https://opencode.ai/docs/build/plugins/server), [plugin discovery](https://opencode.ai/docs/plugins/), the [v2.5.1 session interface](https://github.com/anomalyco/opencode/blob/v2.5.1/packages/plugin/src/promise/session.ts) and [v2.5.1 plugin interface](https://github.com/anomalyco/opencode/blob/v2.5.1/packages/plugin/src/promise/plugin.ts). The host owns skill resolution and permission checks. The local helper suggests an ID without embedding any skill body or changing permissions.
+
 ## Additional workflows
 
 - For document voice and creative direction see [Google's audience guidance](https://developers.google.com/tech-writing/one/audience), [technical tone](https://developers.google.com/style/tone), [Penn State's presentation method](https://writing.engr.psu.edu/assertion_evidence_EA.html) and [Nature's figure panel guide](https://research-figure-guide.nature.com/figures/building-and-exporting-figure-panels/). These provide alternatives to compare against a user's brief.

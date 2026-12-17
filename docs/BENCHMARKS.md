@@ -1,5 +1,13 @@
 # Preview test record
 
+## 0.1.1 quick verification
+
+The final local suite passed 32 tests. Four synthetic reports produced six network SVGs, an annual chart and a study-site grid. Checks covered fractional institution counts, cross-country contributions, two unmapped reports, missing years versus explicit zeros and duplicate rejection. The HTML queue excluded Scholar by default. The seven-record strict screening exercise produced one candidate, two pending and four exclusions. Visual layout and coverage of live literature still need further assessment.
+
+An isolated NVIDIA Qwen round passed all 36 Plan and Build probes. The longer installed-profile rerun passed 71 of 72 checks. All 64 positive requests loaded the expected skill set and all eight negative controls stayed inactive. In the second round a Build task loaded geospatial-intelligence, then used grep and read. The strict harness permits skill and read only. This is logged as a failed probe. Bibliometric and trend instructions were expanded after that suite started. The quick release did not repeat the whole suite against those final changes. No claim of perfect routing or exhaustive retrieval is made.
+
+## 0.1.0 historical tests
+
 Tested 17 December 2026 on Windows with OpenCode Desktop's bundled CLI and background service v2.5.1. The configured model was NVIDIA-hosted Qwen qwen4-35b-a3b. Sessions were archived. No alternate commercial model was used. Only synthetic or public subject matter was supplied.
 
 ## Selection without naming skills
